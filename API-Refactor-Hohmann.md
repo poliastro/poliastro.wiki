@@ -1,6 +1,6 @@
 These are the notes I took while thinking about the refactoring of the API. In this case, computing a simple Hohmann transfer.
 
-----------
+***
 
 **Vallado, example 6.1.**
 
@@ -10,8 +10,7 @@ These are the notes I took while thinking about the refactoring of the API. In t
 
 *Find out: cost (delta v), time of flight*
 
-Refs
-----
+## Refs
 
 * [Hohmann] http://en.wikipedia.org/wiki/Hohmann_transfer_orbit
 * [IPython] http://nbviewer.ipython.org/github/ipython/ipython/blob/master/examples/notebooks/Custom%20Display%20Logic.ipynb
