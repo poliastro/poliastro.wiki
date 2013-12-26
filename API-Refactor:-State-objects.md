@@ -12,12 +12,12 @@ I hesitated to include time information in them. At first, it seems reasonable b
         1. And anyway, with the revamped `Maneuver` I don't need the initial time, because I don't have to return the full initial state.
     5. Accept it.
 
-(1) and (2) smell very bad, but (3) has a couple of advantages. I don't like (4) either.
+(i) and (ii) smell very bad, but (iii) has a couple of advantages. I don't like (iv) either.
 
 ****
 
-After considering the new `Maneuver` design (see [[API Refactor: Maneuver objects]]) I think the new design would be much better, therefore setting one less downside to option (3).
+After considering the new `Maneuver` design (see [[API Refactor: Maneuver objects]]) I think the new design would be much better, therefore setting one less downside to option (iii).
 
-**PS**: Actually, if I'm not returning any `State` as part of the `Maneuver`, this whole problem doesn't exist anymore. I would just have to decide whether to pass the full `State` to `Maneuver.compute`, and it's probably safer and shorter to just do it.
+**PS**: Actually, if I'm not returning any `State` as part of the `Maneuver`, this whole problem doesn't exist anymore. I would just have to decide whether to pass the full `State` to `Maneuver.compute`, and it's probably safer and shorter to just do it - option (v).
 
 Plus, the idea of holding several states in a `State` object, similar to `Time` objects in Astropy, came up. This would be ideal for plotting for example, apart from the intermediate positions when performing maneuvers.
