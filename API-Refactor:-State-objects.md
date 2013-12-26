@@ -8,6 +8,8 @@ I hesitated to include time information in them. At first, it seems reasonable b
     2. Have two kinds of objects. I don't even know how would I call each one, but apart from that I would enter, say, a `TimelessState` and return a `Maneuver` with `State`s because I would like to know the time difference between them. I could also store it as a variable of the `Maneuver` itself but what if I have a three-impulse maneuver and I want to know the time between a-b and b-c? I only see uglyness here. Plus, it would be less intuitive.
     3. Enter `State.position` as inputs. This way I leave out time information. This has the downside that I lose the initial time and therefore is hard to rebuild a meaningful `Maneuver` in the way I thought. And also, for maneuvers where I have to specify the time of flight (Lambert) if I have to timed `State`s I would have to make the difference of the times and give it as an additional argument (which I would have to do anyway in case both `State`s are timeless).
         1. I can define a different `Maneuver`, say, one composed of burns and time lapses. The good thing about this is that it's always consistent - i.e. for `Maneuver([(ss1, dv1), (ss2, dv2)])` there's a chance it's impossible to perform, if I cannot reach `ss2` after applying `dv1` at `ss1`. Plus, computing time lapses is even more straightforward.
-    4. Accept it.
+    4. Entering timed initial `State`, but only final `State.position`. Looks ugly.
+        1. And anyway, with the revamped `Maneuver` I don't need the initial time, because I don't have to return the full initial state.
+    5. Accept it.
 
-(1) and (2) smell very bad, but (3) has a couple of advantages.
+(1) and (2) smell very bad, but (3) has a couple of advantages. I don't like (4) either.
