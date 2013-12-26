@@ -15,4 +15,6 @@ Instead, I came up with another idea: it's way simpler to just store Δv and Δt
 
 Notice I can have a nonzero `dt_1` if I want to specify a `Maneuver` whose application is delayed in time from the initial state. Otherwise I can just set it to 0.
 
+**Note**: This `.perform()` operation is less trivial than it seems, and involves selecting a method of propagation. Beautiful.
+
 The only question that remains is if I should also return the initial state. Or I can even make `State` also hold vector values, like `Time` objects, see [[API Refactor: State objects]].
