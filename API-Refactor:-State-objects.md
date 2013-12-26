@@ -13,3 +13,9 @@ I hesitated to include time information in them. At first, it seems reasonable b
     5. Accept it.
 
 (1) and (2) smell very bad, but (3) has a couple of advantages. I don't like (4) either.
+
+****
+
+After considering the new `Maneuver` design (see [[API Refactor: Maneuver objects]]) I think the new design would be much better, therefore setting one less downside to option (3).
+
+Plus, the idea of holding several states in a `State` object, similar to `Time` objects in Astropy, came up. This would be ideal for plotting for example, apart from the intermediate positions when performing maneuvers.
