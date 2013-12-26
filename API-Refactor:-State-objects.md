@@ -18,6 +18,6 @@ I hesitated to include time information in them. At first, it seems reasonable b
 
 After considering the new `Maneuver` design (see [[API Refactor: Maneuver objects]]) I think the new design would be much better, therefore setting one less downside to option (3).
 
-**PS**: Actually, if I'm not returning any state as part of the `Maneuver`, this whole problem doesn't exist anymore. I would just have to decide whether to pass the full `State` to `Maneuver.compute`, and it's probably safer and shorter to just do it.
+**PS**: Actually, if I'm not returning any `State` as part of the `Maneuver`, this whole problem doesn't exist anymore. I would just have to decide whether to pass the full `State` to `Maneuver.compute`, and it's probably safer and shorter to just do it.
 
 Plus, the idea of holding several states in a `State` object, similar to `Time` objects in Astropy, came up. This would be ideal for plotting for example, apart from the intermediate positions when performing maneuvers.
