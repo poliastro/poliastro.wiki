@@ -21,4 +21,4 @@ The only question that remains is if I should also return the initial state. Or 
 
 ****
 
-Consider that a `Maneuver` can be represented too as a vector of times and a vector of Δv. This is interesting because imagine I have a dense vector of times and all Δv are zero: **the use case for plotting**! And I can extend this approach for a Maneuver too and plot a complete mission. Think about it: this is a hint that a Maneuver can be a more general form of something (or a subclass or something).
+Consider that a `Maneuver` can be represented too as a vector of times and a vector of Δv. This is interesting because imagine I have a dense vector of times and all Δv are zero: **the use case for plotting an orbit**! And I can extend this approach for the case when there are actual burs too and plot a complete mission. Think about it: this is a hint that a Maneuver can be a more general form of something (or a subclass or something).
