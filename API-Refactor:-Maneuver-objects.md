@@ -1,0 +1,18 @@
+The `Maneuver` objects would represent a transition between two states via an intermediate set of instantaneous burns.
+
+As explained in [[API Refactor: State objects]] I first thought of `Maneuver` objects in this way:
+
+`Maneuver([(ss_1, dv_1), (ss_2, dv_2), (ss_3, dv_3)])`
+
+That is: a Δv is performed at a specific `State`. But I found this can be problematic in some ways:
+
+* There's a chance someone tries to build an impossible `Maneuver`, i.e. `ss_2` is unreachable from `ss_1`. I would have to check within a given tolerance at instantiation time.
+* This checking depends strongly on the propagator. It's clear that perturbations would affect the `Maneuver`.
+
+Instead, I came up with another idea: it's way simpler to just store Δv and Δt. This way, the maneuver is always possible, and to compute the intermediate states I could just simply do something like this:
+
+`ss_initial, ss_a, ss_b, ss_final = Maneuver([(dt_1, dv_1), (dt_2, dv_2)]).perform(ss_initial)`
+
+Notice I can have a nonzero `dt_1` if I want to specify a `Maneuver` whose application is delayed in time from the initial state. Otherwise I can just set it to 0.
+
+The only question that remains is if I should also return the initial state. Or I can even make `State` also hold vector values, like `Time` objects, see [[API Refactor: State objects]].
