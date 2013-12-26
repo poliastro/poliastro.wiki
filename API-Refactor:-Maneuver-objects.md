@@ -18,3 +18,7 @@ Notice I can have a nonzero `dt_1` if I want to specify a `Maneuver` whose appli
 **Note**: This `.perform()` operation is less trivial than it seems, and involves selecting a method of propagation. Beautiful.
 
 The only question that remains is if I should also return the initial state. Or I can even make `State` also hold vector values, like `Time` objects, see [[API Refactor: State objects]].
+
+****
+
+Consider that a `Maneuver` can be represented too as a vector of times and a vector of Δv. This is interesting because imagine I have a dense vector of times and all Δv are zero: **the use case for plotting**! And I can extend this approach for a Maneuver too and plot a complete mission. Think about it: this is a hint that a Maneuver can be a more general form of something (or a subclass or something).
