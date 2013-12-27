@@ -46,7 +46,9 @@ The implementation is quite smart:
 
 https://github.com/astropy/astropy/blob/v0.3.x/astropy/time/core.py#L546
 
-There are several subclasses of `Time`, each one holding a representation of the object, and overriding `__getattr__` they manage to return the right one. Overall things are more complex but you get the idea.
+There are several subclasses of `Time`, each one holding a representation of the object, and overriding `__getattr__` they manage to return the right one. Overall things are more complex but you get the idea. It uses black magic though, iterating over the module `locals()`:
+
+https://github.com/astropy/astropy/blob/v0.3.x/astropy/time/core.py#L1652
 
 ****
 
