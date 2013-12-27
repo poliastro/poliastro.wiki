@@ -21,3 +21,43 @@ After considering the new `Maneuver` design (see [[API Refactor: Maneuver object
 **PS**: Actually, if I'm not returning any `State` as part of the `Maneuver`, this whole problem doesn't exist anymore. I would just have to decide whether to pass the full `State` to `Maneuver.compute`, and it's probably safer and shorter to just do it - option (v).
 
 Plus, the idea of holding several states in a `State` object, similar to `Time` objects in Astropy, came up. This would be ideal for plotting for example, apart from the intermediate positions when performing maneuvers.
+
+****
+
+These combinations of orbital elements are accepted as input:
+
+* a, e, i, Ω, ω, ν
+* a, e, i, Ω, ω, M
+
+In particular:
+
+* I'm not accepting eccentric (Æ), parabolic (B) or hyperbolic (H) anomaly as input, for one reason: the rest of the elements might not be consistent.
+* I'm not accepting longitude of periapsis, argument of latitude or mean longitude: for singular orbits, either I will provide helper functions (like `State.circular`, see [[API Refactor: Hohmann]]) or I will ask the user to convert on input.
+
+Regarding which info will I store and return, `ss.coe()` stands for classical and `ss.eqe()` for equinoctial elements. If I want to forget about equinoctial, I can use `ss.elements()` for now. I have these options:
+
+1. Always return what was stored. Predictable, but beware of operations between states.
+2. Always store ν. Return ν, unless requested (for example, as a parameter of the function).
+3. Always store M. Return M, unless requested (for example, as a parameter of the function).
+
+I would prefer **not** to store redundant information in the object, i.e. if COE are given, don't store also time of periapsis, mean longitude or r and v vectors. Inspired by Astropy `Time` objects, `State` can have a value (the one given by input) and then convert to other representations on the fly.
+
+The implementation is quite smart:
+
+https://github.com/astropy/astropy/blob/v0.3.x/astropy/time/core.py#L546
+
+There are several subclasses of `Time`, each one holding a representation of the object, and overriding __getitem__ they manage to return the right one. Overall things are more complex but you get the idea.
+
+****
+
+While writing the implementation, accounting for all possible failures proved to be more difficult than expected (talking about singularities when using classical orbital elements).
+
+Always asking for non-singular elements and handle only those is not acceptable, because they are far less intuitive and Keplerian elements work for most of the cases anyway.
+
+Suppose r and v are introduced for a singular orbit: equatorial (no line of nodes) and/or circular (no periapsis). Then elements must be returned.
+
+1. Return Keplerian elements, with corresponding undefined ones (RAAN or argument of periapsis) set to zero and using the true anomaly to "fill" the angle. Always consistent.
+2. Return Keplerian elements, changing RAAN or argument of periapsis by longitude of periapsis, argument of latitude or mean longitude when needed.
+3. Return another set of elements, e.g. equinoctial elements.
+
+I prefer option (1). This way something like `ss.elements` or `ss.coe` always means `(a, ecc, inc, raan, argp, nu)`.
