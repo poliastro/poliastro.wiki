@@ -114,3 +114,10 @@ Suppose r and v are introduced for a singular orbit: equatorial (no line of node
 3. Return another set of elements, e.g. equinoctial elements.
 
 I prefer option (1). This way something like `ss.elements` or `ss.coe` always means `(a, ecc, inc, raan, argp, nu)`.
+
+## Further improvements
+
+I think a main goal could be: never ever have to remember the order of the returned elements. That means two things:
+
+* If there is a case where I have to do `a, ecc, inc, raan, argp, nu = ss.coe` there is something wrong.
+* I should always be able to retrieve individual elements: `ss.a`, `ss.lonper`.
