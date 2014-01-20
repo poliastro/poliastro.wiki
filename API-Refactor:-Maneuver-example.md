@@ -5,9 +5,7 @@ Notice that I don't know in advance the size of that orbit (it's part of the que
 ```
 from poliastro import *
 
-parking = State.circular(Earth, alt=500 * u.km, i=30 * u.deg)
-final_circular = State.circular(Earth, a=7000 * u.km, inc=80 * u.deg,
-                                arglat=180 * u.deg)  # Notice I'm setting arglat in advance
+parking = State.circular(Earth, alt=500 * u.km, i=30 * u.deg, arglat=180 * u.deg)
 
 # Option a) bielliptic transfer + inclination change
 
@@ -23,60 +21,29 @@ final_circular = State.circular(Earth, a=7000 * u.km, inc=80 * u.deg,
 # probably not rely on the final position in the very
 # first place.
 
-intermediate_1 = State.circular(Earth, a=7000 * u.km, inc=30 * u.deg,
-                                arglat=180 * u.deg)
+# Options
 
-man_hohmann = Maneuver.compute(parking, intermediate_1, method='hohmann')
-# I specified coaligned positions in advance so no problems here.
-# For discussion about relaxation of this condition see notes.
+man_a = Maneuver.hohmann(parking, a=7000 * u.km)
+intermediate_1 = man_a.perform()  # Notice the intermediate calculation
+man_a += Maneuver.inclination(intermediate_1, inc=80 * u.deg)
 
-# The point is that here I *know* the intermediate steps, I just
-# want to compute the cost of the corresponding maneuvers!
+man_a = Maneuver.hohmann(parking, a=7000 * u.km)
+man_a += Maneuver.inclination(man_a.final_state, inc=80 * u.deg)  # Notice how this is the same as above
 
-# Now comes the next question: the change of inclination
-man_1 = man_hohmann + Maneuver.compute(intermediate_1, final_circular,
-                                       method='inclination-only')
+man_a, intermediate_1 = Maneuver.hohmann(parking, a=7000 * u.km)
+man_a += Maneuver.inclination(intermediate_1, inc=80 * u.deg)[0]  # Notice the ugly index
 
-man_1 = man_hohmann + Maneuver.change_inclination(intermediate_1, inc=80 * u.deg)
+man_a = Maneuver.hohmann(parking, a=7000 * u.km)
+man_a.extend(Maneuver.inclination, inc=80 * u.deg)  # Notice the weird syntax
 
-# Dismissed, see notes
-#ss_changed, man_inc = intermediate_1.change_inc(80 * u.deg)
-#man_1 = man_hohmann + man_inc
-#ss_changed, man_inc = intermediate.change(inc=80 * u.deg)
-#man_1 = man_hohmann + man_inc
+man_a = Maneuver.hohmann(parking, a=7000 * u.km)
+man_a.extend(man_a.inclination, inc=80 * u.deg)  # Notice how this is slightly briefer and weirder
 
-```
-
-### Inclination change
-
-Notice that an inclination change can occur only at the nodes!
-
-* Option 1: Big overkill. I have to check if initial and final orbit exactly the same (except inclination) and if I am at the nodes. Pro: not a new function to learn.
-* Option 2: Seems the most reasonable. Keeps the code in the same place. I could even wait for a nodal crossing, thus returning a delayed maneuver. I don't like the wording right now, but that's fair.
-* Option 3 and 4: Obvious syntax burden, mixes responsibilities and invites to think about other strange changes. I think I should completely dismiss the idea of having these sort of methods there.
-
-Chosen `Maneuver`, perhaps I should relax the assumption that `compute` must accept two `State`s. See it this way:
-
-* To compute a change of inclination, I can just pass the initial state, the new inclination (or delta).
-* To compute a Hohmann transfer, I can just pass the initial state and the new semimajor axis, which is the only thing I care.
-* To compute a bielliptic transfer, do like Hohmann but with the additional intermediate semimajor axis.
-
-Advantages:
-
-* Less preconditions to check.
-* Less initialization.
-* The method stops getting in my way, and starts actually helping me.
-
-I could even forget about `compute` altogether and provide ad-hoc methods, which need-not a common interface:
+man_a = Maneuver.hohmann(parking, a=7000 * u.km)
+man_a += man_a.inclination(inc=80 * u.deg)  # Notice the implicit thing
+# Here Maneuver.inclination and Maneuver().inclination mean different things I think...
 
 ```
-Maneuver.inclination(state1, inc=state1.inc + 5 * u.deg)
-Maneuver.hohmann(state1, a=9000 * u.km)  # Accepts a, p, R...? -> Complicates code
-Maneuver.bielliptic(state1, a_i=20000 * u.km, a=9000 * u.km)  # Watch out with the naming
-Maneuver.lambert(state1, state2)  # Two full timed states
-```
-
-Plus, it's nice to have the possibility to accept several parameters, but be careful because it complicates the code.
 
 ## Other ideas
 
