@@ -9,19 +9,28 @@ from poliastro import *
 
 parking = State.circular(Earth, alt=500 * u.km, i=30 * u.deg, arglat=180 * u.deg)
 
-p = Orbit(parking)
-p.hohmann(a=7000 * u.km)
-p.inc_change(inc=80 * u.deg)
-p.propagate()  # Propagates until last event by default
+# Option a) Bielliptic transfer + inclination change
 
-print(p.state)  # Updated after propagation
-print(p.time_of_flight)  # Added up after propagation
-print(p.total_cost)  # Added up after all maneuvers
+pass
 
-# Internally,
+# Here I may try some different values for the intermediate
+# transfer orbit. *Or* I can create a function to verify
+# in which conditions this is preferable to a Hohmann transfer.
+
+# Option b) Hohmann transfer + inclination change
+
+p_b = Orbit(parking)
+p_b.hohmann(a=7000 * u.km)
+p_b.inc_change(inc=80 * u.deg)
+
+print(p_b.state)  # Updated after propagation
+print(p_b.time_of_flight)  # Added up after propagation
+print(p_b.total_cost)  # Added up after all maneuvers
+
+# Internally, the State is propagated after the maneuver is added
 #p1 = Orbit(parking)
 #p2 = Orbit(parking)
-#p1.propagate(); p1.add_maneuver(Maneuver.hohmann(p.state, a=7000 * u.km))
+#p1.add_maneuver(Maneuver.hohmann(p.state, a=7000 * u.km)); p1.propagate()
 #p2.hohmann(a=7000 * u.km)
 #p1 == p2
 
