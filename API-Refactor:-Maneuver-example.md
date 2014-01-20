@@ -23,25 +23,6 @@ pass
 # probably not rely on the final position in the very
 # first place.
 
-# Options
-
-man_hoh, intermediate_1 = Maneuver.hohmann(parking, a=7000 * u.km)
-man_inc, final_circular = Maneuver.inclination(intermediate_1, inc=80 * u.deg)
-man_b = man_hoh + man_inc
-# Fair enough
-
-# Wouldn't it be awesome to do *Maneuver chaining* though? I see a pattern
-# here: I always seek the initial and final state of the Maneuver. Maybe
-# it doesn't make sense to not store them.
-
-Maneuver.hohmann(parking, a=7000 * u.km).inclination(inc=80 * u.deg)
-
-# Notice though the signature of Maneuver.transfer and Maneuver().transfer
-# are not the same: the former accepts a State, the latter doesn't!
-
-# Something is clearly wrong with these class/static methods, as they are
-# again getting in my way.
-
 man = Maneuver(parking).hohmann(a=7000 * u.km).inclination(inc=80 * u.deg)
 man.total_cost()
 man.time_of_flight()
@@ -70,9 +51,8 @@ man = Maneuver(parking).hohmann(a=7000 * u.km)
                        .inclination(inc=80 * u.deg)
                        .circularize()  # Notice I added this here
 
-# Even more:
-man.states()  # Compute all intermediate states, including last one!
-# Internally, this is just propagating and propagating.
+man.states()  # Compute all intermediate states, including first and last
+# Internally, this is just propagating.
 # I can see you whining because you may compute states twice -
 # fear no more! You can cache them in the implementation.
 man.states()[-1]  # Also works for final state
@@ -81,6 +61,23 @@ man.states()[-1]  # Also works for final state
 # to decouple propagation from maneuver computation. People
 # might end up doing this to propagate an orbit:
 Maneuver(state, [(1 * u.h, [0, 0, 0] * u.km / u.s)]).final_state()
+
+# IDEA! Pass the propagator as a first argument, or leave it by default!
+from propagators import kepler
+Maneuver(state, propagator=kepler)
+# All subsequent chained methods use the same propagator
+man0.propagate()  # Finds final state (parking in this case)
+man1.propagate()  # Finds final state (state after Hohmann transfer)
+man2.propagate()  # Finds final state
+man2.propagate(t=man2.tof)  # Finds final state
+man2.propagate(t=2 * u.h)  # State after two hours (can be before or after final state)
+
+# So what if I change the bloody name and just call it Orbit?
+final = Orbit(parking).hohmann(a=7000 * u.km).propagate()
+
+# The only problem I see is that, if I specify a dt, the final state
+# might not be covered
+Orbit(parking).hohmann(a=7000 * u.km).propagate(dt=1000 * u.year)  # What should this be?
 
 ```
 
