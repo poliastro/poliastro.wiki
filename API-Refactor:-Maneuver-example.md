@@ -2,6 +2,35 @@ This is a rough idea on how I'd like to solve the problem of putting a satellite
 
 Notice that I don't know in advance the size of that orbit (it's part of the question), so for now I can assume it will have a = 7000 km, though this is not the correct answer.
 
+After the [[API Refactor: Summary and recap]], new ideas:
+
+```
+from poliastro import *
+
+parking = State.circular(Earth, alt=500 * u.km, i=30 * u.deg, arglat=180 * u.deg)
+
+p = Orbit(parking)
+p.hohmann(a=7000 * u.km)
+p.inc_change(inc=80 * u.deg)
+p.propagate()  # Propagates until last event by default
+
+print(p.state)  # Updated after propagation
+print(p.time_of_flight)  # Added up after propagation
+print(p.total_cost)  # Added up after all maneuvers
+
+# Internally,
+#p1 = Orbit(parking)
+#p2 = Orbit(parking)
+#p1.propagate(); p1.add_maneuver(Maneuver.hohmann(p.state, a=7000 * u.km))
+#p2.hohmann(a=7000 * u.km)
+#p1 == p2
+
+```
+
+### Previous developments
+
+Here are some previous ideas I had before developing the above method.
+
 ```
 from poliastro import *
 
@@ -78,28 +107,6 @@ final = Orbit(parking).hohmann(a=7000 * u.km).propagate()
 # The only problem I see is that, if I specify a dt, the final state
 # might not be covered
 Orbit(parking).hohmann(a=7000 * u.km).propagate(dt=1000 * u.year)  # What should this be?
-
-```
-
-## Recap
-
-After the [[API Refactor: Summary and recap]], new ideas:
-
-```
-from poliastro import *
-
-parking = State.circular(Earth, alt=500 * u.km, i=30 * u.deg, arglat=180 * u.deg)
-
-# Option 1
-
-p = Orbit(parking)
-p.hohmann(a=7000 * u.km)
-p.inc_change(inc=80 * u.deg)
-p.propagate()  # Propagates until last event by default
-
-print(p.state)  # Updated after propagation
-print(p.time_of_flight)  # Added up after propagation
-print(p.total_cost)  # Added up after all maneuvers
 
 ```
 
