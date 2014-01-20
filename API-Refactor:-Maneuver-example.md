@@ -23,25 +23,34 @@ parking = State.circular(Earth, alt=500 * u.km, i=30 * u.deg, arglat=180 * u.deg
 
 # Options
 
-man_a = Maneuver.hohmann(parking, a=7000 * u.km)
-intermediate_1 = man_a.perform()  # Notice the intermediate calculation
-man_a += Maneuver.inclination(intermediate_1, inc=80 * u.deg)
+man_hoh, intermediate_1 = Maneuver.hohmann(parking, a=7000 * u.km)
+man_inc, final_circular = Maneuver.inclination(intermediate_1, inc=80 * u.deg)
+man_a = man_hoh + man_inc
+# Fair enough
 
-man_a = Maneuver.hohmann(parking, a=7000 * u.km)
-man_a += Maneuver.inclination(man_a.final_state, inc=80 * u.deg)  # Notice how this is the same as above
+#man_a = Maneuver.hohmann(parking, a=7000 * u.km)
+#intermediate_1 = man_a.perform(parking)  # Notice the intermediate calculation
+#man_a += Maneuver.inclination(intermediate_1, inc=80 * u.deg)
+# Dismissed - don't like to repeat parking twice
 
-man_a, intermediate_1 = Maneuver.hohmann(parking, a=7000 * u.km)
-man_a += Maneuver.inclination(intermediate_1, inc=80 * u.deg)[0]  # Notice the ugly index
+#man_a = Maneuver.hohmann(parking, a=7000 * u.km)
+#man_a += Maneuver.inclination(man_a.final_state, inc=80 * u.deg)  # Notice how this is the same as above
+# Dismissed - final state depends on initial state, Maneuvers are free of that
 
-man_a = Maneuver.hohmann(parking, a=7000 * u.km)
-man_a.extend(Maneuver.inclination, inc=80 * u.deg)  # Notice the weird syntax
+#man_a, intermediate_1 = Maneuver.hohmann(parking, a=7000 * u.km)
+#man_a += Maneuver.inclination(intermediate_1, inc=80 * u.deg)[0]  # Notice the ugly index
+# Dismissed - don't like the ugly index
 
-man_a = Maneuver.hohmann(parking, a=7000 * u.km)
-man_a.extend(man_a.inclination, inc=80 * u.deg)  # Notice how this is slightly briefer and weirder
+#man_a = Maneuver.hohmann(parking, a=7000 * u.km)
+#man_a.extend(Maneuver.inclination, inc=80 * u.deg)  # Notice the weird syntax
+#man_a = Maneuver.hohmann(parking, a=7000 * u.km)
+#man_a.extend(man_a.inclination, inc=80 * u.deg)  # Notice how this is slightly briefer and weirder
+# Dismissed - weird
 
-man_a = Maneuver.hohmann(parking, a=7000 * u.km)
-man_a += man_a.inclination(inc=80 * u.deg)  # Notice the implicit thing
+#man_a = Maneuver.hohmann(parking, a=7000 * u.km)
+#man_a += man_a.inclination(inc=80 * u.deg)  # Notice the implicit thing
 # Here Maneuver.inclination and Maneuver().inclination mean different things I think...
+# Dismissed - failed semantics
 
 ```
 
