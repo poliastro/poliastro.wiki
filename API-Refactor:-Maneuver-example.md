@@ -30,9 +30,21 @@ print(p_b.total_cost)  # Added up after all maneuvers
 # Internally, the State is propagated after the maneuver is added
 #p1 = Orbit(parking)
 #p2 = Orbit(parking)
-#p1.add_maneuver(Maneuver.hohmann(p.state, a=7000 * u.km)); p1.propagate()
+#p1._add_maneuver(Maneuver.hohmann(p.state, a=7000 * u.km)); p1.propagate()
 #p2.hohmann(a=7000 * u.km)
 #p1 == p2
+
+# Option c) First Hohmann impulse + combined maneuver (inclination change + circularization)
+
+p_c = Orbit(parking)
+hohmann_1, hohmann_2 = Maneuver.hohmann(parking, a=7000 * u.km)
+p_c.impulse(hohmann_1)
+p_c.inc_change(inc=80 * u.deg)
+p_c.impulse(hohmann_2)  # p_c.circularize()
+
+print(p_c.state)
+print(p_c.time_of_flight)
+print(p_c.total_cost)
 
 ```
 
