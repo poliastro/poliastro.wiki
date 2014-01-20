@@ -86,24 +86,20 @@ Orbit(parking).hohmann(a=7000 * u.km).propagate(dt=1000 * u.year)  # What should
 After the [[API Refactor: Summary and recap]], new ideas:
 
 ```
+from poliastro import *
+
 parking = State.circular(Earth, alt=500 * u.km, i=30 * u.deg, arglat=180 * u.deg)
 
-man_hohmann = Maneuver.hohmann(parking, a=7000 * u.km)  # Going back to what I had
+# Option 1
 
-orbit = Orbit(parking)  # I can also forget about chaining
-orbit.add_maneuver(man_hohmann)
-orbit.propagate()
+p = Orbit(parking)
+p.hohmann(a=7000 * u.km)
+p.inc_change(inc=80 * u.deg)
+p.propagate()  # Propagates until last event by default
 
-transfer_orbit = orbit.state
-
-man_inc = Maneuver.inclination(transfer_orbit, inc=80 * u.deg)
-
-orbit.add_maneuver(man_inc)
-orbit.propagate()
-
-# I see no direct way to compute total cost or time of flight
-
-final = orbit.state
+print(p.state)  # Updated after propagation
+print(p.time_of_flight)  # Added up after propagation
+print(p.total_cost)  # Added up after all maneuvers
 
 ```
 
