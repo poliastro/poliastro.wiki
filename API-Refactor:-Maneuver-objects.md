@@ -9,6 +9,8 @@ Notice I can have a nonzero `dt_1` if I want to specify a `Maneuver` whose appli
 There are several helper functions to compute the impulses from well known maneuvers:
 
 ```
+from poliastro import *
+
 Maneuver.inclination(state1, inc=state1.inc + 5 * u.deg)
 Maneuver.hohmann(state1, a=9000 * u.km)
 Maneuver.bielliptic(state1, a_i=20000 * u.km, a=9000 * u.km)
