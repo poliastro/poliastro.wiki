@@ -47,6 +47,7 @@ man_a += man_a.inclination(inc=80 * u.deg)  # Notice the implicit thing
 
 ## Other ideas
 
+* Are `Maneuver` objects mutable?
 * `Maneuver` objects can be sliceable! I just have to [define the `__getitem__` method](http://docs.python.org/3/reference/datamodel.html#object.__getitem__) or subclass conveniently.
 * Now that I think of it... aren't `Maneuver` objects just tuples? **Answer**: No! they also define properties/methods like `total_cost` and `total_time_of_flight`.
 * It got obvious I didn't put too much thinking on the implementation on `Maneuver` yet, but be sure don't overcomplicate the thing because it's seriously dangerous - i.e. no `__slots__` or strange things.
@@ -56,7 +57,6 @@ man_a += man_a.inclination(inc=80 * u.deg)  # Notice the implicit thing
   * Return `Maneuver([(0, dv1), (t_transfer_hohmann, dv2), (t_propagation, 0)])` to still reach the final state.
   * Not reach the final state, but one in the same orbit with a different position. Awkward.
 * What happened to the old idea of summing `State1 + Maneuver = State2`? **Answer**: see [[API Refactor: Maneuver objects]] for the definition of the `perform()` method.
-* Should `Maneuver.compute` return a `Maneuver` **and** the final `State`? **Answer**: Not really, I'm already providing it as argument.
 * Should `circularize` be part of `State` objects (hence returning the circularized state) or the `Maneuver` objects (hence returning the necessary maneuver)? Or, similarly as the question above, should really be in `Maneuver` and return both? Because:
   * `state.circularize()` returning `State, Maneuver` feels weird. **Note**: Or maybe not, if all the *methods* of a `State` which change it must return the corresponding `Maneuver` too.
     * This invites to other methods like `state.change_inclination()` or `state.change_ANY_PROPERTY()`. Beware.
