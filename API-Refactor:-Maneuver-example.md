@@ -48,6 +48,12 @@ print(p_c.total_cost)
 
 ```
 
+### Propagating and plotting
+
+The only thing I'm missing from this approach (found after many hours of iteration) is a straightforward way to plot the orbit. For example [Plyades stores the whole propagation](https://github.com/helgee/plyades/blob/master/plyades/orbit.py) in the Orbit object using a little dt. The trick is that it's assuming elliptic orbits, so it's straightforward to vectorize: there's only one single line loop to convert mean anomaly to eccentric anomaly. For sure I'm integrating a better propagator.
+
+Problem is that perhaps is a huge waste of resources storing the whole propagation data if I'm not requesting it (for example, if I'm only interested in the final state or the cost of the maneuvers), but if I don't do it I'd have to rewind the `Orbit` object and re-propagate it. Thus it would be interesting to store the initial state.
+
 ### Previous developments
 
 Here are some previous ideas I had before developing the above method.
