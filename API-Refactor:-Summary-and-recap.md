@@ -12,6 +12,6 @@ orbit = Orbit(parking).hohmann(a=7000 * u.km)
 
 for event in orbit.events():
     print(event)
-    orbit.propagate(until=event)
+    orbit.propagate(until=event)  # Orbit is stateful!
 
 ```
