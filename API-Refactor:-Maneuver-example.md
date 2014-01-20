@@ -81,6 +81,32 @@ Orbit(parking).hohmann(a=7000 * u.km).propagate(dt=1000 * u.year)  # What should
 
 ```
 
+## Recap
+
+After the [[API Refactor: Summary and recap]], new ideas:
+
+```
+parking = State.circular(Earth, alt=500 * u.km, i=30 * u.deg, arglat=180 * u.deg)
+
+man_hohmann = Maneuver.hohmann(parking, a=7000 * u.km)  # Going back to what I had
+
+orbit = Orbit(parking)  # I can also forget about chaining
+orbit.add_maneuver(man_hohmann)
+orbit.propagate()
+
+transfer_orbit = orbit.state
+
+man_inc = Maneuver.inclination(transfer_orbit, inc=80 * u.deg)
+
+orbit.add_maneuver(man_inc)
+orbit.propagate()
+
+# I see no direct way to compute total cost or time of flight
+
+final = orbit.state
+
+```
+
 ## Other ideas
 
 * Are `Maneuver` objects mutable?
