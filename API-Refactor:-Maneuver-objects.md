@@ -17,6 +17,14 @@ Maneuver.bielliptic(state1, a_i=20000 * u.km, a=9000 * u.km)
 Maneuver.lambert(state1, state2)  # Two full timed states
 ```
 
+### Properties and methods
+
+Some properties and methods:
+
+* `.combine()`: performs a vector sum of adjacent impulses to reduce total cost. Returns a new `Maneuver`.
+* `.total_cost`
+* `.time_of_flight`
+
 ****
 
 Consider that a `Maneuver` can be represented too as a vector of times and a vector of Δv. This is interesting because imagine I have a dense vector of times and all Δv are zero: **the use case for plotting an orbit**! And I can extend this approach for the case when there are actual burs too and plot a complete mission. Think about it: this is a hint that a Maneuver can be a more general form of something (or a subclass or something).
