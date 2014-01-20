@@ -23,4 +23,4 @@ Consider that a `Maneuver` can be represented too as a vector of times and a vec
 
 ***
 
-**Future**: It's easy to extend this concept to continuous-thrust maneuvers.
+**Future**: It's easy to extend this concept to continuous-thrust maneuvers. Possibility would be admitting (t, Δv, duration=0) or (t, `Impulse`) to generalize for non instantaneous burns.
