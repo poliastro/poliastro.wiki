@@ -92,3 +92,19 @@ Orbit(parking).hohmann(a=7000 * u.km).propagate(dt=1000 * u.year)  # What should
 Related:
 
 * There's tons of duplicated code in Hohmann transfers, bielliptic transfers and just circularization maneuvers because all involve similar operations. I see an opportunity to refactor.
+
+****
+
+
+Crazy idea while I was thinking of SimPy and generators:
+
+```
+orbit = Orbit(parking).hohmann(a=7000 * u.km)
+                      .inclination(inc=80 * u.deg)
+                      .circularize()
+
+for event in orbit.events():
+    print(event)
+    orbit.propagate(until=event)  # Orbit is stateful!
+
+```
