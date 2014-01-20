@@ -9,6 +9,8 @@ parking = State.circular(Earth, alt=500 * u.km, i=30 * u.deg, arglat=180 * u.deg
 
 # Option a) bielliptic transfer + inclination change
 
+pass
+
 # Here I may try some different values for the intermediate
 # transfer orbit. *Or* I can create a function to verify
 # in which conditions this is preferable to a Hohmann transfer.
@@ -25,30 +27,37 @@ parking = State.circular(Earth, alt=500 * u.km, i=30 * u.deg, arglat=180 * u.deg
 
 man_hoh, intermediate_1 = Maneuver.hohmann(parking, a=7000 * u.km)
 man_inc, final_circular = Maneuver.inclination(intermediate_1, inc=80 * u.deg)
-man_a = man_hoh + man_inc
+man_b = man_hoh + man_inc
 # Fair enough
 
-#man_a = Maneuver.hohmann(parking, a=7000 * u.km)
-#intermediate_1 = man_a.perform(parking)  # Notice the intermediate calculation
-#man_a += Maneuver.inclination(intermediate_1, inc=80 * u.deg)
+# Wouldn't it be awesome to do *Maneuver chaining* though? I see a pattern
+# here: I always seek the initial and final state of the Maneuver. Maybe
+# it doesn't make sense to not store them.
+
+man_b, final_circular = Maneuver.hohmann(parking, a=7000 * u.km)
+                                .inclination(inc=80 * u.deg)
+
+#man_b = Maneuver.hohmann(parking, a=7000 * u.km)
+#intermediate_1 = man_b.perform(parking)  # Notice the intermediate calculation
+#man_b += Maneuver.inclination(intermediate_1, inc=80 * u.deg)
 # Dismissed - don't like to repeat parking twice
 
-#man_a = Maneuver.hohmann(parking, a=7000 * u.km)
-#man_a += Maneuver.inclination(man_a.final_state, inc=80 * u.deg)  # Notice how this is the same as above
+#man_b = Maneuver.hohmann(parking, a=7000 * u.km)
+#man_b += Maneuver.inclination(man_b.final_state, inc=80 * u.deg)  # Notice how this is the same as above
 # Dismissed - final state depends on initial state, Maneuvers are free of that
 
-#man_a, intermediate_1 = Maneuver.hohmann(parking, a=7000 * u.km)
-#man_a += Maneuver.inclination(intermediate_1, inc=80 * u.deg)[0]  # Notice the ugly index
+#man_b, intermediate_1 = Maneuver.hohmann(parking, a=7000 * u.km)
+#man_b += Maneuver.inclination(intermediate_1, inc=80 * u.deg)[0]  # Notice the ugly index
 # Dismissed - don't like the ugly index
 
-#man_a = Maneuver.hohmann(parking, a=7000 * u.km)
-#man_a.extend(Maneuver.inclination, inc=80 * u.deg)  # Notice the weird syntax
-#man_a = Maneuver.hohmann(parking, a=7000 * u.km)
-#man_a.extend(man_a.inclination, inc=80 * u.deg)  # Notice how this is slightly briefer and weirder
+#man_b = Maneuver.hohmann(parking, a=7000 * u.km)
+#man_b.extend(Maneuver.inclination, inc=80 * u.deg)  # Notice the weird syntax
+#man_b = Maneuver.hohmann(parking, a=7000 * u.km)
+#man_b.extend(man_b.inclination, inc=80 * u.deg)  # Notice how this is slightly briefer and weirder
 # Dismissed - weird
 
-#man_a = Maneuver.hohmann(parking, a=7000 * u.km)
-#man_a += man_a.inclination(inc=80 * u.deg)  # Notice the implicit thing
+#man_b = Maneuver.hohmann(parking, a=7000 * u.km)
+#man_b += man_b.inclination(inc=80 * u.deg)  # Notice the implicit thing
 # Here Maneuver.inclination and Maneuver().inclination mean different things I think...
 # Dismissed - failed semantics
 
