@@ -26,3 +26,28 @@ Consider that a `Maneuver` can be represented too as a vector of times and a vec
 ***
 
 **Future**: It's easy to extend this concept to continuous-thrust maneuvers.
+
+***
+
+perhaps I should relax the assumption that `compute` must accept two `State`s. See it this way:
+
+* To compute a change of inclination, I can just pass the initial state, the new inclination (or delta).
+* To compute a Hohmann transfer, I can just pass the initial state and the new semimajor axis, which is the only thing I care.
+* To compute a bielliptic transfer, do like Hohmann but with the additional intermediate semimajor axis.
+
+Advantages:
+
+* Less preconditions to check.
+* Less initialization.
+* The method stops getting in my way, and starts actually helping me.
+
+I could even forget about `compute` altogether and provide ad-hoc methods, which need-not a common interface:
+
+```
+Maneuver.inclination(state1, inc=state1.inc + 5 * u.deg)
+Maneuver.hohmann(state1, a=9000 * u.km)  # Accepts a, p, R...? -> Complicates code
+Maneuver.bielliptic(state1, a_i=20000 * u.km, a=9000 * u.km)  # Watch out with the naming
+Maneuver.lambert(state1, state2)  # Two full timed states
+```
+
+Plus, it's nice to have the possibility to accept several parameters, but be careful because it complicates the code.
