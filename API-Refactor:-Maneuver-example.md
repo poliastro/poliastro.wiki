@@ -7,7 +7,7 @@ After the [[API Refactor: Summary and recap]], new ideas:
 ```
 from poliastro import *
 
-parking = State.circular(Earth, alt=500 * u.km, i=30 * u.deg, arglat=180 * u.deg)
+parking = State.circular(Earth, alt=500 * u.km, i=30 * u.deg, arglat=0 * u.deg)
 
 # Option a) Bielliptic transfer + inclination change
 
