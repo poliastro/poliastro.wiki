@@ -11,11 +11,11 @@ parking = State.circular(Earth, alt=500 * u.km, i=30 * u.deg, arglat=180 * u.deg
 
 # Option a) Bielliptic transfer + inclination change
 
-pass
-
 # Here I may try some different values for the intermediate
 # transfer orbit. *Or* I can create a function to verify
 # in which conditions this is preferable to a Hohmann transfer.
+
+pass
 
 # Option b) Hohmann transfer + inclination change
 
