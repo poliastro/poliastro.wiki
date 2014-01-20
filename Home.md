@@ -2,7 +2,7 @@ Welcome to the poliastro wiki!
 
 ## API Refactor
 
-* [[API Refactor: Summary]]
+* [[API Refactor: Summary and recap]]
 * [[API Refactor: State objects]]
 * [[API Refactor: Maneuver objects]]
 
