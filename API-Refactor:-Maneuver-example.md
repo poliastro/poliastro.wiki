@@ -34,32 +34,28 @@ man_b = man_hoh + man_inc
 # here: I always seek the initial and final state of the Maneuver. Maybe
 # it doesn't make sense to not store them.
 
-man_b, final_circular = Maneuver.hohmann(parking, a=7000 * u.km)
-                                .inclination(inc=80 * u.deg)
+Maneuver.hohmann(parking, a=7000 * u.km).inclination(inc=80 * u.deg)
 
-#man_b = Maneuver.hohmann(parking, a=7000 * u.km)
-#intermediate_1 = man_b.perform(parking)  # Notice the intermediate calculation
-#man_b += Maneuver.inclination(intermediate_1, inc=80 * u.deg)
-# Dismissed - don't like to repeat parking twice
+# Notice though the signature of Maneuver.transfer and Maneuver().transfer
+# are not the same: the former accepts a State, the latter doesn't!
 
-#man_b = Maneuver.hohmann(parking, a=7000 * u.km)
-#man_b += Maneuver.inclination(man_b.final_state, inc=80 * u.deg)  # Notice how this is the same as above
-# Dismissed - final state depends on initial state, Maneuvers are free of that
+# Something is clearly wrong with these class/static methods, as they are
+# again getting in my way.
 
-#man_b, intermediate_1 = Maneuver.hohmann(parking, a=7000 * u.km)
-#man_b += Maneuver.inclination(intermediate_1, inc=80 * u.deg)[0]  # Notice the ugly index
-# Dismissed - don't like the ugly index
+man = Maneuver(parking).hohmann(a=7000 * u.km).inclination(inc=80 * u.deg)
+man.total_cost()
+man.time_of_flight()
+man.final_state()
 
-#man_b = Maneuver.hohmann(parking, a=7000 * u.km)
-#man_b.extend(Maneuver.inclination, inc=80 * u.deg)  # Notice the weird syntax
-#man_b = Maneuver.hohmann(parking, a=7000 * u.km)
-#man_b.extend(man_b.inclination, inc=80 * u.deg)  # Notice how this is slightly briefer and weirder
-# Dismissed - weird
+man0 = Maneuver(parking, [])
+assert (parking, []) == man0
+man1 = man0.hohmann(a=7000 * u.km)
+assert (parking, [(0, dv1), (t_trans, dv2)]) == man1
+man2 = man1.inclination(inc=80 * u.deg)
+assert (parking, [...]) == man2
 
-#man_b = Maneuver.hohmann(parking, a=7000 * u.km)
-#man_b += man_b.inclination(inc=80 * u.deg)  # Notice the implicit thing
-# Here Maneuver.inclination and Maneuver().inclination mean different things I think...
-# Dismissed - failed semantics
+# Notice that I discourage sum ( man0 + man1 ) and mutability ( man0.extend() )
+# Notice that I know nothing about the intermediate states
 
 ```
 
