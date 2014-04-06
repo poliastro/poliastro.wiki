@@ -13,6 +13,12 @@ I can leave time information as optional, and set a default time in case it's mi
 
 ## Building `State`s
 
+### New ideas
+
+The current implementation (see https://github.com/Pybonacci/poliastro/blob/4718cb1ee1ad99284682ac922f775693fa23bf22/poliastro/twobody/core.py) dissatisfies me. I don't think `rv2coe` and `coe2rv` should output a `State` if the inputs are `attractor` and `elements`. And if those are not returning a `State` they make little sense being classmethods. Perhaps I should think about using a _canonical_ representation and something like `State.from_elements(Sun, a, ecc, inc, raan, argp, nu)` (see http://programmers.stackexchange.com/q/235050/15297).
+
+### Old ideas
+
 These combinations of orbital elements are accepted as input:
 
 * a, e, i, Ω, ω, ν
