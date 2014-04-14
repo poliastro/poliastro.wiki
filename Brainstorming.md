@@ -1,7 +1,5 @@
 ## Mini roadmap
-* Individual attributes
-* Test circular
-* Complete maneuvers
+--
 
 ## Ideas
 
