@@ -6,7 +6,6 @@ from poliastro.examples import iss, molniya
 
 orb = Orbit(molniya)
 orb.plot()
-
 ```
 
 (see [[API Refactor: Maneuver example]] and [[API Refactor: Summary and recap]] for the definition of `Orbit` objects).
