@@ -23,7 +23,9 @@ The point is that, if we allow for different element sets, it may be not as easy
 Options:
 
 * Use a default element set as the internal representation (I don't say canonical to avoid confusion with Delaunay and Poincaré elsets) and convert the rest from those. The bad thing is that I have two default representations: (r, v) and nonsingular elset, the good thing is more straightforward code.
-* All elements are virtual - the selected ones are set on instantiation. Probably most of the properties will look something like
+* All elements are virtual - the selected ones are set on instantiation.
+
+Probably most of the properties will look something like
 
     @property
     def a(self):
@@ -33,7 +35,7 @@ Options:
             self._a = ...
             return self._a
 
-branching the code for every single property doesn't feel very good to me, but I'll have to deal with it if there is no other option. This is not much better:
+Branching the code for every single property doesn't feel very good to me, but I'll have to deal with it if there is no other option. This is not much better:
 
     @property
     def a(self):
