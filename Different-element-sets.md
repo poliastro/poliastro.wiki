@@ -1,5 +1,7 @@
 Right now I'm considering just one element set: (a, e, i, Ω, ω, ν). It works fine with elliptical orbits but is definitely useless for parabolic orbits - I would use the semilatus rectum p for that. Plus, I might want to use the mean anomaly M instead but I can't.
 
+_**Idea**: Maybe a simple fix would be: return to accepting tuples (i.e. revert [64dc66c](https://github.com/Pybonacci/poliastro/commit/64dc66c)) and assume p if `ecc == 1.0` (or even within an interval). Plus, include an extra parameter `anomaly=='true' or 'mean'` and assume the corresponding value. I can also use an extra parameter for the `shape='sma' or 'p'`. All the rest remains equal._
+
 The good thing is that it makes programming easy: right now `State.__init__` only accepts (r, v) and the classical orbital elements, if they were precomputed, are set from outside:
 
     def from_elements(...):
