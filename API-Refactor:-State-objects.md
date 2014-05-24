@@ -94,6 +94,8 @@ There are several subclasses of `Time`, each one holding a representation of the
 
 https://github.com/astropy/astropy/blob/v0.3.x/astropy/time/core.py#L1652
 
+_**Warning**: Link above no longer valid._
+
 ### Singular cases
 
 While writing the implementation, accounting for all possible failures proved to be more difficult than expected (talking about singularities when using classical orbital elements).
