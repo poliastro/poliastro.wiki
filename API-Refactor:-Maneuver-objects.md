@@ -32,3 +32,13 @@ Consider that a `Maneuver` can be represented too as a vector of times and a vec
 ***
 
 **Future**: It's easy to extend this concept to continuous-thrust maneuvers. Possibility would be admitting (t, Δv, duration=0) or (t, `Impulse`) to generalize for non instantaneous burns.
+
+### Continuous thrust
+
+The `Maneuver` code is aging already. Some pending issues:
+
+* [ ] Fix class docstring
+* [ ] Prepare for continuous thrust to introduce duration of impulse
+* [ ] Rethink indexing
+* [ ] Prevent units from messing up as shown in http://poliastro.github.io/user_guide.html#changing-the-orbit-maneuver-objects
+* [ ] Enhance instantiation
