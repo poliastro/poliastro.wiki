@@ -42,3 +42,13 @@ The `Maneuver` code is aging already. Some pending issues:
 * [ ] Rethink indexing
 * [ ] Prevent units from messing up as shown in http://poliastro.github.io/user_guide.html#changing-the-orbit-maneuver-objects
 * [ ] Enhance instantiation
+
+Notice that if you just provide a starting time, a magnitude and a duration *you are implying a certain control law*. For instance, orekit only implements constant thrust maneuvers:
+
+https://www.orekit.org/forge/projects/orekit/wiki/Forces
+
+You can state that limitation and make the impulse tangent to the velocity, but then documenting an alternative approach would be nice.
+
+**Note**: In your implementation the impulses already have a direction, because they are vectors! Moreover: they are changes in velocity, and not accelerations (as would be natural for low thrust maneuvers). Perhaps a totally different class is needed.
+
+**Idea**: Perhaps the laws for applying a `Maneuver` should be in the `Maneuver` object itself, or rather in its individual impulses.
