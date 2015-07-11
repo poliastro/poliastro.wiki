@@ -55,14 +55,16 @@ If I separate the operations to be abstract objects, then obtaining the total
 cost and applying the maneuver are overlapping operations. For me, this
 indicates that I need some sort of intermediate object.
 
+```
 `Maneuver`  `State`  `Mission`
 (abstract)    -->    (specific)   -->  Final (and intermediate?) `State`
+```
 
 In the middle lies a specific program of impulses and corrections, done at
 precise moments in time, which can be sampled to obtain any intermediate
 `State`. These objects would be subject to plotting too.
 
-This idea is similar to what I wrote in [API-Refactor: Summary and recap].
+This idea is similar to what I wrote in [[API-Refactor: Summary and recap]].
 
 ### Future
 
