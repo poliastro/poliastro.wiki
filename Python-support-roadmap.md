@@ -2,7 +2,7 @@ This is a suggested roadmap for Python support. Specifically, I plan to drop Pyt
 
 ## poliastro 0.4
 
-Due date: August 2015
+Due date: Winter 2015/2016
 
 * *Drop Python 2.6*
 * Python 2.7
@@ -11,7 +11,7 @@ Due date: August 2015
 
 ## poliastro 0.5
 
-Due date: Winter 2015/2016
+Due date: Spring 2016
 
 * *Drop Python 2.7*
 * Python 3.3
@@ -20,7 +20,7 @@ Due date: Winter 2015/2016
 
 ## poliastro 0.6
 
-Due date: Spring/Summer 2016
+Due date: Summer 2016
 
 * *Drop Python 3.3*
 * Python 3.4
