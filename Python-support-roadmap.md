@@ -2,10 +2,10 @@ This is a suggested roadmap for Python support. Specifically, I plan to drop Pyt
 
 ## poliastro 0.4
 
-Due date: December 2015
+Released December 13th 2015
 
 * *Drop Python 2.6*
-* Python: 2.7, 3.3, 3.4, 3.5?
+* Python: 2.7, 3.3, 3.4, 3.5
 * NumPy: 1.9, 1.10
 
 ## poliastro 0.5
