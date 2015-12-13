@@ -10,6 +10,7 @@ Before release
 * Check that the release branch will be tested on CI
 * Check that docs have no development notices, especially `changelog.rst`
 * Check all the badges in `README` point to the appropriate git branch
+* Check that the conda build script works
 * Test in https://testpypi.python.org/pypi first
 
 Release
