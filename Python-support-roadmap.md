@@ -13,8 +13,8 @@ Released December 13th 2015
 Due date: March 14th 2016
 
 * *Drop Python 2.7*
-* *Drop Python 3.3?*
-* Python 3.3?, 3.4, 3.5
+* *Drop Python 3.3*
+* Python 3.4, 3.5
 * NumPy: 1.9, 1.10
 
 ## poliastro 0.6
