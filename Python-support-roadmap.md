@@ -21,7 +21,6 @@ Due date: March 14th 2016
 
 Due date: Autumn 2016
 
-* *Drop Python 3.3*
 * Python 3.4, 3.5
 * NumPy: 1.9, 1.10
 
