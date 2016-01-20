@@ -18,7 +18,6 @@ Release
 * Create sdist
 * Register on PyPI
 * Upload sdist to PyPI - *this step cannot be undone if the release is removed!*
-* Update docs
 * Upload conda packages
 * Create GitHub release
 * Create Zenodo release
