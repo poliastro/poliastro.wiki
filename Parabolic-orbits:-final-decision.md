@@ -10,4 +10,4 @@ Solutions:
 * If using only $p$, it's fail proof and easy to implement, but it's a pain in the neck to use in the majority of cases where $a$ is given and one needs a explicit conversion.
 * If allowing any of those, it's fail proof and convenient in all cases, but the implementation is harder and more difficult to maintain.
 
-As _true_ parabolic orbits are extremely rare, I'm favoring the first option and this is final.
+As _true_ parabolic orbits are extremely rare, I'm favoring the first option and this is final. Fixed in https://github.com/poliastro/poliastro/pull/106.
