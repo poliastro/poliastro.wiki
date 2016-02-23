@@ -23,4 +23,6 @@ method has a slighlty lower complexity and does not need to compute also the thi
 
 ## Coding
 
-SciPy has had Halley's method since 0.11 (not documented on the release notes, by the way), whereas Householder (quartic?) scheme is not implemented anywhere (after a quick Google search). On the other hand, it's not clear if `scipy.optimize.newton` is numbifiable or not.
+SciPy has had Halley's method since 0.11 (not documented on the release notes, by the way), whereas Householder (quartic?) scheme is not implemented anywhere (after a quick Google search).
+
+On the other hand, it's not clear if `scipy.optimize.newton` is numbifiable or not. For instance, it is used in `poliastro.twobody.angles` but without acceleration. This is a problem worth exploring on its own.
