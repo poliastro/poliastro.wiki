@@ -1,4 +1,15 @@
-### Iteration schemes
+## Resources
+
+* Original paper http://arxiv.org/pdf/1403.2705v2.pdf
+
+## Performance
+
+In section 5 there are some interesting performance explanations.
+
+> For the purose [sic] of this test we reimplement both our and Gooding algorithm in pure Python language (i.e. no C++ bindings) and we record the execution time to solve the same 100,000 randomly generated problems (using the same bounds
+as above). In the case M = 0, the proposed algorithm resulted to be faster by a factor 1.25, while in the multi revolution cases by a factor 1.5.
+
+## Iteration schemes
 
 There are some subtle naming convention details that I need to clarify.
 
