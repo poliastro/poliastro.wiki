@@ -20,3 +20,7 @@ method has a slighlty lower complexity and does not need to compute also the thi
 * Higher order http://numbers.computation.free.fr/Constants/Algorithms/newton.html
 * Source paper http://www.sztaki.hu/~bozoki/oktatas/nemlinearis/SebahGourdon-Newton.pdf
 * A more mathematical approach http://math.sfsu.edu/fpsac/pdfpapers/dmAN0162.pdf
+
+## Coding
+
+SciPy has had Halley's method since 0.11 (not documented on the release notes, by the way), whereas Householder (quartic?) scheme is not implemented anywhere (after a quick Google search). On the other hand, it's not clear if `scipy.optimize.newton` is numbifiable or not.
