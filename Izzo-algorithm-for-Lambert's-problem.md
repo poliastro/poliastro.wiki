@@ -9,6 +9,8 @@ In section 5 there are some interesting performance explanations.
 > For the purose [sic] of this test we reimplement both our and Gooding algorithm in pure Python language (i.e. no C++ bindings) and we record the execution time to solve the same 100,000 randomly generated problems (using the same bounds
 as above). In the case M = 0, the proposed algorithm resulted to be faster by a factor 1.25, while in the multi revolution cases by a factor 1.5.
 
+In short, Izzo algorithm results faster than Gooding. It uses a quartic (instead of cubic) iteration scheme and a better initial guess.
+
 ## Iteration schemes
 
 There are some subtle naming convention details that I need to clarify.
