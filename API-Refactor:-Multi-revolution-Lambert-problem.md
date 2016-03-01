@@ -49,6 +49,12 @@ I see two options here:
 * Specify them when calling the function. I haven't taken this approach into consideration so far, and would indeed simplify the API but not find all the possible solutions.
 * Return it as part of the solution. Otherwise there's no way to know how many revolutions does a solution involve.
 
+If `N` is to be specified as part of the function call, then the block
+
+https://github.com/Juanlu001/poliastro/blob/cf820d6/src/poliastro/iod/izzo.py#L105-L113
+
+has to change and we probably should add a exception if no solution is feasible.
+
 ### Generators
 
 Pros of generators:
