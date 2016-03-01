@@ -42,6 +42,13 @@ Which solutions should be returned first? I guess it doesn't matter as long as i
 
 As it is written now, the algorithm will compute the solutions in decreasing order of revolutions and from right to left in the T-x diagram (see https://github.com/Juanlu001/poliastro/blob/lambert-izzo/examples/Revisiting%20Lambert's%20problem%20in%20Python.ipynb).
 
+### Number of revolutions
+
+I see two options here:
+
+* Specify them when calling the function. I haven't taken this approach into consideration so far, and would indeed simplify the API but not find all the possible solutions.
+* Return it as part of the solution. Otherwise there's no way to know how many revolutions does a solution involve.
+
 ### Generators
 
 Pros of generators:
