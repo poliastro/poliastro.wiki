@@ -18,7 +18,7 @@ When there is only one solution, there are two options:
 va, vb = lambert(k, r0, r, tof)
 
 # Multiple solutions
-(va, vb), _* = lambert(k, r0, r, tof)
+(va, vb), *_ = lambert(k, r0, r, tof)
 va, vb = lambert(k, r0, r, tof)[0]
 
 ```
