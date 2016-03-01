@@ -1,11 +1,4 @@
-Pros of generators:
-
-* Efficient
-* Lazy
-
-Con: If I want all solutions, I have to do `list(sols)` first. As a result, direct printing does not work as expected (see for instance `print(range(4))`). 
-
-Whether I use generators or not, the user should be able to do this in any case:
+Regardless of the internal implementation, the user should be able to do this in any case:
 
 ```python
 
@@ -13,6 +6,44 @@ for va, vb in lambert(k, r0, r, tof):
     ...
 
 ```
+
+### Single solution
+
+When there is only one solution, there are two options:
+
+* Be simple, and return a single pair.
+
+```python
+# Single solution
+va, vb = lambert(k, r0, r, tof)
+
+# Multiple solutions
+(va, vb), _* = lambert(k, r0, r, tof)
+va, vb = lambert(k, r0, r, tof)[0]
+
+```
+
+* Be consistent, always.
+
+```python
+# Single solution
+(va, vb), *_ = lambert(k, r0, r, tof)
+va, vb = lambert(k, r0, r, tof)[0]
+
+# Multiple solutions
+(va, vb), *_ = lambert(k, r0, r, tof)
+va, vb = lambert(k, r0, r, tof)[0]
+
+```
+
+### Generators
+
+Pros of generators:
+
+* Efficient
+* Lazy
+
+Con: If I want all solutions, I have to do `list(sols)` first. As a result, direct printing does not work as expected (see for instance `print(range(4))`). 
 
 ---
 
