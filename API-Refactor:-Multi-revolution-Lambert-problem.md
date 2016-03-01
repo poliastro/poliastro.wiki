@@ -7,7 +7,7 @@ for va, vb in lambert(k, r0, r, tof):
 
 ```
 
-### Single solution
+### Behavior for single solution
 
 When there is only one solution, there are two options:
 
@@ -35,6 +35,12 @@ va, vb = lambert(k, r0, r, tof)[0]
 va, vb = lambert(k, r0, r, tof)[0]
 
 ```
+
+### Sorting of the solutions
+
+Which solutions should be returned first? I guess it doesn't matter as long as it is intuitive or, at least, consistent. What does the user expect as a first solution?
+
+As it is written now, the algorithm will compute the solutions in decreasing order of revolutions and from right to left in the T-x diagram (see https://github.com/Juanlu001/poliastro/blob/lambert-izzo/examples/Revisiting%20Lambert's%20problem%20in%20Python.ipynb).
 
 ### Generators
 
