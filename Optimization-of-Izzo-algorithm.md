@@ -1,5 +1,7 @@
 # First iteration
 
+## Analysis with `line_profiler`
+
 With the first version ([5e80ac6](https://github.com/Juanlu001/poliastro/commit/5e80ac695435d85103c579b2a78ba97b48292109)) 95 % of the time is spent iterating:
 
 ```
@@ -105,3 +107,34 @@ Three ideas for optimizing:
 * Accelerate the objective function and its derivatives with numba
 * Lower the number of function evaluations (using a Householder iteration scheme)
 * Optimizing costly operations (`sqrt`, divisions, repeated results)
+
+## Convergence and function evaluation analysis
+
+After adding a `print(x)` to the objective function these are the results:
+
+```
+[py35] C:\Users\jlcr\Development\poliastro\tests>kernprof.exe -l test_iod.py
+-0.575030110669
+-0.575030110669
+-0.575030110669
+-0.575030110669
+-0.404426593027
+-0.404426593027
+-0.404426593027
+-0.404426593027
+-0.178580173437
+-0.178580173437
+-0.178580173437
+-0.178580173437
+-0.244168286816
+-0.244168286816
+-0.244168286816
+-0.244168286816
+-0.243620093697
+-0.243620093697
+-0.243620093697
+-0.243620093697
+Wrote profile results to test_iod.py.lprof
+```
+
+This is explained because the derivatives are also calling the function, usually with the same arguments. We can see that five iterations are needed for convergence. Caching or saving the results would decrease the number of function evaluations.
