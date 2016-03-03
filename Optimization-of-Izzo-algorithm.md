@@ -1,8 +1,8 @@
-# First iteration
+# First pass
 
 ## Analysis with `line_profiler`
 
-With the first version ([5e80ac6](https://github.com/Juanlu001/poliastro/commit/5e80ac695435d85103c579b2a78ba97b48292109)) 95 % of the time is spent iterating:
+With the first version ([5e80ac6](https://github.com/Juanlu001/poliastro/commit/5e80ac695435d85103c579b2a78ba97b48292109))  and a `M = 1` case, 95 % of the time is spent iterating:
 
 ```
 Total time: 0.000702905 s
@@ -150,3 +150,23 @@ Gooding:
 > It was arranged, in testing, that the relative error in `x` [...] after a pre-set number of iterations should be computed, as well as the relative error (residual) in the associated value of `T`; the smaller of these two relative errors, ϵ say, was recorded for each test case, and after three iterations it was found that e never exceeded 1e-13.
 
 > For completeness, it is remarked that when the process was reduced to two iterations, the maximum value of ϵ was about 2 · 1e-6 [...] For a single iteration, on the other hand, the maximum value of e was 4.3 · 1e-3 [...] Finally, the maximum value of ϵ prior to any iteration, i.e. due to the starter itself, was about 0.5, being associated with the possible over-estimate (in `x_0`) by 100 %, when φ is small.
+
+For `M = 0`, the results are better, converging after three iterations:
+
+```
+[py35] C:\Users\jlcr\Development\poliastro\tests>kernprof.exe -l test_iod.py
+-0.58835115554
+-0.58835115554
+-0.58835115554
+-0.58835115554
+-0.622624710086
+-0.622624710086
+-0.622624710086
+-0.622624710086
+-0.622329168341
+-0.622329168341
+-0.622329168341
+-0.622329168341
+Wrote profile results to test_iod.py.lprof
+
+```
