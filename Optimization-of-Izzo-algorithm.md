@@ -170,3 +170,7 @@ For `M = 0`, the results are better, converging after three iterations:
 Wrote profile results to test_iod.py.lprof
 
 ```
+
+# Second pass
+
+A closer look on the convergence for `M = 0` helped me realize that the ϵ mentioned in (Gooding) and the tolerance check performed by `scipy.optimize.newton` are not at all equivalent, hence they cannot be compared. The algorithm is working well for single revolution cases.
