@@ -137,4 +137,4 @@ After adding a `print(x)` to the objective function these are the results:
 Wrote profile results to test_iod.py.lprof
 ```
 
-This is explained because the derivatives are also calling the function, usually with the same arguments. We can see that five iterations are needed for convergence. Caching or saving the results would decrease the number of function evaluations.
+This is explained because the derivatives are also calling the function, usually with the same arguments. We can see that five iterations are needed for convergence. Caching or saving the results would decrease the number of function evaluations. Notice that [the `cache` parameter to `numba.jit`](http://numba.pydata.org/numba-doc/dev/user/jit.html#cache) does not cache evaluations, but compilation.
