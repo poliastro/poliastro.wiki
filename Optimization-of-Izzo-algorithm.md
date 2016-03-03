@@ -137,4 +137,16 @@ After adding a `print(x)` to the objective function these are the results:
 Wrote profile results to test_iod.py.lprof
 ```
 
-This is explained because the derivatives are also calling the function, usually with the same arguments. We can see that five iterations are needed for convergence. Caching or saving the results would decrease the number of function evaluations. Notice that [the `cache` parameter to `numba.jit`](http://numba.pydata.org/numba-doc/dev/user/jit.html#cache) does not cache evaluations, but compilation.
+This is explained because the derivatives are also calling the function, usually with the same arguments. We can see that five iterations are needed for convergence. According to Izzo, Gooding "built upon these results and published a procedure achieving high precision in only three iterations for all geometries", so five iterations still looks like it is too much.
+
+Ideas for optimization:
+
+* Carefully analyze the convergence of the algorithm. If it is true that high precision can be achieved with three iterations, then either the initial guesses or the objective function and derivatives are wrong.
+* Caching or saving the results. Notice that [the `cache` parameter to `numba.jit`](http://numba.pydata.org/numba-doc/dev/user/jit.html#cache) does not cache evaluations, but compilation. Also, for thousands or millions of evaluations this has consequences on memory usage.
+* Use an ad-hoc iteration scheme so we can save function evaluations in variables. This goes against reusing but my use case is fair: derivatives might need higher level evaluations.
+
+Gooding:
+
+> It was arranged, in testing, that the relative error in `x` [...] after a pre-set number of iterations should be computed, as well as the relative error (residual) in the associated value of `T`; the smaller of these two relative errors, ϵ say, was recorded for each test case, and after three iterations it was found that e never exceeded 1e-13.
+
+> For completeness, it is remarked that when the process was reduced to two iterations, the maximum value of ϵ was about 2 · 1e-6 [...] For a single iteration, on the other hand, the maximum value of e was 4.3 · 1e-3 [...] Finally, the maximum value of ϵ prior to any iteration, i.e. due to the starter itself, was about 0.5, being associated with the possible over-estimate (in `x_0`) by 100 %, when φ is small.
