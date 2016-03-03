@@ -99,3 +99,9 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
 ```
 
 Seems a bit too much for me for a Halley iteration scheme, perhaps there is some problem with the initial guesses but I am not sure.
+
+Three ideas for optimizing:
+
+* Accelerate the objective function and its derivatives with numba
+* Lower the number of function evaluations (using a Householder iteration scheme)
+* Optimizing costly operations (`sqrt`, divisions, repeated results)
