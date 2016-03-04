@@ -174,3 +174,16 @@ Wrote profile results to test_iod.py.lprof
 # Second pass
 
 A closer look on the convergence for `M = 0` helped me realize that the ϵ mentioned in (Gooding) and the tolerance check performed by `scipy.optimize.newton` are not at all equivalent, hence they cannot be compared. The algorithm is working well for single revolution cases.
+
+Apparently the Halley's method implemented in SciPy does not reach cubic convergence (see https://github.com/scipy/scipy/issues/5922 for discussion), and after implementing a custom method the expected rates were attained.
+
+# Third pass
+
+The number of function evaluations has been reduced by implementing an ad-hoc iteration scheme, therefore we no longer reuse `scipy.optimize.newton` calling convention.
+
+Further opportunities of optimizing:
+
+* Computing y and psi is expensive. We should minimize the number of function calls, and possibly reuse the computation of `(1 - x **2)` too.
+* ?
+
+From here, I think it is time to start applying `numba.jit` where useful.
