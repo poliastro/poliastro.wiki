@@ -59,11 +59,13 @@ Finally, the `scipy.signal` LTI objects have similar concerns, and they noticed 
 
 https://github.com/scipy/scipy/pull/4576
 
-This departs from what I took on that same code (see scipy/scipy#2756) but it is an interesting approach. In particular, I like the way the class is selected:
-
-https://github.com/befelix/scipy/blob/lti_subclasses/scipy/signal/ltisys.py#L296
+This departs from what I took on that same code (see scipy/scipy#2756) but it is an interesting approach. In particular, ~~I like the way the class is selected~~ (_broken link_)
 
 Therefore, parent class defines all properties in terms of conversions and child subclasses override "their" properties.
+
+**Note**: The `scipy.signal` package has changed a lot lately, and in particular see this PR for an idea of what I am trying to attempt:
+
+https://github.com/scipy/scipy/pull/6224
 
 In [Brainstorming] it is stated that subclassing would be problematic because a `Maneuver` can return an hyperbolic orbit from an elliptic one, but this is not intended to subclass by type of orbit - only by kind of instantiation or definition.
 
