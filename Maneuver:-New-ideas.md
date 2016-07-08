@@ -66,6 +66,12 @@ precise moments in time, which can be sampled to obtain any intermediate
 
 This idea is similar to what I wrote in [[API-Refactor: Summary and recap]].
 
+### Factory
+
+Another idea would be to have a high level class that represents the operations
+to be performed in the maneuver, then combine it with the initial trajectory
+to yield an impulse program and with that compute the Δv.
+
 ### Future
 
 These ideas call for the creation of a `Spacecraft` object with some
