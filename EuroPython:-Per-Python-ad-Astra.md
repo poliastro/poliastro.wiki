@@ -1,7 +1,6 @@
 ## Juno orbit
 
-![Juno](http://www.jpl.nasa.gov/news/press_kits/juno/images/overview/juno_cruise_trajectory.jpg)
-
+* An informative picture http://www.jpl.nasa.gov/news/press_kits/juno/images/overview/juno_cruise_trajectory.jpg
 * Mission overview from NASA http://www.jpl.nasa.gov/news/press_kits/juno/overview/
 * Juno launch press kit http://www.jpl.nasa.gov/news/press_kits/JunoLaunch.pdf
 * More technical details http://spaceflight101.com/juno/juno-mission-trajectory-design/
