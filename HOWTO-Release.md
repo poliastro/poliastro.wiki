@@ -3,7 +3,6 @@ Before release
 * Bump version in:
   - `README`
   - `__init__.py`
-  - `setup.py`
   - CI scripts
   - conda build script
   - Sphinx `conf.py`
