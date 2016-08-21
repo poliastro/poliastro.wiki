@@ -37,7 +37,29 @@ The `State` class, which serves as parent, has two methods, `propagate` and `app
 
 https://github.com/poliastro/poliastro/blob/0c6062e/src/poliastro/twobody/core.py#L325-L363
 
-In fact, after a trivial separation these are the only ones that lead to failing tests.
+In fact, after a trivial separation these are the only ones that lead to failing tests:
+
+https://travis-ci.org/poliastro/poliastro/builds/153947007
+
+At this point, some realizations appeared relevant:
+
+* The essence of the desired changes lives in `propagate` and `apply_maneuver`, which should have a more complex behavior.
+* This possibility of increasing complexity _might_ be a sign that they should live elsewhere.
+* Both functions share the same philosophy, but maybe `apply_maneuver` should be a generalization of `propagate` (essentially applying a "delay" maneuver with no impulses, see [[API-Refactor:-Maneuver-objects]] for first occurrence of this idea).
+* The `epoch` of the `State` is only used for propagation (and plotting), _maybe_ another sign that `State` is doing too much.
+* Using just `SkyCoord` objects from astropy is not enough to completely describe the orbit: the position gives information about the _present_, while the velocity adds information about the _future_.
+  - This is even clearer when using orbital elements instead of position & velocity vectors.
+
+With this in mind, another object structure using composability arises:
+
+```
+SkyCoord + barycentric velocity = State
+State + Time = Mission
+```
+
+In this way, the `State` works as a complete representation of the orbit and the `Mission` [provisional name] would hold the capability to propagate it onto the future.
+
+This separation also removes the cyclic dependency with the propagation code inside the `State` objects and simplifies its API, which can be taken as a first step to improve the exporting and plotting capabilities.
 
 ## References
 
