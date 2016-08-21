@@ -31,6 +31,14 @@ The following steps were planned to solve the problem:
   - Maybe an intermediate object will be needed?
 * Use this intermediate representation for plotting, thus allowing poliastro to plot just orbital segments.
 
+### Practical issues
+
+The `State` class, which serves as parent, has two methods, `propagate` and `apply_maneuver`, that make use of the factory constructors and therefore complicate the separation:
+
+https://github.com/poliastro/poliastro/blob/0c6062e/src/poliastro/twobody/core.py#L325-L363
+
+In fact, after a trivial separation these are the only ones that lead to failing tests.
+
 ## References
 
 These resources and codebases served as help or inspiration:
