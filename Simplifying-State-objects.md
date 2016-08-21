@@ -39,7 +39,7 @@ https://github.com/poliastro/poliastro/blob/0c6062e/src/poliastro/twobody/core.p
 
 In fact, after a trivial separation these are the only ones that lead to failing tests:
 
-https://travis-ci.org/poliastro/poliastro/builds/153947007
+https://travis-ci.org/poliastro/poliastro/builds/153950540
 
 At this point, some realizations appeared relevant:
 
