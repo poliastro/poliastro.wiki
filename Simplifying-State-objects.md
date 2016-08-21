@@ -54,10 +54,10 @@ With this in mind, another object structure using composability arises:
 
 ```
 SkyCoord + barycentric velocity = State
-State + Time = Mission
+State + Time = Orbit
 ```
 
-In this way, the `State` works as a complete representation of the orbit and the `Mission` [provisional name] would hold the capability to propagate it onto the future.
+In this way, the `State` works as a complete representation of the orbit and the `Orbit` [provisional name] would hold the capability to propagate it onto the future.
 
 This separation also removes the cyclic dependency with the propagation code inside the `State` objects and simplifies its API, which can be taken as a first step to improve the exporting and plotting capabilities.
 
