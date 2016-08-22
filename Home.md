@@ -4,5 +4,6 @@ Welcome to the poliastro wiki!
 
 * Milestone: https://github.com/poliastro/poliastro/milestone/5
 * Focus:
-  - https://github.com/poliastro/poliastro/wiki/Simplifying-State-objects
+  - [[Simplifying-State-objects]]
+  - [[Make-propagation-functions-higher-level]]
   - https://github.com/poliastro/poliastro/issues/22
