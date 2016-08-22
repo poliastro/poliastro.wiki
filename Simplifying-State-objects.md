@@ -61,6 +61,12 @@ In this way, the `State` works as a complete representation of the orbit and the
 
 This separation also removes the cyclic dependency with the propagation code inside the `State` objects and simplifies its API, which can be taken as a first step to improve the exporting and plotting capabilities.
 
+_Idea_: With the current (9c4dd0b) changes, this is the API for creating an orbit:
+
+https://github.com/poliastro/poliastro/blob/9c4dd0b3b410d0f828dbf02633821f9852835ac1/src/poliastro/examples.py#L14-L20
+
+What about removing the `StateFactory` class and move the constructors to `Orbit`? This way we don't have to chain two objects and save one import.
+
 ## References
 
 These resources and codebases served as help or inspiration:
