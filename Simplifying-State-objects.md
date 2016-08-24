@@ -31,7 +31,7 @@ The following steps were planned to solve the problem:
   - Maybe an intermediate object will be needed?
 * Use this intermediate representation for plotting, thus allowing poliastro to plot just orbital segments.
 
-### Practical issues
+### `State` decoupling and `Orbit` objects
 
 The `State` class, which serves as parent, has two methods, `propagate` and `apply_maneuver`, that make use of the factory constructors and therefore complicate the separation:
 
@@ -66,6 +66,10 @@ _Idea_: With the current (9c4dd0b) changes, this is the API for creating an orbi
 https://github.com/poliastro/poliastro/blob/9c4dd0b3b410d0f828dbf02633821f9852835ac1/src/poliastro/examples.py#L14-L20
 
 What about removing the `StateFactory` class and move the constructors to `Orbit`? This way we don't have to chain two objects and save one import.
+
+### Propagation improvements
+
+WIP
 
 ## References
 
