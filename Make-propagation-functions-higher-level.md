@@ -8,7 +8,7 @@ The propagation functions (especially `cowell`) are too low level, some unexpect
 
 In our implementation of the Cowell method, the raw position and velocity vectors are available in each integration step:
 
-https://github.com/poliastro/poliastro/blob/39ad499/src/poliastro/twobody/propagation.py#L13-L98
+https://github.com/poliastro/poliastro/blob/93d58d/src/poliastro/twobody/propagation.py#L15-L100
 
 However, there are some cases where we need to access other orbital parameters, say inside the acceleration function. For instance, this is an attempt to change the sign of the velocity when the argument of latitude reaches a certain value:
 
@@ -18,4 +18,4 @@ Notice how the commented-out debugging code builds the corresponding `State` obj
 
 ## Solution
 
-We should evaluate the impact on code and performance of having a higher level object available at each time step.
+We should evaluate the impact on code and performance of having a higher level object available at each time step, and also provide a way to properly retrieve the state of an object in a sequence of times.
