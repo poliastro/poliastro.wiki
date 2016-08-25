@@ -19,3 +19,15 @@ Notice how the commented-out debugging code builds the corresponding `State` obj
 ## Solution
 
 We should evaluate the impact on code and performance of having a higher level object available at each time step, and also provide a way to properly retrieve the state of an object in a sequence of times.
+
+## References
+
+* Ongoing pull request to add IVP solvers with event detection to SciPy http://nbviewer.jupyter.org/gist/nmayorov/ca99381bb20a87762758f7dad4fc2220
+  - Loosely based on this MATLAB documentation http://www.mathworks.com/help/matlab/math/ode-event-location.html
+  - In particular, notice how the solver returns an object that can be evaluated in the desired points. "We see that at some regions the solver takes quite large steps, but an accurate solution is available at all points nevertheless." https://github.com/nmayorov/scipy/blob/466a283/scipy/integrate/_py/ivp.py#L149-L176
+* Some theory behind event detection http://scicomp.stackexchange.com/a/18907/782
+* Alternative approaches:
+  - SUNDIALS Python wrapper https://github.com/bmcage/odes
+  - PyDSTool http://www.ni.gsu.edu/~rclewley/PyDSTool/FrontPage.html
+  - Assimulo http://www.jmodelica.org/assimulo
+* Procrastination: Hybrid Systems https://en.wikipedia.org/wiki/Hybrid_system
