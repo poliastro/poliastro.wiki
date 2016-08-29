@@ -20,6 +20,16 @@ Notice how the commented-out debugging code builds the corresponding `State` obj
 
 We should evaluate the impact on code and performance of having a higher level object available at each time step, and also provide a way to properly retrieve the state of an object in a sequence of times.
 
+_Note_: It does seem complicated to make the objective function accept an `Orbit`, we have to investigate that.
+
+The chosen integration method, Dormand & Prince 8(5,3), "uses a 5th order error estimator and bootstraps on a 3rd order estimator to obtain a dense output of order 7". "Dense output is an interesting concept -- essentially, a dense output of a method provides a solution that can be used as a good linear interpolant for the solution everywhere between output points."
+
+http://math.stackexchange.com/a/941958/24849
+
+On the other hand, using the `set_solout` method we can add a callback to retrieve all the intermediate points, instead of sampling:
+
+http://docs.scipy.org/doc/scipy-0.18.0/reference/generated/scipy.integrate.ode.set_solout.html
+
 ## References
 
 * Ongoing pull request to add IVP solvers with event detection to SciPy http://nbviewer.jupyter.org/gist/nmayorov/ca99381bb20a87762758f7dad4fc2220
@@ -31,3 +41,4 @@ We should evaluate the impact on code and performance of having a higher level o
   - PyDSTool http://www.ni.gsu.edu/~rclewley/PyDSTool/FrontPage.html
   - Assimulo http://www.jmodelica.org/assimulo
 * Procrastination: Hybrid Systems https://en.wikipedia.org/wiki/Hybrid_system
+* More about integration methods https://books.google.es/books?id=F93u7VcSRyYC&printsec=frontcover
