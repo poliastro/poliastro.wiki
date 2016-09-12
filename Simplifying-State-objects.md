@@ -67,10 +67,6 @@ https://github.com/poliastro/poliastro/blob/9c4dd0b3b410d0f828dbf02633821f985283
 
 What about removing the `StateFactory` class and move the constructors to `Orbit`? This way we don't have to chain two objects and save one import.
 
-### Propagation improvements
-
-WIP
-
 ## References
 
 These resources and codebases served as help or inspiration:
