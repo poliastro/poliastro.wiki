@@ -30,6 +30,8 @@ On the other hand, using the `set_solout` method we can add a callback to retrie
 
 http://docs.scipy.org/doc/scipy-0.18.0/reference/generated/scipy.integrate.ode.set_solout.html
 
+The problem is that this solution is only valid with the `cowell` propagator, as `kepler` only yields the final state without intermediate calculations. In fact, even if we wanted the Kepler or the naïve method to compute intermediate states too we would be forced to decide a variable step size, probably regularizing through some Sundmann transformation.
+
 ## More ideas
 
 * Implement the naïve propagator used in plotting as another analytical propagator, besides `kepler`
