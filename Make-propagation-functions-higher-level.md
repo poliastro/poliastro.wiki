@@ -24,11 +24,13 @@ The chosen integration method, Dormand & Prince 8(5,3), "uses a 5th order error 
 
 http://math.stackexchange.com/a/941958/24849
 
-On the other hand, using the `set_solout` method we can add a callback to retrieve all the intermediate points, instead of sampling:
+Luckily, we can use the `set_solout` method to add a callback to retrieve all the intermediate points, instead of sampling:
 
 http://docs.scipy.org/doc/scipy-0.18.0/reference/generated/scipy.integrate.ode.set_solout.html
 
 Keep in mind that this solution is only valid with the `cowell` propagator, as `kepler` only yields the final state without intermediate calculations. In fact, even if we wanted the Kepler or the naïve method to compute intermediate states too we would be forced to decide a variable step size, probably regularizing through some Sundmann transformation.
+
+On the other hand, this integrator has no prior knowledge of the nature of the problem, so it is going to work for all cases - in a suboptimal way.
 
 _Idea: There's the possibility that, regarding propagators and types of orbits, **there's no silver bullet**._
 
