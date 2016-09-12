@@ -30,6 +30,14 @@ On the other hand, using the `set_solout` method we can add a callback to retrie
 
 http://docs.scipy.org/doc/scipy-0.18.0/reference/generated/scipy.integrate.ode.set_solout.html
 
+## More ideas
+
+* Implement the naïve propagator used in plotting as another analytical propagator, besides `kepler`
+* Propagate to a certain value of the (true) anomaly, instead of handling just the time
+* Have a high level object that can be queried at any time to retrieve any parameter?
+  - Export this object as a `DataFrame` with certain values for easier reporting
+  - Use it for plotting
+
 ## References
 
 * Ongoing pull request to add IVP solvers with event detection to SciPy http://nbviewer.jupyter.org/gist/nmayorov/ca99381bb20a87762758f7dad4fc2220
