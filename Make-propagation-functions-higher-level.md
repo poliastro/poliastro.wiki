@@ -18,9 +18,7 @@ Notice how the commented-out debugging code builds the corresponding `State` obj
 
 ## Solution
 
-We should evaluate the impact on code and performance of having a higher level object available at each time step, and also provide a way to properly retrieve the state of an object in a sequence of times.
-
-_Note_: It does seem complicated to make the objective function accept an `Orbit`, we have to investigate that.
+We should evaluate the impact on code and performance of having a higher level object available at each time step, and also provide a way to properly retrieve the state of an object in a sequence of times. The integrator works naturally with times and state vectors, so we could use a decorator to adapt the signatures of the objective function, the callbacks and the perturbation accelerations.
 
 The chosen integration method, Dormand & Prince 8(5,3), "uses a 5th order error estimator and bootstraps on a 3rd order estimator to obtain a dense output of order 7". "Dense output is an interesting concept -- essentially, a dense output of a method provides a solution that can be used as a good linear interpolant for the solution everywhere between output points."
 
