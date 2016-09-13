@@ -42,6 +42,14 @@ _Idea: There's the possibility that, regarding propagators and types of orbits, 
   - Export this object as a `DataFrame` with certain values for easier reporting
   - Use it for plotting
 
+## Performance issues
+
+The problem is that _just instantiating an `Orbit` object_ has a **huge** performance cost that we cannot afford. Some possible solutions:
+
+* Forget about having high level objects when integrating.
+* Use mutable objects instead of creating them in every step.
+* Try something like `numba.jitclass` (probably it won't work) or Cython (probably it will be too much work).
+
 ## References
 
 * Ongoing pull request to add IVP solvers with event detection to SciPy http://nbviewer.jupyter.org/gist/nmayorov/ca99381bb20a87762758f7dad4fc2220
