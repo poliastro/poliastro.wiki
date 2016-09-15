@@ -50,7 +50,7 @@ The problem is that _just instantiating an `Orbit` object_ has a **huge** perfor
 * Use mutable objects instead of creating them in every step.
 * Try something like `numba.jitclass` (probably it won't work) or Cython (probably it will be too much work).
 
-⇢ The problem was that `astropy.units.quantity_input` is extremely slow and it was called twice. Perhaps we should remove it from `*State` classes (hence making them unsafe but noticeably faster).
+⇢ The problem was that `astropy.units.quantity_input` is extremely slow and it was called twice. Perhaps we should remove it from `*State` classes (hence making them unsafe but noticeably faster). _Therefore, we should remove it from all constructors and leave it only in factory methods that are clearly safe_.
 
 ## References
 
