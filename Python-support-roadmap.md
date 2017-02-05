@@ -19,8 +19,8 @@ Due date: March 14th 2016
 
 ## poliastro 0.6
 
-Due date: Autumn 2016
+Due date: February 2017
 
-* Python 3.4, 3.5
-* NumPy: 1.9, 1.10
+* Python 3.5, 3.6
+* NumPy: latest
 
