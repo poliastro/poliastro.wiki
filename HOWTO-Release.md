@@ -17,7 +17,6 @@ Before release
 Release
 -------
 * Create sdist
-* Register on PyPI
 * Upload sdist to PyPI - *this step cannot be undone if the release is removed!*
 * Rebuild conda-forge feedstock
 * Create GitHub release
