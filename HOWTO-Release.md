@@ -1,6 +1,7 @@
 Before release
 --------------
 * Complete Changelog
+* New branch
 * Bump version in:
   - `README`
   - `__init__.py`
