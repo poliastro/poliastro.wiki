@@ -17,7 +17,7 @@ Before release
 
 Release
 -------
-* Push branch to GitHub
+* Push branch to GitHub **and tags**
 * Upload sdist and bdist_wheel to PyPI - *this step cannot be undone if the release is removed!*
 * Rebuild conda-forge feedstock
 * Create GitHub release
