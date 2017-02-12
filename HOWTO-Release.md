@@ -22,6 +22,7 @@ Release
 * Rebuild conda-forge feedstock
 * Create GitHub release
 * Create Zenodo release
+* Send announcement email
 
 After release
 -------------
