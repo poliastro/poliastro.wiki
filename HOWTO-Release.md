@@ -7,7 +7,6 @@ Before release
   - `README`
   - `__init__.py`
   - `setup.py`
-  - conda build script
   - Sphinx `conf.py`
 * Check that the release branch will be tested on CI
 * Check that docs have no development notices, especially `changelog.rst`
