@@ -12,12 +12,13 @@ Before release
 * Check that the release branch will be tested on CI
 * Check that docs have no development notices, especially `changelog.rst`
 * Check all the badges in `README` point to the appropriate git branch
+* Check that docs badges and URLs point to appropriate version
 * Test in https://testpypi.python.org/pypi first
 
 Release
 -------
-* Create sdist
-* Upload sdist to PyPI - *this step cannot be undone if the release is removed!*
+* Push branch to GitHub
+* Upload sdist and bdist_wheel to PyPI - *this step cannot be undone if the release is removed!*
 * Rebuild conda-forge feedstock
 * Create GitHub release
 * Create Zenodo release
