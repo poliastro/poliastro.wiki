@@ -24,7 +24,7 @@ Finally, with the current codebase there is no API to plot orbital segments, res
 
 The following steps were planned to solve the problem:
 
-* [ ] Decouple `State` so no more circular imports are needed.
+* [x] Decouple `State` so no more circular imports are needed.
   - Perhaps separate a `State` factory from the base methods that shall be overridden.
 * [ ] Move PQW conversion outside of plotting in anticipation of a future framework for reference systems conversion ([#108](https://github.com/poliastro/poliastro/issues/108)).
 * [ ] Export `State` propagation as a dataframe or another format that is easy to manipulate.
