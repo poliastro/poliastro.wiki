@@ -1,9 +1,9 @@
 Welcome to the poliastro wiki!
 
-**Next release**: poliastro 0.6
+**Next release**: poliastro 0.7
 
-* Milestone: https://github.com/poliastro/poliastro/milestone/5
+* Milestone: https://github.com/poliastro/poliastro/milestone/6
 * Focus:
   - [[Simplifying-State-objects]]
   - [[Make-propagation-functions-higher-level]]
-  - https://github.com/poliastro/poliastro/issues/22
+  - 3D plotting https://github.com/poliastro/poliastro/issues/22
