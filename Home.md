@@ -1,5 +1,7 @@
 Welcome to the poliastro wiki!
 
+[[Projects using poliastro]] (Add yours!)
+
 **Next release**: poliastro 0.7
 
 * Milestone: https://github.com/poliastro/poliastro/milestone/7
