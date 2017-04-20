@@ -7,6 +7,7 @@ poliastro is an open source pure Python package dedicated to problems arising in
 ## For developers
 
 * [[HOWTO-Release]]
+* [[Python support roadmap]]
 
 ### Next release
 
@@ -18,6 +19,12 @@ poliastro 0.7
   - [[Make-propagation-functions-higher-level]]
   - 3D plotting https://github.com/poliastro/poliastro/issues/22
   - Expand Bodies data https://github.com/poliastro/poliastro/pull/153
+
+### New API proposals
+
+* [[Simplify State objects]]
+* [[Make propagation functions higher level]]
+* [[Patched conics computations]]
 
 ## Summer of Code
 
