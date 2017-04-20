@@ -1,5 +1,7 @@
 Welcome to the poliastro wiki!
 
+poliastro is an open source pure Python package dedicated to problems arising in Astrodynamics and Orbital Mechanics, such as orbit propagation, solution of the Lambert's problem, conversion between position and velocity vectors and classical orbital elements and orbit plotting, focusing on interplanetary applications. It is released under the MIT license.
+
 [[Projects using poliastro]] (Add yours!)
 
 **Next release**: poliastro 0.7
@@ -11,7 +13,7 @@ Welcome to the poliastro wiki!
   - 3D plotting https://github.com/poliastro/poliastro/issues/22
   - Expand Bodies data https://github.com/poliastro/poliastro/pull/153
 
-# Summer of Code
+## Summer of Code
 
 poliastro is applying to participate this year for the first time in the ESA Summer of Code in Space (SOCIS) program.
 
