@@ -1,5 +1,3 @@
-# SOCIS 2017 Ideas Page
-
 ## Interactive Orbit Visualization in 3D
 
 *Suggested Mentor(s)*: Juan Luis Cano
