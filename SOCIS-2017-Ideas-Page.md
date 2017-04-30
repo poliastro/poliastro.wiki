@@ -71,22 +71,6 @@ A successful proposal will demonstrate that the applicant has done some previous
 
 ---
 
-## Planetary Reference Frames
-
-*Suggested Mentor(s)*: Juan Luis Cano
-
-*Difficulty*: Intermediate
-
-*Astronomy knowledge needed*: Kinematics, Astronomical Time
-
-*Programming skills*: Python
-
-### Description
-
-### Expected Outcomes
-
----
-
 ## Low-thrust Maneuvers
 
 *Suggested Mentor(s)*: Juan Luis Cano
@@ -98,6 +82,8 @@ A successful proposal will demonstrate that the applicant has done some previous
 *Programming skills*: JavaScript/TypeScript, Python
 
 ### Description
+
+
 
 ### Expected Outcomes
 
