@@ -21,6 +21,12 @@ Participating in ESA Summer of Code in Space would help poliastro gaining popula
 
 *Describe your project's connection with space activities.*
 
+Computing the trajectory of interplanetary spacecraft, such as the New Horizons or Rosetta missions, is an extremely difficult task that must be carried out with utmost precision and is nevertheless subject to live corrections. One of the most stringent requirements is the amount of propellant that the spacecraft can carry on board, which is needed for any such maneuver or correction. To lower it as much as possible, the gravity of major bodies is used to change course and only small corrections are needed in specific moments. The branch of Physics devoted to the study of these trajectories is Orbital Mechanics (also known as Astrodynamics).
+
+In the preliminary phases of the orbit design, several low-precision computations are carried out that do not take into account all the effects on the spacecraft but serve as an approximate sizing of the mission and as an initial guess for more sophisticated optimization methods. The mathematics behind these computations are relatively simple but the algorithms to perform them have to be very fast because often we want to map a solution space to visualize launch opportunities, estimate fuel consumption or solve the boundary-value problem.
+
+poliastro provides fast algorithms to solve common Astrodynamics problems that appear in the preliminary phases of the orbit design (accelerated using Just-in-Time compiler technology) and a user-friendly Python API carefully designed so conversion between different orbit representations is easy, physical units are used everywhere without sacrifying much performance and simple plots can be made to get a picture of the problem.
+
 ## Website
 
 https://poliastro.readthedocs.io/
