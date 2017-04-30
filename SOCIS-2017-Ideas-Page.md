@@ -14,6 +14,8 @@
 
 While, on a first approximation, all orbital motion in the Solar System happens within a plane, this is by no means true for dwarf planets like Pluto, other bodies or spacecraft that perform out-of-plane flybys or orbital maneuvers. Ordinary 2D plots can still convey meaningful information but can lack perspective and interactivity.
 
+![Mars Science Laboratory trajectory](http://i.imgur.com/w6kWJJb.png)
+
 On the other hand, 3D visualization in Python has no clear champion and there are several competing libraries with conflicting requirements and several degrees of activity. [This issue in the OpenDreamKit project](https://github.com/OpenDreamKit/OpenDreamKit/issues/86) is a good summary of the state of the art, and [this poliastro issue](https://github.com/poliastro/poliastro/issues/22) highlights our own research efforts.
 
 ### Expected Outcomes
