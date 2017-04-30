@@ -37,11 +37,11 @@ A successful proposal will demonstrate that the applicant has understood the cur
 
 ---
 
-## Porkchop Plots
+## Interactive Porkchop Plots
 
 *Suggested Mentor(s)*: Juan Luis Cano
 
-*Difficulty*: Intermediate
+*Difficulty*: Beginner
 
 *Astronomy knowledge needed*: Lambert problem
 
@@ -49,11 +49,25 @@ A successful proposal will demonstrate that the applicant has understood the cur
 
 ### Description
 
-"A porkchop plot is a graphical interplanetary mission planning tool that depicts as a contour plot the required energy as a function of departure date and arrival date." [[Source](https://physics.stackexchange.com/a/123032/7641)].
+"A porkchop plot is a graphical interplanetary mission planning tool that depicts as a contour plot the required energy as a function of departure date and arrival date." [[Source](https://physics.stackexchange.com/a/123032/7641)]. They are extremely useful to visualize the launch opportunities for an interplanetary mission.
 
 ![Porkchop Plot](http://i.imgur.com/SXTVZE3.png)
 
+This functionality is still missing from poliastro, although it should be easy to implement.
+
 ### Expected Outcomes
+
+At the end of this project, a simple API to produce porkchop plots using poliastro would be available. The following tasks will have to be completed:
+
+1. Gather enough validation cases to test the output of the implementation against. This can be found in websites or, more appropriately, in academic articles.
+2. Implement the algorithm itself, which will make use of planetary ephemerides and the solution of the Lambert problem. If several branches or multiple revolutions are possible, make a decision based on the cases gathered before.
+3. Explore parallelism opportunities using multiprocessing, joblib, numba, Dask, GPUs... To accelerate the algorithm. The problem is embarrassingly parallel.
+
+And one extra task that would be highly desirable:
+
+* Create and easily installable app, be it a desktop or web app that can be accessible from the Internet. Native code or web technologies might be needed for this.
+
+A successful proposal will demonstrate that the applicant has done some previous research to understand the pieces involved in the algorithm and present tasks and timeline for the its completion.
 
 ---
 
