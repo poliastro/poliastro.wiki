@@ -49,6 +49,10 @@ A successful proposal will demonstrate that the applicant has understood the cur
 
 ### Description
 
+"A porkchop plot is a graphical interplanetary mission planning tool that depicts as a contour plot the required energy as a function of departure date and arrival date." [[Source](https://physics.stackexchange.com/a/123032/7641)].
+
+![Porkchop Plot](https://trajbrowser.arc.nasa.gov/img/porkchop_plot.png)
+
 ### Expected Outcomes
 
 ---
