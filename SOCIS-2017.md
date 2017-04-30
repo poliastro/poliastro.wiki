@@ -11,9 +11,11 @@ poliastro
 
 *Describe in a few words your open-source project, why would you like to participate in SOCIS and what do you hope to gain by participating.*
 
-poliastro is an open source library that [...]
+poliastro is an open source library that helps perform calculations common in Astrodynamics and Orbital Mechanics with a focus on interplanetary applications. There are other open source libraries, such as [Orekit](http://orekit.org/) and the [SPICE toolkit](https://naif.jpl.nasa.gov/naif/toolkit.html) and also COTS software such as [STK](https://www.agi.com/products/engineering-tools), and with poliastro we aim to provide a different approach focusing on interplanetary problems, carrying all our development work in the open and using Python as a core progamming language.
 
-Participating in ESA Summer of Code in Space would help poliastro gaining popularity within the Astronomical Python community, broadening its user base and stablishing a true community in which several developers contribute to the project and make decisions about its future.
+Python is already a well-known language in many fields of Science, specifically in Astronomy, but hasn't seen its breakthrough in some areas of Engineering because of performance or type-safety concerns. We defend that not only Python is a great language for prototyping and scripting, but can also be a powerful tool for critical products - and besides, the openness, diversity and generosity of its community can bring big improvements on how we think about Engineering in general and the Space industry in particular.
+
+Participating in ESA Summer of Code in Space would help poliastro gaining popularity within the Astronomical Python community, broadening its user base and establishing a true community in which several developers contribute to the project and make decisions about its future.
 
 ## Space relevance
 
