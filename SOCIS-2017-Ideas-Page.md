@@ -89,19 +89,3 @@ A successful proposal will demonstrate that the applicant has understood the cur
 
 ### Expected Outcomes
 
----
-
-## Another Idea
-
-*Suggested Mentor(s)*: Juan Luis Cano
-
-*Difficulty*: Intermediate
-
-*Astronomy knowledge needed*: Conic orbits
-
-*Programming skills*: JavaScript/TypeScript, Python
-
-### Description
-
-### Expected Outcomes
-
