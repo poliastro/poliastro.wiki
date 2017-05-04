@@ -1,5 +1,3 @@
-# Projects using or citing poliastro
-
 * https://github.com/bryan-lunt/KSP_GMAT
 * https://github.com/rmorshea/hohmann
 * https://github.com/mellenburg/game
