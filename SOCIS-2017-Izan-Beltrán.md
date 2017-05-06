@@ -24,7 +24,7 @@ I want to develop both "Interactive Porkchop Plots" and "Interactive Orbit Visua
 Timeline
 ========
 - Week 1/2: Develop Interactive Porkchop Plots API and test some desktop app development tools, and make the desktop app with the best.
-- Week 3: Find possible bugs and test the API
+- Week 3: Find possible bugs and test the API.
 - Week 4/5: Study about conic orbit physics and start testing 3D visualization libraries.
 - Week 6/10: Develop the Interactive Orbit Visualization software API.
 - Week 11: Test the API deeply and check for possible bugs.
