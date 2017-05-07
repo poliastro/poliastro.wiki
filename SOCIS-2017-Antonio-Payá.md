@@ -18,6 +18,7 @@ Proposal
 ========
 My proposal to improve Poliastro is to try to do everything in a more concurrent way, to improve execution times and to look for ways to improve the algorithms for faster and more accurate calculations.
 
+I want to try develop "Interactive Porkchop Plots".
 
 Extra info
 ==========
