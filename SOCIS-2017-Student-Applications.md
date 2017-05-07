@@ -2,3 +2,4 @@ Please add to the list your name and a short description of your project with an
 
 * [[Izan Beltrán|SOCIS 2017 Izan Beltrán]] - Interactive Porkchop Plots and Interactive Orbit Visualization in 3D
 * [[Antonio Payá|SOCIS 2017 Antonio Payá]] - Increased concurrency, reduced execution times and improved algorithms used. I want to try develop "Interactive Porkchop".
+* [[Daniel Lubián|SOCIS 2017 Daniel Lubián]] - Develop *Low-thrust Maneuvers and Mission objects*. Propose some other ideas.
