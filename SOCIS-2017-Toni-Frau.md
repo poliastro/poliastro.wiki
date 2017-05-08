@@ -32,7 +32,7 @@ Structural sketches, Performance optimization, Creative problem solving, Product
 
 Extra Info
 ==========
-I am very aware of how exclusive the opportunity is and I would like to be able to express my maximum efficiency
+I am very aware of how exclusive the opportunity is and I would like to be able to express my maximum efficiency in this project.
 
 - Native Platforms: Mac OSX
 - Availability: 24H a day, 7 days a week
