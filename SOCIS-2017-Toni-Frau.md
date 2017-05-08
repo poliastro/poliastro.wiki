@@ -1,5 +1,7 @@
 Under construction
-**About Me**
+
+About me
+==========
 
 - Name: Antoni Frau
 - Languages: Spanish (native), English, Catalonian (Native)
