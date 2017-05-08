@@ -33,4 +33,4 @@ Structural sketches, Performance optimization, Creative problem solving, Product
 Extra Info
 ==========
 - Native Platforms: Mac OSX
-- Availability: 24H 7 days a week
+- Availability: 24H a day, 7 days a week
