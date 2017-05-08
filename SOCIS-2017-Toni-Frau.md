@@ -8,12 +8,12 @@ About me
 - Age: 23
 - Studies: Aerospace Engineering (current)
 
-I've always been a big fanatic of the aerospace world, in fact i tried to apply for astronaut but I am way higher than the limit. During my aerospace engineering studies I am preparing for the Ultralight plane title to increase my knowledge about how everything is applied.
+I've always been a big fanatic of the aerospace world, in fact I tried to apply for astronaut but I am way higher than the limit. During my aerospace engineering studies I am preparing for the Ultralight plane title to increase my knowledge about how everything is applied.
 
 
 Experience
 ==========
-I have experience working with Jupyter notebooks, Jupyter Lab as I done a simulation of a turbojet engine. Net thrust, specific thrust, specific power, engine performance, propulsive performance and powertrain performance of the turbojet when operating under different flight conditions (altitudes and flight speeds). For that i used scientific libraries: `numpy`, `sympy`, `scipy` and data visualization libraries like `matplotlib` or `panda`.
+I have experience working with Jupyter notebooks, Jupyter Lab as I done a simulation of a turbojet engine. Net thrust, specific thrust, specific power, engine performance, propulsive performance and powertrain performance of the turbojet when operating under different flight conditions (altitudes and flight speeds). For that I used scientific libraries: `numpy`, `sympy`, `scipy` and data visualization libraries like `matplotlib` or `panda`.
 
 
 Proposal
@@ -28,7 +28,7 @@ I would like to start helping with the Interactive Porkchop Plots and then start
 
 Skills
 ==========
-Structural sketches, Performance optimization, Creative problem solving, Product design, Easy learning, Care of details, Community management, Web design, Autodesk AutoCAD, Autodesk Inventor, Adobe Photoshop, Adobe Lightroom, Final Cut Pro, Microsoft Office
+Structural sketches, Performance optimization, Creative problem solving, Product design, Easy learning, Care of details, Community management, Web design, Autodesk AutoCAD, Autodesk Inventor, Adobe Photoshop, Adobe Lightroom, Final Cut Pro, Microsoft Office.
 
 Extra Info
 ==========
