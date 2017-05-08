@@ -6,7 +6,7 @@ About me
 - Age: 23
 - Studies: Aerospace Engineering (current)
 
-I've always been a big fanatic of the aerospace world, in fact I tried to apply for astronaut but I am way higher than the limit. During my aerospace engineering studies I am preparing for the Ultralight plane title to increase my knowledge about how everything is applied.
+I've always been a big fanatic of the aerospace world, in fact I tried to apply for astronaut but I am way taller than the limit. During my aerospace engineering studies I am preparing for the Ultralight plane title to increase my knowledge about how everything is applied.
 
 
 Experience
