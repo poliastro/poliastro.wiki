@@ -1,9 +1,9 @@
 Under construction
 **About Me**
 
-Name: 
-GitHub: 
-Languages: 
+Name: Antoni Frau Darder
+GitHub: tfradar
+Languages: Spanish (Native), English, Catalonian (Native)
 Experience:
 
 Proposal
