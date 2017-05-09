@@ -11,7 +11,7 @@ I´m interested in the Poliastro project about Interactive Orbit Visualization i
 Besides, with graphic representation is easier to understand how our solar system works. 
 The main goal of this project is to create a widget that can plot interactive 3D line plots, with the ability to rotate the perspective.
 
-#Experience:
+# Experience:
 I´ve been doing some projects in Python using Jupyter Notebooks such as evaluating the actuations of a Turbojet and representing and plotting all the data.
 Also I´ve used the pyplot module to represent an aerodinamic profile and its panels. 
 Actually I´m working on a project that consist in analyze three engines, a turbofan, a turbojet and a turboprop and decide which are the flight conditions that are the best in each case.
