@@ -6,7 +6,7 @@ About me
 - Age: 23
 - Studies: Aerospace Engineering (current)
 
-I've always been a big fanatic of the aerospace world, in fact I tried to apply for astronaut but I am way taller than the limit. During my aerospace engineering studies I am preparing for the Ultralight plane title to increase my knowledge about how everything is applied.
+I've always been a big fanatic of the aerospace world, finding out whats beyond our atmosphere has always been a target for the history of humanity. Nowadays we are starting to have the technology and knowledge to make this dream real. in fact I tried to apply for astronaut but I am way taller than the limit. During my aerospace engineering studies I am preparing for the Ultralight plane title to increase my knowledge about how everything is applied.
 
 
 Experience
@@ -18,9 +18,12 @@ Proposal
 ==========
 I want to improve the data visualization of all the data collected. I think it's very important to present the complex data in a simple way.
 
-I love everything related to space and the power of software. And I am willing to learn how to improve my experience and make things increasingly complex.
+I love everything related to space and the power of software. And I am willing to learn how to improve my experience and make things increasingly complex. It would be good to have a program that calculates the minimum energy to make interplanetary journeys, as nowadays the cost of the energy is a big part of the budget. It is normal to think that if the amount of costs reduces, there money will be invested to do more of these journeys.
+Traveling to Mars, for example, will be a reality when we reach the maximum efficiency, less costs and the highest percentage of security.
 
-I would like to start helping with the Interactive Porkchop Plots and then start growing complexity with the Interactive Orbit Visualization in 3D and Low-thrust Maneuvers and Mission objects
+I would like to start helping with the Interactive Porkchop Plots for interplanetary journeys and then start growing complexity with the Interactive Orbit Visualization in 3D and Low-thrust Maneuvers and Mission objects.
+
+I also want to help in 
 
 ![Interactive Porkchop Plots](https://camo.githubusercontent.com/766d765ec80b1b32f14a2bd6f12f2a6ec8dcf028/687474703a2f2f692e696d6775722e636f6d2f535854565a45332e706e67)![Interactive Orbit Visualization in 3D](https://camo.githubusercontent.com/346ea3b333ed34d169a92ee9b461348ca0661fad/687474703a2f2f692e696d6775722e636f6d2f77366b574a4a622e706e67)
 
@@ -30,7 +33,7 @@ Structural sketches, Performance optimization, Creative problem solving, Product
 
 Additional Info
 ==========
-I am very aware of how exclusive the opportunity is and I would like to be able to express my maximum efficiency in this project. Participating in a project for a company like ESA, has always been a goal for me.
+I am very aware of how exclusive the opportunity is and I would like to be able to express my maximum efficiency in this project. Participating in a project for a company like ESA, has always been a goal for me. 
 
 - Native Platforms: Mac OSX
 - Availability: 24H a day, 7 days a week
