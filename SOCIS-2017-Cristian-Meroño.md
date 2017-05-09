@@ -1,4 +1,4 @@
-# The interactive web of Astrodynamics Project
+# Astrodynamics interactive web with orbital manouvers simulation
 
 An old man said that you can’t start to build a house from the roof. But nowadays , if we want to think about future , we have to start to build our new houses from the space. That’s why I will start telling you how I will make astrodynamics accessible for all the people that want to learn and compute with his own data , without touching any line of code.
 
