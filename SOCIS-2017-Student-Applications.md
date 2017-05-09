@@ -6,3 +6,4 @@ Please add to the list your name and a short description of your project with an
 * [[Toni Frau|SOCIS 2017 Toni Frau]] - Develop Interactive Porkchop Plots, Interactive Orbit Visualization in 3D and Low-thrust Maneuvers and Mission objects
 * [[Cristian Meroño|SOCIS 2017 Cristian Meroño]] - Astrodynamics interactive web with orbital manouvers simulation
 * [[Fabiola del Pulgar|SOCIS 2017 Fabiola del Pulgar]] - Interactive Orbit Visualization in 3D
+* [[Ismael Medina|SOCIS 2017 Ismael Medina]] - Low thrust maneuvers. Already studied the MSc thesis and its algorithms and got some ideas for the implementation.
