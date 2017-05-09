@@ -28,7 +28,7 @@ Skills
 ==========
 Structural sketches, Performance optimization, Creative problem solving, Product design, Easy learning, Care of details, Community management, Web design, Autodesk AutoCAD, Autodesk Inventor, Adobe Photoshop, Adobe Lightroom, Final Cut Pro, Microsoft Office.
 
-Extra Info
+Additional Info
 ==========
 I am very aware of how exclusive the opportunity is and I would like to be able to express my maximum efficiency in this project. Participating in a project for a company like ESA, has always been a goal for me.
 
