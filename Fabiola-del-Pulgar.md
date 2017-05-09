@@ -1,7 +1,7 @@
 # About me:
 - Name: Fabiola del Pulgar Martínez
 - Age: 20
-- Github:  [GitHub](https://github.com/fpulgmar/)
+- Github:  [@fpulgmar](https://github.com/fpulgmar/)
 - Languages: Spanish (native), English (C1)
 - Aerospace Engineering (current)
 
