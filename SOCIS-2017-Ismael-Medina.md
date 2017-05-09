@@ -45,7 +45,7 @@ In [this notebook](https://github.com/ismaelmedina/poliastro/blob/master/orbit_t
   Gather all the control laws in a `low_thrust` function. It must be modular, this is, new control laws must be easy to implement. 
   Leaving different simulations running at night, with appropriate parameters, to check the effectiveness of this code. 
 * Weeks 6 to 7: Developing the Mission class and its methods. 
-* Week 8 to 9: Enhancing the propagation API with the new Mission objects and the low_thrust function. 
+* Week 8 to 9: Enhancing the propagation API with the new `Mission` objects and the `low_thrust` function. 
 * Week 10: Optimization of the code. 
 * Week 11 to 12: Final testing and mending of final bugs. Writing the documentation. 
 
