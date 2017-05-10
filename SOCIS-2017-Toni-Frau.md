@@ -25,12 +25,20 @@ I would like to start helping with the Interactive Porkchop Plots for interplane
 
 ![Interactive Porkchop Plots](https://camo.githubusercontent.com/766d765ec80b1b32f14a2bd6f12f2a6ec8dcf028/687474703a2f2f692e696d6775722e636f6d2f535854565a45332e706e67)![Interactive Orbit Visualization in 3D](https://camo.githubusercontent.com/346ea3b333ed34d169a92ee9b461348ca0661fad/687474703a2f2f692e696d6775722e636f6d2f77366b574a4a622e706e67)
 
+Timeline
+==========
+- Weeks 1-2-3: Study of the state-of-the-art (study the orbital mechanics, study the sources of `poliastro` profoundly and get better in my programming skills)
+- Weeks 4-5-6-7: Implementation of the algorithms
+- Week 8-9: Optimize and get the maximum efficiency of the code
+- Weeks 9-10: Validation and testing (test cases)
+- Week 11-12: Documentation (set everything down what the code means)
+
 Skills
 ==========
 - Product design: I'm also working on a company which I started called Kope Customs. We restore old motorbikes and also have a clothing line, so I need to be aware of the design.
-- Easy learning: As I am studying engineering I didn't have any idea of starting a company, so I managed to know what did I need to learn and then I implemented it.
-- Care of details: We are not a regular restoration company, we go further. We take very care of the details because we think it makes the difference. I have had to learn to transmit in a pretty way what I do, so I became the photographer of the company.
-- Community management: Kope also has a big community of followers on social media (almost 12k people today). Thats because I learned how to improve on these tools [[https://www.instagram.com/kope_customs]]
+- Easy learning: As I am studying engineering I didn't have any idea of starting a company, so I managed to know what did I need to learn and then I implemented it. I'm able to do the same with any kind of code I don't know.
+- Care of details: In the company take very care of the details because we think it makes the difference. I have had to learn to transmit in a pretty way what I do, so I thought I can bring this to the future User Interface I will do, easily understandable by someone unfamiliar with coding or astrophysics.
+- Community management: Kope also has a big community of followers on social media [[https://www.instagram.com/kope_customs]]. Thats because I learned how to improve on these tools. It's very important to know how to transmit everyone the work you have done.
 - Web design: I also managed to learn how to do a website and how to run it [[https://www.kopecustoms.es]]
 - Creative problem solving
 - Microsoft Office.
