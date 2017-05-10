@@ -33,11 +33,6 @@ Skills
 - Community management: Kope also has a big community of followers on social media (almost 12k people today). Thats because I learned how to improve on these tools [[https://www.instagram.com/kope_customs]]
 - Web design: I also managed to learn how to do a website and how to run it [[https://www.kopecustoms.es]]
 - Creative problem solving
-- Autodesk AutoCAD
-- Autodesk Inventor
-- Adobe Photoshop
-- Adobe Lightroom
-- Final Cut Pro
 - Microsoft Office.
 
 Additional Info
