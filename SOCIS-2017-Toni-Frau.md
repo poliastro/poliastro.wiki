@@ -27,7 +27,18 @@ I would like to start helping with the Interactive Porkchop Plots for interplane
 
 Skills
 ==========
-Structural sketches, Performance optimization, Creative problem solving, Product design, Easy learning, Care of details, Community management, Web design, Autodesk AutoCAD, Autodesk Inventor, Adobe Photoshop, Adobe Lightroom, Final Cut Pro, Microsoft Office.
+- Creative problem solving
+- Product design: I'm also working on a company which I started called Kope Customs. We restore old motorbikes and also have a clothing line, so I need to be aware of the design.
+- Easy learning: As I am studying engineering I didn't have any idea of starting a company, so I managed to know what did I need to learn and then I implemented it.
+- Care of details: We are not a regular restoration company, we go further. We take very care of the details because we think it makes the difference.
+- Community management: Kope also has a big community of followers on social media (almost 12k people today). Thats because I learned how to improve on these tools [https://www.instagram.com/kope_customs]
+- Web design: I also managed to learn how to do a website and how to run it [https://www.kopecustoms.es]
+- Autodesk AutoCAD
+- Autodesk Inventor
+- Adobe Photoshop
+- Adobe Lightroom
+- Final Cut Pro
+- Microsoft Office.
 
 Additional Info
 ==========
