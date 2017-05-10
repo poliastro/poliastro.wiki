@@ -1,10 +1,10 @@
 About me
 ==========
 
-- Name: Antoni Frau
-- Languages: Spanish (native), English, Catalonian (Native)
-- Age: 23
-- Studies: Aerospace Engineering (current)
+- Name: Antoni Frau.
+- Languages: Spanish (native), English, Catalonian (Native).
+- Age: 23.
+- Studies: Aerospace Engineering (current).
 
 I've always been a big fanatic of the aerospace world, finding out whats beyond our atmosphere has always been a target for the history of humanity. Nowadays we are starting to have the technology and knowledge to make this dream real. in fact I tried to apply for astronaut but I am way taller than the limit. During my aerospace engineering studies I am preparing for the Ultralight plane title to increase my knowledge about how everything is applied.
 
@@ -27,11 +27,11 @@ I would like to start helping with the Interactive Porkchop Plots for interplane
 
 Timeline
 ==========
-- Weeks 1-2-3: Study of the state-of-the-art (study the orbital mechanics, study the sources of `poliastro` profoundly and get better in my programming skills)
-- Weeks 4-5-6-7: Implementation of the algorithms
-- Week 8-9: Optimize and get the maximum efficiency of the code
-- Weeks 9-10: Validation and testing (test cases)
-- Week 11-12: Documentation (set everything down what the code means)
+- Weeks 1-2-3: Study of the state-of-the-art (study the orbital mechanics, study the sources of `poliastro` profoundly and get better in my programming skills).
+- Weeks 4-5-6-7: Implementation of the algorithms.
+- Week 8-9: Optimize and get the maximum efficiency of the code.
+- Weeks 9-10: Validation and testing (test cases).
+- Week 11-12: Documentation (set everything down what the code means).
 
 Skills
 ==========
@@ -39,13 +39,13 @@ Skills
 - Easy learning: As I am studying engineering I didn't have any idea of starting a company, so I managed to know what did I need to learn and then I implemented it. I'm able to do the same with any kind of code I don't know.
 - Care of details: In the company take very care of the details because we think it makes the difference. I have had to learn to transmit in a pretty way what I do, so I thought I can bring this to the future User Interface I will do, easily understandable by someone unfamiliar with coding or astrophysics.
 - Community management: Kope also has a big community of followers on social media [[https://www.instagram.com/kope_customs]]. Thats because I learned how to improve on these tools. It's very important to know how to transmit everyone the work you have done.
-- Web design: I also managed to learn how to do a website and how to run it [[https://www.kopecustoms.es]]
-- Creative problem solving
+- Web design: I also managed to learn how to do a website and how to run it [[https://www.kopecustoms.es]].
+- Creative problem solving.
 - Microsoft Office.
 
 Additional Info
 ==========
 I am very aware of how exclusive the opportunity is and I would like to be able to express my maximum efficiency in this project. Participating in a project for a company like ESA, has always been a goal for me. 
 
-- Native Platforms: Mac OSX
-- Availability: 24H a day, 7 days a week
+- Native Platforms: Mac OSX.
+- Availability: 24H a day, 7 days a week.
