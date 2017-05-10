@@ -39,7 +39,7 @@ Skills
 - Easy learning: As I am studying engineering I didn't have any idea of starting a company, so I managed to know what did I need to learn and then I implemented it. I'm able to do the same with any kind of code I don't know.
 - Care of details: In the company take very care of the details because we think it makes the difference. I have had to learn to transmit in a pretty way what I do, so I thought I can bring this to the future User Interface I will do, easily understandable by someone unfamiliar with coding or astrophysics.
 - Community management: Kope also has a big community of followers on social media [[https://instagram.com/kope_customs]]. Thats because I learned how to improve on these tools. It's very important to know how to transmit everyone the work you have done.
-- Web design: I also managed to learn how to do a website and how to run it [[https://kopecustoms.es]].
+- Web design: I also managed to learn how to do a website and how to run it [[https://kopecustoms.es]]. I thought it would be great to have a good, well looking webpage to put all the information collected, accesible to everyone.
 - Creative problem solving.
 - Microsoft Office.
 
