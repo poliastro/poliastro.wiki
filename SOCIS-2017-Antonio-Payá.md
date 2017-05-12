@@ -17,8 +17,8 @@ Other areas in which I've experience is web development, databases and software 
 Proposal
 ========
 My proposal for Poliastro is develop "Interactive Porkchop Plots".
-My idea is to carry out the development of the project in such a way that the user can handle the visualization through the browser. That way you can see the visualization in a much more interactive way, changing the values ​​of the dates of departure and arrival for example.
-In order to achieve this I want to do it with JavaScript, since in my opinion it presents many more advantages than other possible languages.
+My idea is to carry out the development of the project in such a way that the user can handle the visualization through the browser. That way you can see the visualization in much more interactive way, changing the values ​​of the dates of departure and arrival for example.
+In order to achieve this I want to do it with JavaScript, in my opinion it presents many more advantages than other possible languages.
 
 ![Interactive Porkchop Plots](https://camo.githubusercontent.com/766d765ec80b1b32f14a2bd6f12f2a6ec8dcf028/687474703a2f2f692e696d6775722e636f6d2f535854565a45332e706e67)
 
