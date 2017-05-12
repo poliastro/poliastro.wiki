@@ -9,9 +9,9 @@ Profile
 
 Skills
 ==========
-I've experience with many programming languages ​​(Python, Java, C#, C, Javascript, etc) In addition to other more scientific like R or Matlab.
-About Python, I've knowledge about its numeric calculation libraries like (Numpy, Scipy, Matplotlib, etc) and about Qt.
-Other areas in which I've experience is web development, databases and software for robots.
+My professional skills include experience in many computer progrmming languages like Python, Java, C# or JavaScript as well as in other more specifically scientific ones like R or Matlab.
+About Python, I have knowledge about its numeric calculation libraries like (Numpy, Scipy, Matplotlib, etc) and about Qt.
+Furthermore, I have knowledge in webpages,databases and software design.
 
 
 Proposal
