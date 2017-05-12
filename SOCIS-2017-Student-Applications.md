@@ -1,7 +1,7 @@
 Please add to the list your name and a short description of your project with an internal link to the full description of the project you propose and the timeline you plan to follow.
 
 * [[Izan Beltrán|SOCIS 2017 Izan Beltrán]] - Interactive Porkchop Plots and Interactive Orbit Visualization in 3D
-* [[Antonio Payá|SOCIS 2017 Antonio Payá]] - Increased concurrency, reduced execution times and improved algorithms used. I want to try develop "Interactive Porkchop".
+* [[Antonio Payá|SOCIS 2017 Antonio Payá]] - I want to try develop "Interactive Porkchop" or "Interactive Orbit Visualization in 3D".
 * [[Daniel Lubián|SOCIS 2017 Daniel Lubián]] - Develop *Low-thrust Maneuvers and Mission objects*. Propose some other ideas.
 * [[Toni Frau|SOCIS 2017 Toni Frau]] - Develop Interactive Porkchop Plots, Interactive Orbit Visualization in 3D and Low-thrust Maneuvers and Mission objects
 * [[Cristian Meroño|SOCIS 2017 Cristian Meroño]] - Astrodynamics interactive web with orbital manouvers simulation
