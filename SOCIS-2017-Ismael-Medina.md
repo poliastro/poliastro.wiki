@@ -49,6 +49,7 @@ In [this notebook](https://github.com/ismaelmedina/poliastro/blob/master/orbit_t
 * Week 10: Optimization of the code. 
 * Week 11 to 12: Final testing and mending of final bugs. Writing the documentation. 
 
-## Sidenotes ##
+## Coding period and sidenotes ##
 
-I will finish my exams on the 20th of June, so I won't be 100% with the project until that day, but I have the rest of the Summer to devote myself to it. These days I've got familiar with `poliastro` and, reading the MSc thesis, I know what the problems are and have ideas about how to solve them, as you can see above. This, I think, gives me a good starting point which will make a lot easier for me to recover those days. 
+I will finish my exams on the 21th of June, but I have the rest of the Summer to devote myself to the project. Thus, my coding period would be from the 22-23th of June to the same day of September. 
+These days I've got familiar with `poliastro` and, reading the MSc thesis, I know what the problems are and have ideas about how to solve them, as you can see above. This, I think, gives me a very good starting point which will save me some time and enable me to focus almost from the beginning on the real project.
