@@ -2,6 +2,7 @@ About Me
 ========
 - Name: Daniel Lubián
 - Age: 22
+- GitHub: [danbul](https://github.com/danbul)
 - GitLab: [danlub](https://gitlab.com/danlub)
 - [LinkedIn](https://www.linkedin.com/in/daniellubian/)
 - Languages: Spanish (native), English, French
@@ -11,7 +12,9 @@ Studies and experience
 ==========
 During my studies in Aerospace Engineering in UPM, I have done several projects related to Numerical Analysis and Computational Fluid Dynamics and I have taken courses such as Orbital Mechanics and Space Vehicles. I have worked mostly with FORTRAN, Octave/Matlab and C.
 
-For my BSc Thesis, I am developing a control system for the landing of the first stage of a launcher vehicle with Python, and to keep track of the changes of my code I am using git (repository in GitLab). For that, I am using `numpy`, `scipy`, `matplotlib`, `control` and IPython (at the moment).
+For my BSc Thesis, I am developing a control system for the landing of the first stage of a launcher vehicle with Python, and to keep track of the changes of my code I am using git (repository in GitLab). For that, I am using `numpy`, `scipy`, `matplotlib`, `control`, `numba` and IPython (at the moment).
+
+Also, I've been an intern for three months in UAV Navigation, where I developed several models for the Flight Control department, using Matlab for prototyping and C/C++ for the final implementation.
 
 Proposed Ideas
 ==============
@@ -20,7 +23,7 @@ Some of the ideas that I think could be good:
   - Calculate Lagrange points: given two celestial bodies like Earth and the Sun, or the Earth and the Moon, obtain L1, L2, L3, L4 and L5
   - For example, if I want to go from the Earth to Europa (one of the Galilean moons of Jupiter), I would surely have to take into account Jupiter. This could the most interesting application of this implementation
   - Sphere of influence
-  - In relation with Lagrange points, one could implement "halo" orbits, but I believe that this could get out of hand
+  - In relation with Lagrange points, one could implement "halo" orbits, but I believe that this could get out of hand, and may be of scope
 - Add optimization functions, to get the best possible maneuver. With the right equations, should not be extremely difficult if we use `scipy.optimize`. This could take a long time to implement and mostly to test. Probably more than a "summer"
 - The ideas already suggested in the SOCIS Wiki page: *Interactive Porkchop Plots*, *Interactive Orbit Visualization in 3D*, and *Low-thrust Maneuvers and Mission objects*.
 
@@ -29,7 +32,7 @@ My Proposal
 
 **Objective**: Develop new algorithms, expand the functionality and improve the usability of the library (documentation and visualization tools).
 
-To prove my knowledge of Python, I would submit a function that returns the sphere of influence given two bodies and a date, or one that returns the Lagrange points given two bodies. Depends on what I find that I can do a faster and cleaner implementation. None of them should take long, but I have to go over the equations again and to take a deep look to `poliastro`'s and `astropy`'s documentation (for the latter I am not sure if is going to be needed, but is very probable).
+To prove my knowledge of Python, I will submit a function that returns the sphere of influence given two bodies and a date, or one that returns the Lagrange points given two bodies. Depends on what I find that I can do a faster and cleaner implementation. None of them should take long, but I have to go over the equations again and to take a deep look to `poliastro`'s and `astropy`'s documentation (for the latter I am not sure if is going to be needed, but is very probable). **Update 2017-05-17** - [Lagrange Points pull request](https://github.com/poliastro/poliastro/pull/173)
 
 As I think that I know more in relation with Orbital Mechanics than plotting Python libraries, I would try to implement the low-thrust maneuvers ([this](https://github.com/poliastro/poliastro/wiki/SOCIS-2017-Ideas-Page#low-thrust-maneuvers-and-mission-objects)). Also, I would enjoy more this. Mostly because I became very interested with a little research project about SMART-1 mission (for the Rocket Propulsion course), which uses an electric thruster, and those are the ones that provide a high specific impulse and a low thrust, the ones that would use this maneuvers.
 
@@ -45,10 +48,8 @@ Timeline
 - Weeks 9-12: Test with real examples and look for weak points, check for bugs (somehow there are some always), improve performance, prepare charts and write documentation.
 
 ### Sidenotes
-As I told @Juanlu001 by email, I am waiting for an acceptance or reject for an internship abroad. This timeline has been done with an acceptance in mind, but there would be still some uncertainties, like the schedule that I will have. If I am rejected, probably this would only improve since my available time for this would increase.
+During the summer, I have to finish my BSc thesis. I will defend it probably on September, as I'd like to work more on it.
 
-Apart from that, I have to finish my BSc thesis. If I am accepted, I will have to present it in September, so it will consume some time. If I am rejected, I will present it in July or in September, that depends on how well I go with it or if I want to work more on it (this will probably be the case).
-
-I shall not forget that I will take some holidays the second half of August. The WiFi will not be good (probably), but I will work on this either way.
+I should not forget to say that I will go on holidays the second half of August. The WiFi will not be good (probably), but I will work on this either way.
 
 I am a passionate of space and I want to continue my career in this. Also, I am a FLOSS advocate and working on this is a good opportunity to know more about how this world works. Because of these two arguments, I will work very hard on this. I have the fundamentals of the theory of this problem, I know the tools, I have access to more information in my University and I have the needed enthusiasm for this.
