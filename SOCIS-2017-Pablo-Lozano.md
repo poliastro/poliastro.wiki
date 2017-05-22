@@ -21,7 +21,7 @@ I have no problem in working with plotting libraries for improving them, the doc
 * Weeks 9 to 10: Unexpected problems appeared during past weeks! Time for fixing.
 * Weeks 10 to 12: Testing with real examples. Final checking. Last minute improvements.
 
-Sidenote:_(One or two days a week are booked for writing/improving the documentation)_
+Sidenote: _(One or two days a week are booked for writing/improving the documentation)_
 
 # Extra information
 I finish the second week of June, so I will available since then. The second and third weeks of August I will not be at home, but I will bring my laptop with me to continue programming. That means I will be working, but maybe I will delaying in replying to emails and messages.
