@@ -3,7 +3,7 @@
 * Studies: (BSc) Industrial Engineering (esp. Electronics) at Universidad Carlos III de Madrid. (MSc) Mathematical Engineering (Applied Mathematics) at Universidad Carlos III de Madrid. (BSc, only two years) Mathematics at Universidad Nacional de Educación a Distancia.
 * Languages: Spanish (native), English (C1-C2), French (B2), German (A1), Russian (<A1).
 * Platforms: Windows, Linux, MacOS, (~)BSD.
-* Member of GISC.
+* Member of [GISC](http://valbuena.fis.ucm.es/gisc/).
 
 # Experience
 I have experience in Python. I did my BSc thesis in socioeconmical networks modelling using Python, and I have been improving that working for the past year. I use Python for personal projects, too. I have also coded in C, and (very little) in C++. For the past year I have been using R a lot, for data analysis; and on my own, learning MATLAB for numerical computations. 
