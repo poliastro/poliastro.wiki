@@ -11,7 +11,7 @@ I've always been a big fanatic of the aerospace world, finding out whats beyond 
 
 Experience
 ==========
-I have experience working with Jupyter notebooks, Jupyter Lab as I done a simulation of a turbojet engine. Net thrust, specific thrust, specific power, engine performance, propulsive performance and powertrain performance of the turbojet when operating under different flight conditions (altitudes and flight speeds). For that I used scientific libraries: `numpy`, `sympy`, `scipy` and data visualization libraries like `matplotlib`.
+I have experience working with Git, GitHub, PyCharm, Jupyter notebooks, Jupyter Lab as I done a simulation of a turbojet engine, turbofan and turbopropeller. Net thrust, specific thrust, specific power, engine performance, propulsive performance and powertrain performance of the turbojet when operating under different flight conditions (altitudes and flight speeds). I also worked collecting data from a real turbojet and analyzing it. For that I used scientific libraries: `numpy`, `sympy`, `scipy` and data visualization libraries like `matplotlib`.
 
 
 Proposal
