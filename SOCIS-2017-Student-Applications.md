@@ -9,3 +9,4 @@ Please add to the list your name and a short description of your project with an
 * [[Ismael Medina|SOCIS 2017 Ismael Medina]] - Low thrust maneuvers. Already studied the MSc thesis and its algorithms and got some ideas for the implementation.
 * [[Miguel Herranz|SOCIS 2017 Miguel Herranz]] - Interactive Porkchop Plots and Interactive Orbit Visualization in 3D
 * [[Samuel Ruiz|SOCIS 2017 Samuel Ruiz]] - Interactive Porkchop Plots in first place and maybe Interactive Orbit Visualization in 3D.
+* [[Pablo Julio Sáez|SOCIS 2017 Pablo Julio Sáez]] - Develop a Docker container to unify poliastro installations, interactive/animated plots and a desktop or webapp to approach astronomy to non programers. 
