@@ -17,11 +17,11 @@ As part of the ESA SOCIS 2017 program, I would like to develop [Interactive Pork
 
 The aim of this project is to develop a solid API to produce reliable Porkchop plot taking advantage of interactive capabilities of matplotlib. I believe this library can provide the tools needed to output a figure like one in the [Ideas Page](https://github.com/poliastro/poliastro/wiki/SOCIS-2017-Ideas-Page) easily. This choice has to be discussed thoroughly.
 
-Once the graphics using Python are created I may develop either a richer interactive tool to visualize the data (e.g. using JavaScript's `three.js`) or the algorithms required to make the code run in parallel (preferably). Obviously, if everything goes smoother than what I expect, why not implement both?
+Once the graphics using Python are created I may develop either a richer interactive tool to visualize the data (e.g. using JavaScript's three.js) or the algorithms required to make the code run in parallel (preferably). Obviously, if everything goes smoother than what I expect, why not implement both?
 
 ## Main difficulties
 
-1. Because of the changes in the timeline I have not had enough time to deeply understand the inner workings of poliastro. Even though I have used `poliastro` on my Ubuntu and run basic code, I find that I will need a few days to get comfortable with the package.
+1. Because of the changes in the timeline I have not had enough time to deeply understand the inner workings of poliastro. Even though I have used poliastro on my Ubuntu and run basic code, I find that I will need a few days to get comfortable with the package.
 2. Though I know a bit of Orbital Mechanics, I will have to fully understand the Lambert's problem. A good read on this subject is absolutely required (e.g. [The Application of Lambert's Theroem to the Solution of Interplanetary Transfer Problems](http://www.gravityassist.com/IAF1/Ref.%201-77.pdf)).
 3. Understanding the implications of the Porkchop plot and its uses may take its time before starting to program anything.
 4. I have experience programming in parallel with MPI using C, but none using Python. While the principles may still remain the same, I barely know the ecosystem. I may need help when exploring the parallelization of code.
@@ -34,7 +34,7 @@ I will be available from the end (29th) of June to the end of September, but wil
 - Week 1 (3rd to 7th July): Create a _detailed workplan_ after having read all the required bibliography and the code directly related to the idea. _Become familiar_ with poliastro. Study the _implementation in alternative projects_.
 - Week 2 (10th to 14th July): _Gather validation cases_ from reliable websites and documents. _First approach_ at programming and _first lines of code_. _Check and test_ the compatibility with poliastro (first errors?).
 - Week 3 (17th to 21st July): Full time coding the _algorithms needed to produce the data for the plot_ given a .
-- Week 4 (24th to 28th July): Full time coding the _visualization tool_ (plots). Take advantage of _contour plots_ in `matplotlib`.
+- Week 4 (24th to 28th July): Full time coding the _visualization tool_ (plots). Take advantage of _contour plots_ in matplotlib.
 - Week 5 (31st July to 4th August): Full time coding and _review of the work done_. Is the plotting tool ready?
 - Week 6 (7th to 11th August): If API is ready: _test, test and test_ (I am faster than I expected). If not: _code, code and code_ (I am slower than I thought).
 - Week 7 (14th to 18th August): If everything is on track, explore _code parallelization_ (preferably) or the interactive JavaScript plotting tool. If not, _code API_.
