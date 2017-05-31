@@ -79,7 +79,7 @@ Because I am studying Aerospace Engineering I believe I will be familiar with th
 
 # Methodology
 
-When I am faced with a new problem I break it into smaller problems which, when solved, have to be pieced together. In other words, I identify the links between them and organize them according to the order of dependence. Then I rate every problem according to a preference (importance) order. I use this information to choose which problem to tackle at the start of every session.
+When I am faced with a new problem I break it into smaller problems which, when solved, have to be pieced together. In other words, I identify the links between them and organize them according to the order of dependence. Then I rate every problem according to a preference (importance) order. I use this information to choose which problem to tackle at the start of every session. The puzzle pieces are put in common as soon as I can, and a fast revision of the whole project is done after every session/couple of sessions.
 
 I try to avoid skipping areas of code in order to write them later. I want to output a code that can be interpreted and checked as soon as possible. The code I write is always commented, but I will avoid comments that reference obvious operations. I use these comments to write the documentation, which is updated as soon as a change is made.
 
