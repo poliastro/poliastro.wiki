@@ -21,7 +21,7 @@ Once the graphics using Python are created I may develop either a richer interac
 
 ### Notes
 
-I am confortable with matplotlib, but the choice for the plotting tool has to be discussed thoroughly. I prefer working with consolidated libraries that work with Python and are greatly documented. 
+I am confortable with matplotlib, but the choice for the plotting tool has to be discussed thoroughly. I prefer working with consolidated libraries that work with Python and are greatly documented. I am aware of the advantages of using Plotly, which can also be considered as a viable option, but my experience with it is very limited. Whichever tool is chosen, it necessarily has to be Open Source.
 
 ## Main difficulties
 
@@ -29,17 +29,18 @@ I am confortable with matplotlib, but the choice for the plotting tool has to be
 2. Though I know a bit of Orbital Mechanics, I will have to fully understand the Lambert's problem. A good read on this subject is absolutely required (e.g. [The Application of Lambert's Theroem to the Solution of Interplanetary Transfer Problems](http://www.gravityassist.com/IAF1/Ref.%201-77.pdf)).
 3. Understanding the implications of the Porkchop plot and its uses may take its time before starting to program anything.
 4. I have experience programming in parallel with MPI using C, but none using Python. While the principles may still remain the same, I barely know the ecosystem. I may need help when exploring the parallelization of code.
+5. I am afraid I will need some help in order to understand how to proceed in the developing of the main algorithm.
 
 ## Timeline
 
 I will be available from the end (29th) of June to the end of September, but willing to dedicate a good chunk of the day to this project. I expect to work on this project for 12 weeks (approx.) and while I expect not to work on weekends, it will really depend on the work. Here is the distribution of the workload across these weeks:
 
 - Week 0 (29th to 30th June): _Get in touch_ with the project administrators and members and understand the organization of the project. Re-learn _git_.
-- Week 1 (3rd to 7th July): Create a _detailed workplan_ after having read all the required bibliography and the code directly related to the idea. _Become familiar_ with poliastro. Study the _implementation in alternative projects_.
-- Week 2 (10th to 14th July): _Gather validation cases_ from reliable websites and documents. _First approach_ at programming and _first lines of code_. _Check and test_ the compatibility with poliastro (first errors?).
+- Week 1 (3rd to 7th July): Create a _detailed workplan_ after having read all the required bibliography and the code directly related to the idea. _Become familiar_ with poliastro. Study the _implementation in alternative projects_. 
+- Week 2 (10th to 14th July): _Gather validation cases_ from reliable websites and documents. _First approach_ at programming and _first lines of code_. _Check and test_ the compatibility with poliastro (first errors?). Understand the Lambert's problem and _think_ how the desired algorithm could be implemented.
 - Week 3 (17th to 21st July): Full time coding the _algorithms needed to produce the data for the plot_ given a .
-- Week 4 (24th to 28th July): Full time coding the _visualization tool_ (plots). Take advantage of _contour plots_ in matplotlib.
-- Week 5 (31st July to 4th August): Full time coding and _review of the work done_. Is the plotting tool ready?
+- Week 4 (24th to 28th July): Full time coding the _algorithms_.
+- Week 5 (31st July to 4th August): Full time coding the _visualization tool_ (plots). Take advantage of _contour plots_ in matplotlib. _Review of the work done_.
 - Week 6 (7th to 11th August): If API is ready: _test, test and test_ (I am faster than I expected). If not: _code, code and code_ (I am slower than I thought).
 - Week 7 (14th to 18th August): If everything is on track, explore _code parallelization_ (preferably) or the interactive JavaScript plotting tool. If not, _code API_.
 - Week 8 (21st to 25th of August): _Discuss_ code parallelization with mentor and implement first algorithms.
@@ -55,7 +56,8 @@ I will be available from the end (29th) of June to the end of September, but wil
 - As soon as the code grows a little, documentation will be written. Tests will also be documented.
 - At the end of the week a meetup with a member of the project would be desirable.
 - Week 3, 4 and 5 may not strictly follow the plan, as I cannot precisely estimate the work.
-- I may not be available every weekend. 
+- I may not be available every weekend.
+- The timeline will be refined the more implicated I am with the project.
 
 ## Complementary work
 
@@ -71,3 +73,15 @@ Because I am studying Aerospace Engineering I believe I will be familiar with th
 
 - I have never contributed to middle-to-big projects, which definitely has to be considered a drawback. I want to learn a lot from these project, especially in terms of version control in big projects and contributor-to-contributor interaction.
 - Although I am confortable using Python, I am not an expert. I expect not to have many problems using Python, but   I better keep Python and matplotlib's documentation close.
+
+# Methodology
+
+When I am faced with a new problem I break it into smaller problems which, when solved, have to be pieced together. In other words, I identify the links between them and organize them according to the order of dependence. Then I rate every problem according to a preference (importance) order. I use this information to choose which problem to tackle at the start of every session.
+
+I try to avoid skipping areas of code in order to write them later. I want to output a code that can be interpreted and checked as soon as possible. The code I write is always commented, but I will avoid comments that reference obvious operations. I use these comments to write the documentation, which is updated as soon as a change is made.
+
+I will try to be as consistent as possible with the work done and share as much information as possible.
+
+# Future work
+
+I have always wanted to contribute to an Open Source project, so if everything goes according to plan I would like to become a member of this project. I would like to mantain the work done during the summer for some time.
