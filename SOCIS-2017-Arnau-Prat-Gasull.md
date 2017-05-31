@@ -1,6 +1,4 @@
-# SOCIS 2017 Arnau Prat Gasull
-
-## About me
+# About me
 
 - Name: Arnau Prat Gasull
 - Age: 21
@@ -11,24 +9,24 @@
 
 I am an Engineering student deeply interested in programming and its uses in problem solving, especially when this problems are related to the field I am willing to build my career in. I am often described as being motivated, responsible and proactive, though I tend to avoid being complimented as such :).
 
-## Proposal
+# Proposal
 
 As part of the ESA SOCIS 2017 program, I would like to develop [Interactive Porkchop Plots](https://github.com/poliastro/poliastro/wiki/SOCIS-2017-Ideas-Page#interactive-porkchop-plots) as I feel this would be the best way to get introduced to the project. The following is a brief description on how I expect to develop the idea.
 
-### Brief introduction
+## Brief introduction
 
 The aim of this project is to develop a solid API to produce reliable Porkchop plot taking advantage of interactive capabilities of matplotlib. I believe this library can provide the tools needed to output a figure like one in the [Ideas Page](https://github.com/poliastro/poliastro/wiki/SOCIS-2017-Ideas-Page) easily. This choice has to be discussed thoroughly.
 
 Once the graphics using Python are created I may develop either a richer interactive tool to visualize the data (e.g. using JavaScript's `three.js`) or the algorithms required to make the code run in parallel (preferably). Obviously, if everything goes smoother than what I expect, why not implement both?
 
-### Main difficulties
+## Main difficulties
 
 1. Because of the changes in the timeline I have not had enough time to deeply understand the inner workings of poliastro. Even though I have used `poliastro` on my Ubuntu and run basic code, I find that I will need a few days to get comfortable with the package.
 2. Though I know a bit of Orbital Mechanics, I will have to fully understand the Lambert's problem. A good read on this subject is absolutely required (e.g. [The Application of Lambert's Theroem to the Solution of Interplanetary Transfer Problems](http://www.gravityassist.com/IAF1/Ref.%201-77.pdf)).
 3. Understanding the implications of the Porkchop plot and its uses may take its time before starting to program anything.
 4. I have experience programming in parallel with MPI using C, but none using Python. While the principles may still remain the same, I barely know the ecosystem. I may need help when exploring the parallelization of code.
 
-### Timeline
+## Timeline
 
 I will be available from the end (29th) of June to the end of September, but willing to dedicate a good chunk of the day to this project. I expect to work on this project for 12 weeks (approx.) and while I expect not to work on weekends, it will really depend on the work. Here is the distribution of the workload across these weeks:
 
@@ -46,25 +44,26 @@ I will be available from the end (29th) of June to the end of September, but wil
 - Week 11 (11th to 15th September): _Test_ all code and check if _documentation_ is updated. Final tweaks.
 - Week 12: End of SOCIS. Check if work has been done and the goals achieved. Discuss with the mentor how I have performed.
 - Week 13: To be continued...
+- ...
 
-#### Notes: 
+### Notes: 
 
 - As soon as the code grows a little, documentation will be written. Tests will also be documented.
 - At the end of the week a meetup with a member of the project would be desirable.
 - Week 3, 4 and 5 may not strictly follow the plan, as I cannot precisely estimate the work.
 - I may not be available every weekend. 
 
-### Further work
+## Complementary work
 
 I should also say that I can also put my two cents in more urgent tasks whenever possible.
 
-## Related skills
+# Related skills
 
 Programming has always been a field of great interest to me, and I have explored multiple languages in order to accomplish different goals. I learned my fair share of web programming (HTML, CSS and a bit of JavaScript), but I have since moved on to C, Python, Julia and Matlab. C, Matlab and Python are the languages that I currently use the most and have some experience with them and some of the most popular libraries. I am familiar with Jupyter notebooks and I have used them from time to time for my personal projects. I forgot to say that I am one of those who delivers reports written in LaTeX or Lout with plots created using ggplot2 (R library).
 
 Because I am studying Aerospace Engineering I believe I will be familiar with the vocabulary and algorithms used in the project.
 
-### Weak points
+## Weak points
 
 - I have never contributed to middle-to-big projects, which definitely has to be considered a drawback. I want to learn a lot from these project, especially in terms of version control in big projects and contributor-to-contributor interaction.
 - Although I am confortable using Python, I am not an expert. I expect not to have many problems using Python, but   I better keep Python and matplotlib's documentation close.
