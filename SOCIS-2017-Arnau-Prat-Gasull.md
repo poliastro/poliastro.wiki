@@ -21,6 +21,8 @@ In order to produce a plot, an algorithm has to be developed. At a first glance,
 
 Once the graphics using Python are created I may develop either a richer interactive tool to visualize the data (e.g. using JavaScript's three.js) or the algorithms required to make the code run in parallel (preferably). Obviously, if everything goes smoother than what I expect, why not implement both?
 
+Parallelization of code can be achieved using multiple tools. Joblib and multiprocessing are easy to use and are well documented, but they can be hard to use alongside Numba, which in its turn provides some interesting features which will have to be explored.
+
 ### Notes
 
 I am confortable with matplotlib, but the choice for the plotting tool has to be discussed thoroughly. I prefer working with consolidated libraries that work with Python and are greatly documented. I am aware of the advantages of using Plotly, which can also be considered as a viable option, but my experience with it is very limited. Whichever tool is chosen, it necessarily has to be Open Source.
@@ -31,6 +33,7 @@ I am confortable with matplotlib, but the choice for the plotting tool has to be
 - Though I know a bit of Orbital Mechanics, I will have to fully understand the Lambert's problem. A good read on this subject is absolutely required (e.g. [Lambert's problem](http://ccar.colorado.edu/imd/2015/documents/LambertHandout.pdf), [The Application of Lambert's Theroem to the Solution of Interplanetary Transfer Problems](http://www.gravityassist.com/IAF1/Ref.%201-77.pdf)).
 - Understanding the implications of the Porkchop plot and its uses may take its time before starting to program anything.
 - I have experience programming in parallel with MPI using C, but none using Python. While the principles may still remain the same, I barely know the ecosystem. I may need help when exploring the parallelization of code.
+- Numba and the multiprocessing library may be incompatible.
 - I am afraid I will need some help in order to proceed in the developing of the main algorithm.
 
 ## Timeline
