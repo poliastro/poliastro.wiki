@@ -7,12 +7,12 @@ Github: [anhiga](https://github.com/anhiga)
 
 e-mail: [a_j_1995@hotmail.com](mailto://a_j_1995@hotmail.com)
 
-Studies: I’m finishing my Bachelor’s Degree in Aerospace Engineering at Universidad Politecnica de Valencia, and also studying a CFGS (the spanish equivalent of Higher Vocational Training Course) in Web Application Development.
+Studies: I’m finishing my Bachelor’s Degree in Aerospace Engineering at Universidad Politecnica de Valencia, and also studying a CFGS (the Spanish equivalent of Higher Vocational Training Course) in Web Application Development.
 
 OS: Linux and Windows.
 
 # Background and skills
-I have been interested in Computer Science since I was a child, and started programming with Visual Basic, making little programs and GUIs, and learning the basics of C, C++ and Java in the highschool. When I finished highschool, I decided to study Aerospace Engineering. Altough I specialized in Air Navigation, and I had programming subjects, learning specific languages like Ada, I wanted to learn more about app development, so I decided to enroll in a Web Application Development CFGS, which I am currently studying.
+I have been interested in Computer Science since I was a child, and started programming with Visual Basic, making little programs and GUIs, and learning the basics of C, C++ and Java in the highschool. When I finished highschool, I decided to study Aerospace Engineering. Although I specialized in Air Navigation, and I had programming subjects, learning specific languages like Ada, I wanted to learn more about app development, so I decided to enroll in a Web Application Development CFGS, which I am currently studying.
 
 Thanks to that dual education I have learned to use tools like Git, RDBMSs, and Unix environments, as well as languages like Java, C, C++, Matlab, Python and Ada, and markup languages.
 
@@ -46,7 +46,7 @@ Information about impact risk, new NEOs and close approaches could also be inclu
 
 Given that most NEOs have orbits which are not in the same plane as Solar System Planets, I think that it would be really interesting complement the NEOs API with at least a basic 3D orbit visualization module, so I plan to improve the `plotting` module or even creating a new `plotting3d` module that can be used to show NEOs or Orbit objects. There is a similar proposal in Ideas Page, but it involves using Jupyter, ipywidgets and TypeScript, and my idea is to use `mplot3d`, although I’m really open to discuss the 3d library issue, depending on the remaining time after finishing NEOs API.
 
-If I accomplished these two proposals before the SOCIS coding period finished, I would really love to start a basic Web Application based in `Poliastro` functionalities, mainly focused in orbit visualization, altough it could be later improved in order to support other features, like maneuvering. Given that the whole `Poliastro` project is writed in Python, the Web Application would be based in Python too, probably working with a framework like Django for the back-end.
+If I accomplished these two proposals before the SOCIS coding period finished, I would really love to start a basic Web Application based in `Poliastro` functionalities, mainly focused in orbit visualization, although it could be later improved in order to support other features, like maneuvering. Given that the whole `Poliastro` project is written in Python, the Web Application would be based in Python too, probably working with a framework like Django for the back-end.
 
 # Timeline
 * Week 1: Research about Nasa Open APIs and other NEOs databases that could better fit in this project, as well as learn more deeply about `Poliastro` code, and discuss with my mentor about this proposal.
