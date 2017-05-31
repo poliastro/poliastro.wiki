@@ -5,7 +5,7 @@ Age: 23
 
 Github: [@pabjusae](https://github.com/pabjusae)
 
-Studies: Electronic engineer. Currently studying a Master's Degree in Big Data Analytics at Universidad Politécnica de Valencia.
+Studies: Electronics engineer. Currently studying a Master's Degree in Big Data Analytics at Universidad Politécnica de Valencia.
 
 # Proposal 
 The first part of my proposal consists of an alternative to Binder. The idea is to develop a Docker container that includes a complete poliastro installation, fulfilling its dependencies. So it will be running indistinctly of the operative system and even on the cloud, helping developers to start working with poliastro.
