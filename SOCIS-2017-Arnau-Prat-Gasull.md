@@ -15,9 +15,13 @@ As part of the ESA SOCIS 2017 program, I would like to develop [Interactive Pork
 
 ## Brief introduction
 
-The aim of this project is to develop a solid API to produce reliable Porkchop plot taking advantage of interactive capabilities of matplotlib. I believe this library can provide the tools needed to output a figure like one in the [Ideas Page](https://github.com/poliastro/poliastro/wiki/SOCIS-2017-Ideas-Page) easily. This choice has to be discussed thoroughly.
+The aim of this project is to develop a solid API to produce reliable Porkchop plot taking advantage of interactive capabilities of matplotlib. I believe this library can provide the tools needed to output a figure like one in the [Ideas Page](https://github.com/poliastro/poliastro/wiki/SOCIS-2017-Ideas-Page) easily (or better).
 
 Once the graphics using Python are created I may develop either a richer interactive tool to visualize the data (e.g. using JavaScript's three.js) or the algorithms required to make the code run in parallel (preferably). Obviously, if everything goes smoother than what I expect, why not implement both?
+
+### Notes
+
+I am confortable with matplotlib, but the choice for the plotting tool has to be discussed thoroughly. I prefer working with consolidated libraries that work with Python and are greatly documented. 
 
 ## Main difficulties
 
