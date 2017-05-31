@@ -87,4 +87,4 @@ I will try to be as consistent as possible with the work done and share as much 
 
 # Future work
 
-I have always wanted to contribute to an Open Source project, so if everything goes according to plan I would like to become a member of this project. I would like to mantain the work done during the summer for some time.
+I have always wanted to contribute to an Open Source project, so if everything goes according to plan I would like to continue being a member of this project. I would like to mantain the work done during the summer for some time.
