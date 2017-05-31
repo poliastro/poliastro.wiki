@@ -34,7 +34,7 @@ Parallelization of code can be achieved using multiple tools. Joblib and multipr
 - Understanding the implications of the Porkchop plot and its uses may take its time before starting to program anything.
 - I have experience programming in parallel with MPI using C, but none using Python. While the principles may still remain the same, I barely know the ecosystem. I may need help when exploring the parallelization of code.
 - Numba and the multiprocessing library may be incompatible.
-- I am afraid I will need some help in order to proceed in the developing of the main algorithm.
+- I am afraid I will need some help in order to proceed in the development of the main algorithm.
 
 ## Timeline
 
