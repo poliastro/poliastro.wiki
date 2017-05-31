@@ -3,7 +3,7 @@
 - Name: Arnau Prat Gasull
 - Age: 21
 - Currently studying Aerospace Engineering at Universitat Politècnica de Catalunya
-- Github: [aeronau](https://github.com/aeronau)
+- GitHub: [aeronau](https://github.com/aeronau)
 - LinkedIn: [aeronau](https://es.linkedin.com/in/aeronau)
 - Languages: Catalan, Spanish, English and French
 
