@@ -28,7 +28,7 @@ I am confortable with matplotlib, but the choice for the plotting tool has to be
 ## Main difficulties
 
 - Because of the changes in the ESA SOCIS timeline I have not had enough time to deeply understand the inner workings of poliastro. Even though I have used poliastro on my Ubuntu, read and run some of the code, I find that I will need a few days to get comfortable with the package.
-- Though I know a bit of Orbital Mechanics, I will have to fully understand the Lambert's problem. A good read on this subject is absolutely required (e.g. [The Application of Lambert's Theroem to the Solution of Interplanetary Transfer Problems](http://www.gravityassist.com/IAF1/Ref.%201-77.pdf)).
+- Though I know a bit of Orbital Mechanics, I will have to fully understand the Lambert's problem. A good read on this subject is absolutely required (e.g. [Lambert's problem](http://ccar.colorado.edu/imd/2015/documents/LambertHandout.pdf), [The Application of Lambert's Theroem to the Solution of Interplanetary Transfer Problems](http://www.gravityassist.com/IAF1/Ref.%201-77.pdf)).
 - Understanding the implications of the Porkchop plot and its uses may take its time before starting to program anything.
 - I have experience programming in parallel with MPI using C, but none using Python. While the principles may still remain the same, I barely know the ecosystem. I may need help when exploring the parallelization of code.
 - I am afraid I will need some help in order to proceed in the developing of the main algorithm.
