@@ -60,6 +60,7 @@ I will be available from the end (29th) of June to the end of September, but wil
 - Week 3, 4 and 5 may not strictly follow the plan, as I cannot precisely estimate the work.
 - I may not be available every weekend.
 - The timeline will be refined the more implicated I am with the project.
+- This is a conservative timeline.
 
 ## Complementary work
 
