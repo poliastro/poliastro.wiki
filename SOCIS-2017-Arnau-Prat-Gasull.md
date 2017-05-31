@@ -25,7 +25,7 @@ Once the graphics using Python are created I may develop either a richer interac
 
 I am confortable with matplotlib, but the choice for the plotting tool has to be discussed thoroughly. I prefer working with consolidated libraries that work with Python and are greatly documented. I am aware of the advantages of using Plotly, which can also be considered as a viable option, but my experience with it is very limited. Whichever tool is chosen, it necessarily has to be Open Source.
 
-Parallelization of code can be achieved using multiple tools. Joblib and multiprocessing are easy to use and are well documented, but they can be hard to use alongside Numba, which in its turn provides some interesting features which will have to be explored.
+Parallelization of code can be achieved using multiple tools. Joblib and multiprocessing are easy to use and are well documented, but they can be hard to use alongside Numba, which in its turn provides some interesting features that will have to be explored.
 
 ## Main difficulties
 
