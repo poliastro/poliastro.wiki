@@ -11,3 +11,4 @@ Please add to the list your name and a short description of your project with an
 * [[Samuel Ruiz|SOCIS 2017 Samuel Ruiz]] - Interactive Porkchop Plots in first place and maybe Interactive Orbit Visualization in 3D.
 * [[Pablo Julio Sáez|SOCIS 2017 Pablo Julio Sáez]] - Develop a Docker container to unify poliastro installations, interactive/animated plots and a desktop or webapp to approach astronomy to non programers. 
 * [[Arnau Prat Gasull|SOCIS 2017 Arnau Prat Gasull]] - _Interactive Porkchop Plot_ project description and timeline
+* [[Antonio Hidalgo|SOCIS 2017 Antonio Hidalgo]] - API for retrieving orbital data, 3D orbit visualization and hopefully a basic WebApp based on `Poliastro` features.
