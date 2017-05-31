@@ -40,7 +40,7 @@ I will be available from the end (29th) of June to the end of September, but wil
 - Week 0 (29th to 30th June): _Get in touch_ with the project administrators and members and understand the organization of the project. Re-learn _git_.
 - Week 1 (3rd to 7th July): Create a _detailed workplan_ after having read all the required bibliography and the code directly related to the idea. _Become familiar_ with poliastro. Study the _implementation in alternative projects_. 
 - Week 2 (10th to 14th July): _Gather validation cases_ from reliable websites and documents. _First approach_ at programming and _first lines of code_. _Check and test_ the compatibility with poliastro (first errors?). Understand the Lambert's problem and _think_ how the desired algorithm could be implemented.
-- Week 3 (17th to 21st July): Full time coding the _algorithms needed to produce the data for the plot_ given a .
+- Week 3 (17th to 21st July): Full time coding the _algorithms needed to produce the data for the plot_. I will need supervision from the mentor.
 - Week 4 (24th to 28th July): Full time coding the _algorithms_.
 - Week 5 (31st July to 4th August): Full time coding the _visualization tool_ (plots). Take advantage of _contour plots_ in matplotlib. _Review of the work done_.
 - Week 6 (7th to 11th August): If API is ready: _test, test and test_ (I am faster than I expected). If not: _code, code and code_ (I am slower than I thought).
