@@ -51,5 +51,5 @@ In [this notebook](https://github.com/ismaelmedina/poliastro/blob/master/orbit_t
 
 ## Coding period and sidenotes ##
 
-I will finish my exams on the 21th of June, but I have the rest of the Summer to devote myself to the project. Thus, my coding period would be from the 22-23th of June to the same day of September. 
+I will finish my exams on the 21th of June, but I have the rest of the Summer to devote myself to the project. Thus, my coding period would be from the 22-23th of June to the same day of September. I think I won't have any problem to speed up a bit my progress if the coding period finishes a bit earlier than that.  
 These days I've got familiar with `poliastro` and, reading the MSc thesis, I know what the problems are and have ideas about how to solve them, as you can see above. This, I think, gives me a very good starting point which will save me some time and enable me to focus almost from the beginning on the real project.
