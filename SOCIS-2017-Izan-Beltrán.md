@@ -33,4 +33,4 @@ Timeline
 Extra info
 ==========
 - Platforms: Linux (native), Windows 10 (native), Windows 7 (VM).
-- Availability: From 9:00 to 9:00. (UTC+1, UTC+2 during summer).
+- Availability: From 09:00 to 21:00. (UTC+1, UTC+2 during summer).
