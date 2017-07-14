@@ -35,3 +35,4 @@ poliastro is applying to participate this year for the first time in the ESA Sum
 * [[SOCIS 2017]]
 * [[SOCIS 2017 Ideas Page]]
 * [[SOCIS 2017 Student Applications]]
+* [[SOCIS 2017 Final plan]]
