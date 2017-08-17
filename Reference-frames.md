@@ -14,6 +14,8 @@
 * The results given by Horizons for the same body, centered in the Sun (500@10), computed in ICRF/J2000.0 and "ecliptic and mean equinox of reference epoch" resemble, but do not match exactly, the ones given by the Browser, even for the same epoch.
 * There is therefore an ambiguity on which reference frame does the Browser use. Although it could be a difference between *mean* and *true* equinox, there is no way to know since Horizons does not allow true equinox computations. It can also be that the data sources are simply different, and that Horizons and the Browser use different orbit determination methods.
 * As a result, it is not clear whether the `HeliocentricTrueEcliptic` reference frame available in `astropy.coordinates` can be used for coordinates obtained by the Browser or the API.
+* However, the discussion regarding the implementation of ecliptic coordinates in Astropy (see https://github.com/astropy/astropy/pull/3749) already admits that there is a lack of authoritative definitions and good test cases.
+* **In conclusion**, it might be safe to use it, until someone with more knowledge says otherwise.
 
 ### Planetary reference frames
 
