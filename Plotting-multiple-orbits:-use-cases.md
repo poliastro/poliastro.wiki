@@ -60,7 +60,7 @@ frame.plot(apophis.propagate(eros.epoch), label='apophis')  # <-- Here
 * Remove epoch from title for more than one orbit
   - Pros: Can be done regardless of the rest of options. Reduces confusion.
   - Cons: The user might want this information in the plot, and it is all to them.
-* Return more matplotlib data so the user can `annotate` it.
+* Return more matplotlib data so the user can [`annotate`](http://matplotlib.org/users/text_intro.html) it.
   - Pros: Control to the user, less implementation burden.
   - Cons: Requires careful documentation.
 * Display epoch information in second legend http://matplotlib.org/users/legend_guide.html#multiple-legends-on-the-same-axes
