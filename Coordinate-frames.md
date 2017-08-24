@@ -56,6 +56,12 @@ def body_centered_to_icrs(r, v, source_body, rotate_meridian=False):
     pass
 ```
 
+## Missing
+
+Lots of notes and documentation will be needed here. In particular:
+
+* Links to the corresponding IAU Working Group documents, see 
+
 ## Alternatives
 
 ### Why not using `Orbit` objects as input/output to consolidate body, position, velocity and epoch?
