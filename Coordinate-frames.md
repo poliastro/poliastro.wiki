@@ -1,28 +1,51 @@
-Two options that I know of: `astropy.coordinates` and `sympy.mechanics.vector`.
+## Proposal
 
-## `astropy.coordinates`
+```python
+def icrs_to_body_centered(r, v, target_body, rotate_meridian=False):
+    """Converts position and velocity in ICRS to body-centered frame.
 
-http://docs.astropy.org/en/v1.2.1/coordinates/index.html
+    Parameters
+    ----------
+    r : ~astropy.units.Quantity
+        Position vector in ICRS.
+    v : ~astropy.units.Quantity
+        Velocity vector in ICRS.
+    target_body : Body
+        Target body.
+    rotate_meridian : bool, optional
+        Whether to apply the rotation of the meridian too, default to False.
 
-### Pros
+    Returns
+    -------
+    r : ~astropy.units.Quantity
+        Position vector in a body-centered reference frame.
+    v : ~astropy.units.Quantity
+        Velocity vector in a body-centered reference frame.
 
-* Defines many useful astronomical frames and the transformations between them
-* Compatible with basic Python and NumPy types
+    """
+    pass
 
-### Cons
+def body_centered_to_icrs(r, v, source_body, rotate_meridian=False):
+    """Converts position and velocity body-centered frame to ICRS.
 
-* Does not support velocities https://github.com/astropy/astropy/issues/4344
+    Parameters
+    ----------
+    r : ~astropy.units.Quantity
+        Position vector in a body-centered reference frame.
+    v : ~astropy.units.Quantity
+        Velocity vector in a body-centered reference frame.
+    source_body : Body
+        Source body.
+    rotate_meridian : bool, optional
+        Whether to apply the rotation of the meridian too, default to False.
 
-## `sympy.mechanics.vector`
+    Returns
+    -------
+    r : ~astropy.units.Quantity
+        Position vector in ICRS.
+    v : ~astropy.units.Quantity
+        Velocity vector in ICRS.
 
-http://docs.sympy.org/1.0/modules/physics/vector/index.html
-
-### Pros
-
-* Supports kinematics
-* Supports composition
-* Simple implementation
-
-### Cons
-
-* Closely tied to SymPy
+    """
+    pass
+```
