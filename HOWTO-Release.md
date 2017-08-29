@@ -4,15 +4,15 @@ Before release
 * Add future branch to CI scripts
 * New branch
 * Bump version in:
-  - `README`
+  - `README.rst`
   - `__init__.py`
-  - `setup.py`
   - Sphinx `conf.py`
 * Check that the release branch will be tested on CI
 * Check that docs have no development notices, especially `changelog.rst`
 * Check all the badges in `README` point to the appropriate git branch
 * Check that docs badges and URLs point to appropriate version
-* Test in https://testpypi.python.org/pypi first
+* Generate sdist and bdist_wheel
+* `twine upload dist/* --repository-url https://test.pypi.org/legacy/`
 
 Release
 -------
