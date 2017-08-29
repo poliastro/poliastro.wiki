@@ -25,6 +25,6 @@ Release
 
 After release
 -------------
-* Backport any meaningful changes
+* Backport any meaningful changes (see https://docs.scipy.org/doc/numpy-1.13.0/dev/gitwash/development_workflow.html#backporting)
 * Bump version (see above)
 * Check all the badges in `README` point to `master` git branch
