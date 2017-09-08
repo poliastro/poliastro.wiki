@@ -7,6 +7,7 @@ poliastro is an open source pure Python package dedicated to problems arising in
 ## For developers
 
 * [[HOWTO-Release]]
+* [[HOWTO-Backport]]
 
 ### Next release
 
