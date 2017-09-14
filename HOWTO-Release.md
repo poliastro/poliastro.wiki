@@ -23,5 +23,6 @@ Release
 * Upload sdist and bdist_wheel to PyPI - *this step cannot be undone if the release is removed!*
 * Rebuild conda-forge feedstock
 * Create GitHub release
-* Create Zenodo release
+* Add Zenodo badge to GitHub release
 * Send announcement email
+* Add link to announcement email in GitHub release
