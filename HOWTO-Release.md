@@ -10,7 +10,7 @@ Before release
   - Sphinx `conf.py`
 * Check that the release branch will be tested on CI
 * Check all the badges in `README` point to the appropriate git branch
-* Check that docs badges and URLs point to appropriate version
+* Check that docs badges and URLs point to appropriate version (replace `master` by new branch)
 * Commit
 * Generate sdist and bdist_wheel
 * `twine upload dist/* --repository-url https://test.pypi.org/legacy/`
