@@ -11,7 +11,7 @@ poliastro is an open source pure Python package dedicated to problems arising in
 
 ### Next release
 
-poliastro 0.8 https://github.com/poliastro/poliastro/milestone/8
+poliastro 0.9 https://github.com/poliastro/poliastro/milestone/9
 
 ## Summer of Code
 
