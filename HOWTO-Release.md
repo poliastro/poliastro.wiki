@@ -1,5 +1,6 @@
 Before release
 --------------
+* Rerun notebooks
 * Complete Changelog
 * Add future branch to CI scripts
 * Put release date in changelog
