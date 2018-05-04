@@ -1,5 +1,5 @@
-Website: https://oscw.space/
-Abstract submission page: https://oscw.space/abstracts/
+* Website: https://oscw.space/
+* Abstract submission page: https://oscw.space/abstracts/
 
 From mailing list email:
 
