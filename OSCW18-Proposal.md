@@ -1,3 +1,6 @@
+Website: https://oscw.space/
+Abstract submission page: https://oscw.space/abstracts/
+
 From mailing list email:
 
 > The focus of OSCW 2018 is on open source space science and data: how to obtain, process,
