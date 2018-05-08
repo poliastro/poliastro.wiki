@@ -18,3 +18,4 @@ Ideas:
   - BepiColombo orbit
   - Astrophysics / interplanetary cubesat mission
   - See https://icubesat.org/
+  - First interplanetary cubesats! https://arstechnica.com/science/2018/05/for-the-first-time-two-cubesats-have-gone-interplanetary/
