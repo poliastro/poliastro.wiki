@@ -14,6 +14,7 @@ Ideas:
   - See https://gist.github.com/Juanlu001/100c63a70cf5d93bfdd12cdef3171030 (forked from adrn)
   - Talk about Python in Astronomy / Open Astronomy as a whole?
 * Interplanetary missions
+  - TESS
   - XMM-Newton orbit
   - BepiColombo orbit
   - Astrophysics / interplanetary cubesat mission
