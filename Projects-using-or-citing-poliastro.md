@@ -4,3 +4,8 @@
 * https://github.com/ZachDischner/spaceypy
 * https://github.com/manugarri/team_rocket
 * https://github.com/chrisieh/phys412/tree/master/PITS
+* https://github.com/haeena/KSP-kRPC-carrier
+* https://github.com/ggarrett13/pluto_orbiter_2018
+* https://github.com/manweichan/Sat-Design-2018
+* https://github.com/heidkamp19g/Europa-Clipper-Project
+* https://github.com/shella18c/ComP-Phys-Europa-Clipper
