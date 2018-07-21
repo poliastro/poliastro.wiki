@@ -28,3 +28,4 @@ Release
 * Add Zenodo badge to GitHub release
 * Send announcement email
 * Add link to announcement email in GitHub release
+* Close milestone
