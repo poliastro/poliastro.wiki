@@ -2,27 +2,20 @@
 
 ## Reports
 
-* "Trajectory Design of Solar Probe+ Using Multiple Venus Gravity Assists" https://doi.org/10.2514/6.2008-7365 
-* "Solar Probe Plus: Mission design challenges and trades" https://doi.org/10.1016/j.actaastro.2010.06.007 (a study on several designs after a concept change)
-* "Solar Probe Plus: Report of the Science and Technology Definition Team" https://solarprobe.gsfc.nasa.gov/SolarProbe+Web.pdf
-* "Solar Probe Plus Mission Design Overview and Mission Profile" http://issfd.org/ISSFD_2014/ISSFD24_Paper_S6-2_Guo.pdf
-* Mission timeline http://parkersolarprobe.jhuapl.edu/The-Mission/index.php#Timeline
+The most important report is "Solar Probe Plus Mission Design Overview and Mission Profile" http://issfd.org/ISSFD_2014/ISSFD24_Paper_S6-2_Guo.pdf - mostly up to date and the one that is focused on the current mission concept. Other resources:
 
-The above reports contain mission timeline (including the seven Venus flybys and dates for the perihelion passes), Delta-V budget, excess velocity for the flybys and more.
+* "Trajectory Design of Solar Probe+ Using Multiple Venus Gravity Assists" https://doi.org/10.2514/6.2008-7365 (similar, same author, less information) 
+* "Solar Probe Plus: Mission design challenges and trades" https://doi.org/10.1016/j.actaastro.2010.06.007 (a study on several designs after a concept change)
+* "Solar Probe Plus: Report of the Science and Technology Definition Team" https://solarprobe.gsfc.nasa.gov/SolarProbe+Web.pdf (general information about the mission)
+* Mission timeline http://parkersolarprobe.jhuapl.edu/The-Mission/index.php#Timeline (up to date mission timeline)
+
+The above reports contain mission timeline (including the seven Venus flybys and dates for the perihelion passes), Delta-V budget, excess velocity for the flybys and more. Unless otherwise noted, all the tables and plots come from the first one.
 
 ## Mission profile
 
 > The baseline Solar Probe+ mission comprises 24 solar orbits with a 3.4° inclination from the ecliptic a 6.9-year period. ("Solar Probe Plus: Report of the Science and Technology Definition Team")
 
-![Distance over time](https://i.imgur.com/Pkgg4vh.png)
-
-Notice that the timelines seen in reports are projected or estimated timelines, some of them with outdated launch dates:
-
-![Mission profile](https://i.imgur.com/llfyk1E.png)
-
-This is the mission timeline as appears now in the website.
-
-_ TODO: Add aphelion and full orbits _
+Notice that the timelines seen in reports are projected or estimated timelines, some of them with outdated launch dates. This is the mission timeline as appears now in the website.
 
 * 2018-08-11 07:33-08:38 UTC: Launch
 * 2018-09-28: Venus Flyby #1
@@ -56,3 +49,41 @@ _ TODO: Add aphelion and full orbits _
 * 2024-12-19: Perihelion #22 First Close Approach
 * 2025-03-18: Perihelion #23
 * 2025-06-14: Perihelion #24
+
+### Orbits
+
+![Orbits](https://i.imgur.com/Sc7rtqP.png)
+
+In text:
+
+| Orbit #    | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   | 9   | 10  | 11 | 12 | 13 | 14 | ... |
+|------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|----|----|----|----|-----|
+| Period (d) | 168 | 150 | 150 | 140 | 121 | 112 | 107 | 102 | 102 | 100 | 96 | 96 | 96 | 96 | ... |
+
+Notice that:
+
+* There are some full Keplerian orbits
+* Sometimes the Venus flyby happens before aphelion, sometimes after aphelion
+
+Data:
+
+![Distance data](https://i.imgur.com/hcpAfm4.png)
+
+In text:
+
+| Solar pass # | Perihelion (AU) | Perihelion (Rs) |
+|--------------|-----------------|-----------------|
+| 1            | 0.166           | 35.66           |
+| 2            | 0.166           | 35.66           |
+| 3            | 0.166           | 35.66           |
+| 4            | 0.130           | 27.85           |
+| 5            | 0.130           | 27.85           |
+| 6            | 0.095           | 20.35           |
+| 7            | 0.095           | 20.35           |
+| 8            | 0.074           | 15.98           |
+| 9            | 0.074           | 15.98           |
+| 10           | 0.062           | 13.28           |
+| 11           | 0.062           | 13.28           |
+| 12           | 0.062           | 13.28           |
+| 13           | 0.062           | 13.28           |
+| ...          | ...             | ...             |
