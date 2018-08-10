@@ -6,6 +6,8 @@ poliastro is an open source pure Python package dedicated to problems arising in
 
 [[Projects using or citing poliastro]] (Add yours!)
 
+[Join our chat!](https://riot.im/app/#/room/#poliastro:matrix.org)
+
 ## For developers
 
 * [[HOWTO-Release]]
@@ -20,8 +22,6 @@ poliastro 0.10 https://github.com/poliastro/poliastro/milestone/10
 poliastro has been accepted in the Google Summer of Code (GSOC) program for the first time, as part of the OpenAstronomy umbrella. Here you can check the ideas list (filter for "poliastro"):
 
 http://openastronomy.org/gsoc/gsoc2018/#/projects
-
-Stay tuned in the chat for further information: https://riot.im/app/#/room/#poliastro:matrix.org
 
 ### Older editions
 
