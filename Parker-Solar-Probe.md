@@ -87,3 +87,9 @@ In text:
 | 12           | 0.062           | 13.28           |
 | 13           | 0.062           | 13.28           |
 | ...          | ...             | ...             |
+
+## Tips and tricks
+
+* The ephemerides of Earth and Venus are given by `Orbit.from_body_ephem` in ICRS but the probe orbits the Sun, so to be precise we should convert to `HeliocentricEclipticJ2000` (available in `poliastro.frames`). For more information, check https://space.stackexchange.com/a/14370/10716
+* The multi-revolution Lambert problem can be exploited using generators and the Izzo algorithm, available in poliastro. However, an alternative is to `Orbit.propagate` until the previous perihelion or aphelion (this can be done by specifying the true anomaly) and then computing the first Lambert arc that comes after that.
+* Sampling orbital elements is hard (see https://github.com/poliastro/poliastro/issues/380) but, as sampling the position is easy, we can then compute the norm and see if our plots match what is shown in the reports
