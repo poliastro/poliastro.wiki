@@ -14,7 +14,15 @@ The above reports contain mission timeline (including the seven Venus flybys and
 
 > The baseline Solar Probe+ mission comprises 24 solar orbits with a 3.4° inclination from the ecliptic a 6.9-year period. ("Solar Probe Plus: Report of the Science and Technology Definition Team")
 
-Notice that the timelines seen in reports are projected or estimated timelines, some of them with outdated launch dates - therefore, we will have to make approximations. This is the mission timeline as appears now in the website.
+![Distance over time](https://i.imgur.com/Pkgg4vh.png)
+
+Notice that the timelines seen in reports are projected or estimated timelines, some of them with outdated launch dates:
+
+![Mission profile](https://i.imgur.com/llfyk1E.png)
+
+This is the mission timeline as appears now in the website.
+
+_ TODO: Add aphelion and full orbits _
 
 * 2018-08-11 07:33-08:38 UTC: Launch
 * 2018-09-28: Venus Flyby #1
