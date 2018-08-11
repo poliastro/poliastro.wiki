@@ -1,4 +1,21 @@
+## Introduction
+
+NASA is almost ready to launch Parker Solar Probe today, which is going to be historic for well known reasons. 
+The Parker Solar Probe will travel through the Sun’s atmosphere, closer to the surface than any spacecraft before it, facing brutal heat and radiation conditions — and ultimately providing humanity with the closest-ever observations of a star.
+
+As various Astronomers and Astrodynamics enthusiasts across the globe are giving it a close look, here is a detailed analysis of the orbit of the probe using [poliastro](https://github.com/poliastro/poliastro).
+
+poliastro is an open source pure python library for solving complex orbital mechanics problems. It features conversion between **classical orbital elements** and position vectors, Analytical and numerical **orbit propagation**, initial orbit determination using the solution of the **Lambert's problem**, coordinate frame transformations, computation of **Near-Earth Objects (NEOs)** and **orbit plotting**. 
+
+In this we're going to draw the trajectory of the mission [Parker Solar Probe Mission](https://www.nasa.gov/content/goddard/parker-solar-probe) as discussed above and study the orbit of the same. One can easily tweak some parts of the code and get position of the probe at various points of time.
+
+**Note**: This is a very simplistic analysis which doesn't take into account many important factors of the mission, but can serve as an starting point for more serious computations.
+
 ![Parker Solar Probe Mission Design](http://parkersolarprobe.jhuapl.edu/The-Mission/images/16-00815_MissionDesign-sm.png)
+
+**Note**: The data is already available in Horizons! https://ssd.jpl.nasa.gov/horizons.cgi
+
+> Available time span for currently selected target body: **2018-Aug-11 09:11** to **2025-Aug-31 01:26** [TT](https://ssd.jpl.nasa.gov/?horizons_doc#timesys).
 
 ## Reports
 
@@ -93,19 +110,6 @@ In text:
 * The ephemerides of Earth and Venus are given by `Orbit.from_body_ephem` in ICRS but the probe orbits the Sun, so to be precise we should convert to `HeliocentricEclipticJ2000` (available in `poliastro.frames`). For more information, check https://space.stackexchange.com/a/14370/10716
 * The multi-revolution Lambert problem can be exploited using generators and the Izzo algorithm, available in poliastro. However, an alternative is to `Orbit.propagate` until the previous perihelion or aphelion (this can be done by specifying the true anomaly) and then computing the first Lambert arc that comes after that.
 * Sampling orbital elements is hard (see https://github.com/poliastro/poliastro/issues/380) but, as sampling the position is easy, we can then compute the norm and see if our plots match what is shown in the reports
-
-## Introduction (To be pasted in Notebook)
-
-NASA is almost ready to launch Parker Solar Probe today, which is going to be historic for well known reasons. 
-The Parker Solar Probe will travel through the Sun’s atmosphere, closer to the surface than any spacecraft before it, facing brutal heat and radiation conditions — and ultimately providing humanity with the closest-ever observations of a star.
-
-As various Astronomers and Astrodynamics enthusiasts across the globe are giving it a close look, here is a detailed analysis of the orbit of the probe using [poliastro](https://github.com/poliastro/poliastro).
-
-poliastro is an open source pure python library for solving complex orbital mechanics problems. It features conversion between **classical orbital elements** and position vectors, Analytical and numerical **orbit propagation**, initial orbit determination using the solution of the **Lambert's problem**, coordinate frame transformations, computation of **Near-Earth Objects (NEOs)** and **orbit plotting**. 
-
-In this we're going to draw the trajectory of the mission [Parker Solar Probe Mission](https://www.nasa.gov/content/goddard/parker-solar-probe) as discussed above and study the orbit of the same. One can easily tweak some parts of the code and get position of the probe at various points of time.
-
-**Note**: This is a very simplistic analysis which doesn't take into account many important factors of the mission, but can serve as an starting point for more serious computations.
 
 ## How to compute the arcs
 
