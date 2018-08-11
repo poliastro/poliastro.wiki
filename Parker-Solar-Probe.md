@@ -17,6 +17,12 @@ In this we're going to draw the trajectory of the mission [Parker Solar Probe Mi
 
 > Available time span for currently selected target body: **2018-Aug-11 09:11** to **2025-Aug-31 01:26** [TT](https://ssd.jpl.nasa.gov/?horizons_doc#timesys).
 
+## Issues
+
+* Read orbits from HORIZONS https://github.com/poliastro/poliastro/issues/313 (cheating! but useful to validate)
+* Add patched conics computations https://github.com/poliastro/poliastro/issues/150
+* Explicit reference frame for Orbit objects and sampling results (no issue yet)
+
 ## Reports
 
 The most important report is "Solar Probe Plus Mission Design Overview and Mission Profile" http://issfd.org/ISSFD_2014/ISSFD24_Paper_S6-2_Guo.pdf - mostly up to date and the one that is focused on the current mission concept. Other resources:
