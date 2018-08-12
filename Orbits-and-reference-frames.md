@@ -9,7 +9,7 @@ It is unclear what is the reference frame used by `Orbit` objects, because it's 
 * Try creating a ClassicalElementsRepresentation https://github.com/poliastro/poliastro/issues/257
 * Document clearly the reference frames that are used https://github.com/poliastro/poliastro/issues/288
 * Add Earth Center Earth Fixed (ECEF) reference frames https://github.com/poliastro/poliastro/issues/429
-*  Allow the user to define an Orbit in any reference frame https://github.com/poliastro/poliastro/issues/434
+* Allow the user to define an Orbit in any reference frame https://github.com/poliastro/poliastro/issues/434
 
 ### Explanation
 
@@ -81,6 +81,25 @@ ss.sample(10)  # (time, ITRS(obstime=Time.now()))
 ```
 
 _Note: What to do with `ss.r`, `ss.v` and `ss.rv()`? The way Astropy treats velocities makes returning only `v` non trivial. We should leave them like that for the time being._
+
+### Proposed steps
+
+1. Introduce inertial frames centered in all the bodies apart from Earth
+  - Apparently some reports make use of "XXX-Centered Inertial" notation (Mars-Centered Inertial (MCI), Venus-Centered Inertial and so forth)
+  - These frames are not parallel to ICRS but have their own fundamental plane and primary directions, as we already know (see `frames.py`)
+  - Writing them all would probably be more explicit than generating them dynamically with some magic
+  - Apparently we can do validation using STK. Perhaps GMAT features these frames as well?
+2. Add a default (inertial) frame for `Orbit` objects that depends on the attractor
+  - Proper `obstime` is set using `epoch` if needed
+  - `Orbit.from_body_ephem` should use `ICRS`, while we decide whether to keep it or not
+  - `ss.frame` should return this frame
+  - `ss.sample` should return coordinates in this frame
+3. Add the ability to generate a perifocal frame from an `Orbit` object
+  - This has the same intent then the undocumented `Orbit.pqw` property
+4. Make plotting objects work with these perifocal frames instead of the current trick
+5. Make `Orbit.from_vectors` accept a `frame` and deprecate `epoch`
+  - `Orbit.propagate` should convert to an appropriate frame, propagate, convert back, and create the result `Orbit`
+  - `Orbit.from_elements` and the rest of the constructors should probably just use an inertial frame, as orbital elements don't make much sense in a rotating frame, but then the signatures might be inconsistent. What to do here?
 
 ### Other
 
