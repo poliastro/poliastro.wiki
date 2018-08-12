@@ -9,6 +9,7 @@ It is unclear what is the reference frame used by `Orbit` objects, because it's 
 * Try creating a ClassicalElementsRepresentation https://github.com/poliastro/poliastro/issues/257
 * Document clearly the reference frames that are used https://github.com/poliastro/poliastro/issues/288
 * Add Earth Center Earth Fixed (ECEF) reference frames https://github.com/poliastro/poliastro/issues/429
+*  Allow the user to define an Orbit in any reference frame https://github.com/poliastro/poliastro/issues/434
 
 ### Explanation
 
