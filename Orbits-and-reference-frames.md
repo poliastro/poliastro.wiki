@@ -81,3 +81,8 @@ ss.sample(10)  # (time, ITRS(obstime=Time.now()))
 ```
 
 _Note: What to do with `ss.r`, `ss.v` and `ss.rv()`? The way Astropy treats velocities makes returning only `v` non trivial. We should leave them like that for the time being._
+
+### Other
+
+* We should replace `Orbit.from_body_ephem` by something else. This method gives the (wrong) impression that one can reliably `propagate` the position of the planets, but it's a lie. A paradigmatic example is `Orbit.from_body_ephem(Sun)`. Many people might be using it though, so we must find a proper API for this and raise proper `DeprecationWarning`s.
+* We should explore the idea of plotting based on frames rather than attractors. This might solve a number of problems, such as trying to plot orbits with different attractors ([#204](https://github.com/poliastro/poliastro/issues/204)).
