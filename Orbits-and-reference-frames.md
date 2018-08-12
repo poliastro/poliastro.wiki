@@ -42,19 +42,19 @@ More problems:
 
 ## Solution
 
-The `Orbit` constructor methods should accept a more diverse set of parameters:
+The `Orbit` constructor methods should accept a `frame` parameter and choose one depending on the attractor if not given:
 
-```
+```python
 ss = Orbit.from_vectors(Sun, r, v)  # frame=HCRS/HeliocentricEclipticJ2000/?
 ss = Orbit.from_vectors(Sun, r, v, frame=HCRS(obstime=Time.now()))
-ss = Orbit.from_vectors(Sun, r, v, frame=ICRS)  # notice that the frame might not have the attractor at its center!
+ss = Orbit.from_vectors(Sun, r, v, frame=ICRS)  # Notice that the frame might not have the attractor at its center!
 ```
 
 What about the `epoch` parameter? Specifying an `epoch` and a `frame` is inconsistent, so we either keep both and make the code fail when both are present, or we remove the `epoch` parameter completely, possibly using a deprecation warning. I lean towards the latter.
 
 On the other hand, `Orbit.from_vectors(Sun, ICRS(coords))` should not be allowed, since IMHO they mix frame properties and coordinates in the same object. This makes `Orbit` objects similar to `SkyCoord` objects from Astropy.
 
-```
+```python
 # A DeprecationWarning is raised, informing the user that
 # frame has been set to HCRS(obstime=Time.now())
 ss = Orbit.from_vectors(Sun, r, v, epoch=obstime=Time.now())
@@ -62,7 +62,7 @@ ss = Orbit.from_vectors(Sun, r, v, epoch=obstime=Time.now())
 
 When propagating, an internal conversion should be done to some default inertial frame:
 
-```
+```python
 ss = Orbit.from_vectors(Earth, r, v, frame=ITRS(obstime=Time.now()))
 
 # This converts internally to GCRS to apply the two body equations,
@@ -72,7 +72,7 @@ ss_after = ss.propagate(10 * u.s)
 
 And properties related to coordinates should be in the proper reference frame:
 
-```
+```python
 ss.frame  # ITRS(obstime=Time.now())
 ss.sample(10)  # (time, ITRS(obstime=Time.now()))
 ```
