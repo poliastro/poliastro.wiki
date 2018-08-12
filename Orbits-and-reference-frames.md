@@ -52,13 +52,15 @@ ss = Orbit.from_vectors(Sun, r, v, frame=ICRS)  # Notice that the frame might no
 
 What about the `epoch` parameter? Specifying an `epoch` and a `frame` is inconsistent, so we either keep both and make the code fail when both are present, or we remove the `epoch` parameter completely, possibly using a deprecation warning. I lean towards the latter.
 
-On the other hand, `Orbit.from_vectors(Sun, ICRS(coords))` should not be allowed, since IMHO they mix frame properties and coordinates in the same object. This makes `Orbit` objects similar to `SkyCoord` objects from Astropy.
-
 ```python
 # A DeprecationWarning is raised, informing the user that
 # frame has been set to HCRS(obstime=Time.now())
 ss = Orbit.from_vectors(Sun, r, v, epoch=obstime=Time.now())
 ```
+
+On the other hand, `Orbit.from_vectors(Sun, ICRS(coords))` should not be allowed, since IMHO they mix frame properties and coordinates in the same object. This makes `Orbit` objects similar to `SkyCoord` objects from Astropy.
+
+_Note: Still, sometimes poliastro might return a coordinate frame with coordinates._
 
 When propagating, an internal conversion should be done to some default inertial frame:
 
