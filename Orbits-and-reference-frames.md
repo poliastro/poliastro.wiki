@@ -42,4 +42,39 @@ More problems:
 
 ## Solution
 
-[TBD]
+The `Orbit` constructor methods should accept a more diverse set of parameters:
+
+```
+ss = Orbit.from_vectors(Sun, r, v)  # frame=HCRS/HeliocentricEclipticJ2000/?
+ss = Orbit.from_vectors(Sun, r, v, frame=HCRS(obstime=Time.now()))
+ss = Orbit.from_vectors(Sun, r, v, frame=ICRS)  # notice that the frame might not have the attractor at its center!
+```
+
+What about the `epoch` parameter? Specifying an `epoch` and a `frame` is inconsistent, so we either keep both and make the code fail when both are present, or we remove the `epoch` parameter completely, possibly using a deprecation warning. I lean towards the latter.
+
+On the other hand, `Orbit.from_vectors(Sun, ICRS(coords))` should not be allowed, since IMHO they mix frame properties and coordinates in the same object. This makes `Orbit` objects similar to `SkyCoord` objects from Astropy.
+
+```
+# A DeprecationWarning is raised, informing the user that
+# frame has been set to HCRS(obstime=Time.now())
+ss = Orbit.from_vectors(Sun, r, v, epoch=obstime=Time.now())
+```
+
+When propagating, an internal conversion should be done to some default inertial frame:
+
+```
+ss = Orbit.from_vectors(Earth, r, v, frame=ITRS(obstime=Time.now()))
+
+# This converts internally to GCRS to apply the two body equations,
+# but the result frame is again ITRS(obstime=Time.now() + 10 * u.s)
+ss_after = ss.propagate(10 * u.s)
+```
+
+And properties related to coordinates should be in the proper reference frame:
+
+```
+ss.frame  # ITRS(obstime=Time.now())
+ss.sample(10)  # (time, ITRS(obstime=Time.now()))
+```
+
+_Note: What to do with `ss.r`, `ss.v` and `ss.rv()`? The way Astropy treats velocities makes returning only `v` non trivial. We should leave them like that for the time being._
