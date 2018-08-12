@@ -55,7 +55,7 @@ What about the `epoch` parameter? Specifying an `epoch` and a `frame` is inconsi
 ```python
 # A DeprecationWarning is raised, informing the user that
 # frame has been set to HCRS(obstime=Time.now())
-ss = Orbit.from_vectors(Sun, r, v, epoch=obstime=Time.now())
+ss = Orbit.from_vectors(Sun, r, v, epoch=Time.now())
 ```
 
 On the other hand, `Orbit.from_vectors(Sun, ICRS(coords))` should not be allowed, since IMHO they mix frame properties and coordinates in the same object. This makes `Orbit` objects similar to `SkyCoord` objects from Astropy.
