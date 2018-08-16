@@ -44,4 +44,22 @@ With Lambert and ephemeris, we can get a collision orbit with the desired planet
     - call: `body.max_powered_flyby(relative_speed, dv)` 
     - returns: `max_norm_dv, max_tan_dv, max_angle_change` [scalar km/s, scalar km/s, rad resp.]
 
---- WIP --- TO BE CONTINUED
+---
+
+## More ideas
+
+(This is for unpowered flybys only)
+
+There are several things we have to figure out:
+
+* What are the inputs and outputs
+* How do we control "trailing" vs "leading" flybys
+* How is the latter related to B-Plane targetting
+* What should be the reference frame of the inputs and outputs
+
+![Flyby](https://user-images.githubusercontent.com/316517/43995288-7a42d2c4-9dab-11e8-9eef-9bf1428fcd6d.png)
+
+> [The flyby] is a leading-side flyby because the periapsis is on the side of the planet facing into the direction of motion.
+
+![Flyby with B-plane](https://i.imgur.com/2IuKUEU.png)
+
