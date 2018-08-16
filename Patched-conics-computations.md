@@ -65,3 +65,10 @@ There are several things we have to figure out:
 
 (from http://www.trylam.com/wp-content/uploads/2017/01/Lecture9thWeek.pdf)
 
+For the simple case, we assume that the planet orbit and the spacecraft orbit share the same plane. The inputs for the direct problem are:
+
+* Heliocentric velocity of the planet V
+* Inbound heliocentric velocity of the spacecraft V_1^v
+* The periapsis radius r_p
+
+And we want to find out the **outbound heliocentric velocity of the spacecraft V_2^v**. For the inverse problem, we could set the outbound heliocentric velocity and find out the periapsis radius.
