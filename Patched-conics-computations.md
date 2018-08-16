@@ -63,3 +63,5 @@ There are several things we have to figure out:
 
 ![Flyby with B-plane](https://i.imgur.com/2IuKUEU.png)
 
+(from http://www.trylam.com/wp-content/uploads/2017/01/Lecture9thWeek.pdf)
+
