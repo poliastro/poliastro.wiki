@@ -61,14 +61,20 @@ There are several things we have to figure out:
 
 > [The flyby] is a leading-side flyby because the periapsis is on the side of the planet facing into the direction of motion.
 
-![Flyby with B-plane](https://i.imgur.com/2IuKUEU.png)
-
-(from http://www.trylam.com/wp-content/uploads/2017/01/Lecture9thWeek.pdf)
-
-For the simple case, we assume that the planet orbit and the spacecraft orbit share the same plane. The inputs for the direct problem are:
+The inputs for the direct problem are:
 
 * Heliocentric velocity of the planet V
 * Inbound heliocentric velocity of the spacecraft V_1^v
 * The periapsis radius r_p
 
 And we want to find out the **outbound heliocentric velocity of the spacecraft V_2^v**. For the inverse problem, we could set the outbound heliocentric velocity and find out the periapsis radius.
+
+An intermediate step is to compute the flyby hyperbola. For that, we assume that we already have the inbound hyperbolic excess velocity v_∞1 in the trajectory plane. The magnitude of the outbound hyperbolic excess velocity v_∞2 will be the same, and the turn angle δ has to be computed.
+
+1. Compute the magnitude of v_∞
+2. Compute the eccentricity using the periapsis radius r_p
+3. Compute the turn angle as 2 arcsin (1 / ecc)
+
+![Flyby with B-plane](https://i.imgur.com/2IuKUEU.png)
+
+(from http://www.trylam.com/wp-content/uploads/2017/01/Lecture9thWeek.pdf)
