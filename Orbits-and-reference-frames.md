@@ -88,7 +88,7 @@ _Note: What to do with `ss.r`, `ss.v` and `ss.rv()`? The way Astropy treats velo
   - Apparently some reports make use of "XXX-Centered Inertial" notation (Mars-Centered Inertial (MCI), Venus-Centered Inertial and so forth)
   - These frames are not parallel to ICRS but have their own fundamental plane and primary directions, as we already know (see `frames.py`)
   - Writing them all would probably be more explicit than generating them dynamically with some magic
-  - Apparently we can do validation using STK. Perhaps GMAT features these frames as well?
+  - In STK and GMAT there are both inertial, body-specific frames and also frames parallel to the ICRS. There's no specific notation for them.
 2. Add a default (inertial) frame for `Orbit` objects that depends on the attractor
   - Proper `obstime` is set using `epoch` if needed
   - `Orbit.from_body_ephem` should use `ICRS`, while we decide whether to keep it or not
