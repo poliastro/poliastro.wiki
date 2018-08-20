@@ -127,8 +127,8 @@ To do a proper calculation, we need to analyze what happens inside the sphere of
 
 With the altitude of periapsis at the flyby hyperbola we can compute the turn angle. However, the aim point at the B plane is not defined anywhere in the reports that we have found, so there's still one angular quantity that has to be determined by trial-and-error or some root solving procedure, taking into account that the period of the heliocentric orbit is known.
 
-This is a draft of the whole process, but the exit velocity has the wrong direction and the aim point has still to be determined:
+This is a draft of the whole process:
 
-https://gist.github.com/Juanlu001/b7baf8e55a5d775eb8720e8f3f13dd8e
+https://github.com/Juanlu001/poliastro/blob/flybys/docs/source/examples/Rough%20notes%20Solar%20Probe%2B.ipynb
 
-![Incorrect plot](https://i.imgur.com/NkqafYs.png)
+![Flyby](https://i.imgur.com/1n2z66Y.png)
