@@ -94,6 +94,7 @@ _Note: What to do with `ss.r`, `ss.v` and `ss.rv()`? The way Astropy treats velo
   - `Orbit.from_body_ephem` should use `ICRS`, while we decide whether to keep it or not
   - `ss.frame` should return this frame
   - `ss.sample` should return coordinates in this frame
+  - What should we do for arbitrary bodies? Probably just return `None` for the moment
 3. Add the ability to generate a perifocal frame from an `Orbit` object
   - This has the same intent then the undocumented `Orbit.pqw` property
 4. Make plotting objects work with these perifocal frames instead of the current trick
