@@ -3,7 +3,6 @@ Before release
 * Rerun notebooks
 * Complete Changelog
 * Add future branch to CI scripts
-* Put release date in changelog
 * New branch
 * Bump version in:
   - `README.rst`
@@ -18,6 +17,7 @@ Before release
 * `twine upload dist/* --repository-url https://test.pypi.org/legacy/`
 * Tag
 * Bump master to next development version
+* Cherry pick the changelog with the release date
 
 Release
 -------
