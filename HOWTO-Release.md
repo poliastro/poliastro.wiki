@@ -10,7 +10,7 @@ Before release
   - Sphinx `conf.py`
   - AppVeyor CI script
 * Check that the release branch will be tested on CI
-* Check all the badges in `README` point to the appropriate git **branch** (replace `master` by new branch)
+* Check all the badges in `README` point to the appropriate git **branch** (replace `master` by new branch `sed -i 's/master/.../g' README.rst`)
 * Check that docs badges and URLs point to appropriate **tag** (replace `latest` by new tag)
 * Commit
 * Generate sdist and bdist_wheel
