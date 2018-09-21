@@ -21,7 +21,7 @@ poliastro 0.11 https://github.com/poliastro/poliastro/milestone/11
 
 poliastro has been accepted in the Google Summer of Code (GSOC) program for the first time, as part of the OpenAstronomy umbrella. Here you can check the ideas list (filter for "poliastro"):
 
-http://openastronomy.org/gsoc/gsoc2018/#/projects
+https://openastronomy.org/gsoc/gsoc2018/#/projects
 
 ### Older editions
 
