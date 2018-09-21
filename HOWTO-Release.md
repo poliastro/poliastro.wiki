@@ -23,8 +23,9 @@ Release
 -------
 * Push branch to GitHub **and tags**
 * Upload sdist and bdist_wheel to PyPI - *this step cannot be undone if the release is removed!* `twine upload dist/* --repository-url https://upload.pypi.org/legacy/`
-* Rebuild conda-forge feedstock
+* ~~Rebuild conda-forge feedstock~~ (automatic)
 * Create GitHub release
+* Check Read the Docs (might take a while)
 * Add Zenodo badge to GitHub release
 * Send announcement email
 * Add link to announcement email in GitHub release
