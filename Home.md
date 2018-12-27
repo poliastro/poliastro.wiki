@@ -8,28 +8,10 @@ poliastro is an open source pure Python package dedicated to problems arising in
 
 [Join our chat!](https://riot.im/app/#/room/#poliastro:matrix.org)
 
-## For developers
-
-* [[HOWTO-Release]]
-* [[HOWTO-Backport]]
-
 ### Next release
 
 poliastro 0.12 https://github.com/poliastro/poliastro/milestone/12
 
 ## Summer of Code
 
-poliastro has been accepted in the Google Summer of Code (GSOC) program for the first time, as part of the OpenAstronomy umbrella. Here you can check the ideas list (filter for "poliastro"):
-
-https://openastronomy.org/gsoc/gsoc2018/#/projects
-
-### Older editions
-
-poliastro was accepted in the ESA Summer of Code in Space (SOCIS) program for the first time in 2017.
-
-> [ESA Summer of Code in Space](http://sophia.estec.esa.int/socis/) is a program run by the [European Space Agency](http://www.esa.int). It aims at offering student developers stipends to write code for various space-related open source software projects. Through SOCIS, accepted student applicants are paired with a mentor or mentors from the participating projects, thus gaining exposure to real-world software development scenarios. In turn, the participating projects are able to more easily identify and bring in new developers.
-
-* [[SOCIS 2017]]
-* [[SOCIS 2017 Ideas Page]]
-* [[SOCIS 2017 Student Applications]]
-* [[SOCIS 2017 Final plan]]
+poliastro will apply to [[GSOC 2019]], details and ideas coming in February. If you are a student and you want to start preparing your application, let us know in our chat and mailing list! (See links at the bottom)
