@@ -30,7 +30,9 @@
 
 ## API discussion
 
-[TODO]
+[[Plotting]]
+
+[See "Pages" for the rest]
 
 ### Old
 
