@@ -143,4 +143,15 @@ Alternatives:
 
 * Have something like `iss.plot(kind="2d")` (with a default of `kind="3d"`). However, as explained earlier, 2D and 3D plots are slightly different in nature, and if we ever add a "view" parameter to `plot()`, it would not make sense in `plot(kind="2d")`, forcing us to write preliminary checks.
 
-##
+# Other ideas
+
+## Changing the status of the figure
+
+As we don't have an `OrbitPlotter*` object anymore, we lose methods like `set_frame`, `set_view` or `set_attractor`. We should think carefully how this affects:
+
+* Plotting orbits from two attractors
+* Plotting only one attractor
+* Changing the frame
+* Changing the view
+
+Helper methods, maybe?
