@@ -6,7 +6,7 @@
 
 [[Projects using or citing poliastro]]
 
-# GSOC & SOCIS
+# Summer of Code
 
 [[SOCIS 2017]]
 
