@@ -34,4 +34,16 @@
 
 ### Old
 
+[[API Refactor: Hohmann]]
+
+[[API Refactor: Maneuver example]]
+
+[[API Refactor: Maneuver objects]]
+
+[[API Refactor: Multi revolution Lambert problem]]
+
+[[API Refactor: State objects]]
+
+[[API Refactor: Summary and recap]]
+
 [[Plotting multiple orbits: use cases]]
