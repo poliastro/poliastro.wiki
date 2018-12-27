@@ -1,3 +1,5 @@
+_Note: This was implemented in https://github.com/poliastro/poliastro/pull/230_
+
 # Introduction
 
 There are concerns about what to do when plotting several orbits, see https://github.com/poliastro/poliastro/issues/205. Multiple use cases might arise, and we should understand them all.
