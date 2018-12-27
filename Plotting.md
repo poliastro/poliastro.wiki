@@ -18,6 +18,12 @@ from poliastro.plotting import plot
 plot(iss)
 ```
 
+## 2D vs 3D
+
+As a result of projection, 2D plots are more complicated to produce than 3D plots, however they are an invaluable tool because of its simplicity. At this moment, there is an essential difference between 2D and 3D plots: in 3D we set the **view**, which is an orbit-agnostic property, and in 2D we set the **frame**, which is an orbit-related property.
+
+When we set the **frame** in 2D plots, the `(1, 0, 0)` vector is used as X and `(0, 1, 0)` is used as Y. This is an implicit decision that cannot be overriden. The reason it is a good decision is because it is consistent with 3D plots, that use `(1, 0, 0)` as X, `(0, 1, 0)` as Y, and `(0, 0, 1)` as Z, with the addition of a default **view**.
+
 # About "backends"
 
 TL;DR: Say "no" to backends.
@@ -48,7 +54,14 @@ iss.plot()
 
 **The default representation should be 3D**, which gives more insight about the orbit.
 
-Notice that `plot` returns a new Plotly `FigureWidget` so it gets shown in the notebook directly. If it returns a `Figure`, then we need more boilerplate:
+Notice that `plot` returns a new Plotly `FigureWidget` so it gets shown in the notebook directly. _This is the same behavior_ as pandas:
+
+```python
+>>> df.plot(ax=ax) is ax
+True
+```
+
+If it returns a `Figure`, then we need more boilerplate:
 
 ```python
 from poliastro.example import iss
@@ -104,6 +117,30 @@ iplot(iss.plot(fig=fig))
 iplot(iss.plot(fig=Figure()))
 ```
 
+### Layouts
+
+The layout of the `Figure*` would be overwritten after calling `.plot(fig=fig)`. _This is the same behavior_ as pandas:
+
+![pandas plotting](https://i.imgur.com/sfrJBHg.png)
+
+poliastro would need to update the layout to name the axis, add shapes and other things. Therefore, the user is expected to modify the layout *after* the `plot`, unless they know what they are doing.
+
 ## Plotting two orbits in the same figure
 
 This should be as easy as the previous case.
+
+## Plotting one orbit in 2D
+
+```python
+from poliastro.examples import iss
+
+iss.plot2d()
+```
+
+The implicit decision here is to use the perifocal frame. This should still return a `FigureWidget`.
+
+Alternatives:
+
+* Have something like `iss.plot(kind="2d")` (with a default of `kind="3d"`). However, as explained earlier, 2D and 3D plots are slightly different in nature, and if we ever add a "view" parameter to `plot()`, it would not make sense in `plot(kind="2d")`, forcing us to write preliminary checks.
+
+##
