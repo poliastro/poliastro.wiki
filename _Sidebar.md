@@ -2,9 +2,23 @@
 
 [[Core principles]]
 
+[[Python support roadmap]]
+
 [[Projects using or citing poliastro]]
 
 # GSOC & SOCIS
+
+[[SOCIS 2017]]
+
+[[GSOC 2018]]
+
+[[GSOC 2019]]
+
+# Talks
+
+[[EuroPython: Per Python ad Astra]]
+
+[[OSCW18 Proposal]]
 
 # Development
 
@@ -16,4 +30,8 @@
 
 ## API discussion
 
+[TODO]
+
 ### Old
+
+[[Plotting multiple orbits: use cases]]
