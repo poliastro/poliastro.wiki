@@ -46,4 +46,6 @@
 
 [[API Refactor: Summary and recap]]
 
+[[Plotting (old)]]
+
 [[Plotting multiple orbits: use cases]]
