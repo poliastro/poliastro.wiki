@@ -4,7 +4,6 @@ poliastro was accepted in the ESA Summer of Code in Space (SOCIS) program for th
 
 > [ESA Summer of Code in Space](http://sophia.estec.esa.int/socis/) is a program run by the [European Space Agency](http://www.esa.int). It aims at offering student developers stipends to write code for various space-related open source software projects. Through SOCIS, accepted student applicants are paired with a mentor or mentors from the participating projects, thus gaining exposure to real-world software development scenarios. In turn, the participating projects are able to more easily identify and bring in new developers.
 
-* [[SOCIS 2017]]
 * [[SOCIS 2017 Ideas Page]]
 * [[SOCIS 2017 Student Applications]]
 * [[SOCIS 2017 Final plan]]
