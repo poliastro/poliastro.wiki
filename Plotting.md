@@ -62,7 +62,7 @@ Notice that `plot` returns a new Plotly `FigureWidget` so it gets shown in the n
 True
 ```
 
-If it returns a `Figure`, then we need more boilerplate:
+If it returned a `Figure`, then we would need more boilerplate:
 
 ```python
 from poliastro.example import iss
