@@ -35,10 +35,43 @@ The word "backend" seems to imply that there is a unified API, and we already kn
 * matplotlib is literally everywhere and there will always be users that prefer its simplicity and publication-quality output, despite its inability to do 3D right.
 * Focusing on Plotly for "the notebook experience" will allow us to leverage its awesome interactive features.
 
-# Proposal A
+### Plotting one orbit in a user-created figure
+
+
+```python
+from plotly.graph_objs import Figure, FigureWidget
+
+fig = FigureWidget()
+iss.plot(fig=fig)
+```
+
+Notice that *this should return the figure being plotted*, for consistency with the "no figure" case. This means that, if the user decides to create a `Figure` instead, the code would look like this:
+
+```python
+from poliastro.example import iss
+from plotly.offline import iplot
+from plotly.offline import init_notebook_mode
+init_notebook_mode()
+
+fig = Figure()
+iss.plot(fig=fig)
+iplot(fig)
+
+# Or, alternatively
+fig = Figure()
+iplot(iss.plot(fig=fig))
+
+# And, although pointless
+iplot(iss.plot(fig=Figure()))
+```
+
+
+
+# Proposal
 
 1. Keep the `OrbitPlotter` class as the only method for matplotlib-based, 2D static plot generation (at most, rename it to `StaticOrbitPlotter`, but it's a bit long)
-2. Rework the notebook plotting API and remove the `OrbitPlotter2D` and `OrbitPlotter3D` classes from the public API
+2. Provide a super easy way to plot a single orbit, in 2D or 3D
+3. Rework the `OrbitPlotter2D` and `OrbitPlotter3D` classes to accept custom figures and be more flexible
 
 ## Use cases
 
@@ -90,32 +123,29 @@ There can only be one output per cell, and globally tracking the figure would be
 
 Both `Figure` and `FigureWidget` are initialized in the same way (they both inherit from `plotly.basedatatypes.BaseFigure`): `data` (optional, to create an empty figure), `layout` (optional) and `frames` (for animations).
 
+For API simplicity and consistency with more complex use cases, we introduce the `OrbitPlotter*` objects to control the plotting:
+
 ```python
 from plotly.graph_objs import Figure, FigureWidget
+from poliastro.examples import iss
+from poliastro.plotting import OrbitPlotter3D
 
 fig = FigureWidget()
-iss.plot(fig=fig)
+plotter = OrbitPlotter3D(fig)
+iss.plot(plotter=plotter)
 ```
 
-Notice that *this should return the figure being plotted*, for consistency with the "no figure" case. This means that, if the user decides to create a `Figure` instead, the code would look like this:
+This still returns the figure being plotted. The `OrbitPlotter*` objects create a figure if not specified:
 
 ```python
-from poliastro.example import iss
-from plotly.offline import iplot
-from plotly.offline import init_notebook_mode
-init_notebook_mode()
+from poliastro.examples import iss
+from poliastro.plotting import OrbitPlotter3D
 
-fig = Figure()
-iss.plot(fig=fig)
-iplot(fig)
-
-# Or, alternatively
-fig = Figure()
-iplot(iss.plot(fig=fig))
-
-# And, although pointless
-iplot(iss.plot(fig=Figure()))
+plotter = OrbitPlotter3D()  # A FigureWidget is created
+iss.plot(plotter=plotter)
 ```
+
+An alternative would be to accept `iss.plot(fig=fig)` as well as `iss.plot(plotter=plotter)`. But this makes it impossible to track the attractor or the frame for multiple orbits in the same figure, plus complicates the implementation.
 
 #### Layouts
 
@@ -125,9 +155,37 @@ The layout of the `Figure*` would be overwritten after calling `.plot(fig=fig)`.
 
 poliastro would need to update the layout to name the axis, add shapes and other things. Therefore, the user is expected to modify the layout *after* the `plot`, unless they know what they are doing.
 
+#### Using `OrbitPlotter*` API directly
+
+On the other hand, if the plotter object is used directly, do we require a last `show()` call?
+
+```python
+from poliastro.examples import iss
+from poliastro.plotting import OrbitPlotter3D
+
+plotter = OrbitPlotter3D()  # A FigureWidget is created
+plotter.plot(iss)
+plotter.show()  # Really?
+# plotter.figure  # Alternative
+# Or, just make plotter.plot return the figure!
+```
+
+Also, what's the point?
+
 ### Plotting two orbits in the same figure
 
-This should be as easy as the previous case... But we do not have a way to track whether the two orbits have the same attractor or not. This is a limitation.
+This should be as easy as the previous case:
+
+```python
+from poliastro.examples import iss, churi
+from poliastro.plotting import OrbitPlotter3D
+
+plotter = OrbitPlotter3D()  # A FigureWidget is created
+iss.plot(plotter=plotter)
+churi.plot(plotter=plotter)
+```
+
+The `plotter` keeps track of the attractor of the orbits, the view, and some more things.
 
 ## Plotting one orbit in 2D
 
@@ -143,13 +201,28 @@ Alternatives:
 
 * Have something like `iss.plot(kind="2d")` (with a default of `kind="3d"`). However, as explained earlier, 2D and 3D plots are slightly different in nature, and if we ever add a "view" parameter to `plot()`, it would not make sense in `plot(kind="2d")`, forcing us to write preliminary checks.
 
-## Problems
+### More ideas: Customizing the output
 
-As we don't have an `OrbitPlotter*` object anymore, we lose methods like `set_frame`, `set_view` or `set_attractor`. We should think carefully how this affects:
+Users can always retrieve `figure.data` or `figure.layout` and customize it as much as they want. However, Plotly is not so well known, so it would be nice to offer some shortcuts to customize common things. Current methods:
 
-* Plotting orbits from two attractors
-* Plotting only one attractor
-* Changing the frame
-* Changing the view
+* `OrbitPlotter*.plot_trajectory`
+* `OrbitPlotter*.set_attractor`
+* `OrbitPlotter3D.set_view` / `OrbitPlotter2D.set_frame`
 
-Helper methods, maybe?
+At the moment we have a `OrbitPlotter.orbits` that stores some state: a list of `(orbit, label, color)` data. However, trajectories are not stored ([this is a bug](https://github.com/poliastro/poliastro/issues/518)) and therefore we could improve it a bit more to do things like:
+
+```python
+# Show and hide attractor
+plotter.show_attractor(False)
+
+# Iterate over all segments
+for segment in plotter.segments:
+    segment.show_osculating(False)  # What happens with trajectories?
+    segment.set_color("#ffcc00")
+
+# Underlying plotly data
+plotter.segments[0].data.line.color = "#ffcc00"
+
+# Can we index by orbit?
+plotter.segments[iss].data.line.color = "#ffcc00"
+```
