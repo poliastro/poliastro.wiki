@@ -35,16 +35,16 @@ The word "backend" seems to imply that there is a unified API, and we already kn
 * matplotlib is literally everywhere and there will always be users that prefer its simplicity and publication-quality output, despite its inability to do 3D right.
 * Focusing on Plotly for "the notebook experience" will allow us to leverage its awesome interactive features.
 
-# Proposal
+# Proposal A
 
 1. Keep the `OrbitPlotter` class as the only method for matplotlib-based, 2D static plot generation (at most, rename it to `StaticOrbitPlotter`, but it's a bit long)
 2. Rework the notebook plotting API and remove the `OrbitPlotter2D` and `OrbitPlotter3D` classes from the public API
 
-# Ideas
+## Use cases
 
-Following the previous proposal, we discuss interactive plotting workflows. All the static part stays the same.
+Following this, we discuss interactive plotting workflows. All the static part stays the same.
 
-## Plotting a single orbit
+### Plotting a single orbit
 
 ```python
 from poliastro.examples import iss
@@ -77,7 +77,7 @@ This has the disadvantage that the figure won't be saved as output by default, a
 * If possible, we should avoid circular dependencies between `poliastro.plotting` and `poliastro.twobody.Orbit` (or ugly imports will be needed)
 * ~~To separate interactive vs batch workflows, should we do automatic backend selection? Add an extra parameter to `Orbit.plot`? Offer a totally different API instead?~~ _(No need to worry, as there are no backends)_
 
-## Plotting two orbits in the same cell
+### Plotting two orbits in the same cell
 
 ```python
 iss.plot()
@@ -86,7 +86,7 @@ churi.plot()
 
 There can only be one output per cell, and globally tracking the figure would be difficult (and probably confusing). Therefore, we don't do anything special and just output the last plot.
 
-## Plotting one orbit in a user-created figure
+### Plotting one orbit in a user-created figure
 
 Both `Figure` and `FigureWidget` are initialized in the same way (they both inherit from `plotly.basedatatypes.BaseFigure`): `data` (optional, to create an empty figure), `layout` (optional) and `frames` (for animations).
 
@@ -117,7 +117,7 @@ iplot(iss.plot(fig=fig))
 iplot(iss.plot(fig=Figure()))
 ```
 
-### Layouts
+#### Layouts
 
 The layout of the `Figure*` would be overwritten after calling `.plot(fig=fig)`. _This is the same behavior_ as pandas:
 
@@ -125,9 +125,9 @@ The layout of the `Figure*` would be overwritten after calling `.plot(fig=fig)`.
 
 poliastro would need to update the layout to name the axis, add shapes and other things. Therefore, the user is expected to modify the layout *after* the `plot`, unless they know what they are doing.
 
-## Plotting two orbits in the same figure
+### Plotting two orbits in the same figure
 
-This should be as easy as the previous case.
+This should be as easy as the previous case... But we do not have a way to track whether the two orbits have the same attractor or not. This is a limitation.
 
 ## Plotting one orbit in 2D
 
@@ -143,9 +143,7 @@ Alternatives:
 
 * Have something like `iss.plot(kind="2d")` (with a default of `kind="3d"`). However, as explained earlier, 2D and 3D plots are slightly different in nature, and if we ever add a "view" parameter to `plot()`, it would not make sense in `plot(kind="2d")`, forcing us to write preliminary checks.
 
-# Other ideas
-
-## Changing the status of the figure
+## Problems
 
 As we don't have an `OrbitPlotter*` object anymore, we lose methods like `set_frame`, `set_view` or `set_attractor`. We should think carefully how this affects:
 
