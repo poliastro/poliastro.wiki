@@ -100,7 +100,7 @@ from poliastro.plotting import OrbitPlotter3D
 
 fig = FigureWidget()
 plotter = OrbitPlotter3D(fig)
-iss.plot(plotter=plotter)
+plotter.plot(iss)
 ```
 
 This still returns the figure being plotted. The `OrbitPlotter*` objects create a figure if not specified:
@@ -110,10 +110,19 @@ from poliastro.examples import iss
 from poliastro.plotting import OrbitPlotter3D
 
 plotter = OrbitPlotter3D()  # A FigureWidget is created
-iss.plot(plotter=plotter)
+plotter.plot(iss)
 ```
 
-An alternative would be to accept `iss.plot(fig=fig)` as well as `iss.plot(plotter=plotter)`. But this makes it impossible to track the attractor or the frame for multiple orbits in the same figure, plus complicates the implementation.
+This is good because it's a continuation of the old API. The only difference is that we do not need the `show()` call (which just returns the `FigureWidget` and remains optional).
+
+#### Alternatives
+
+We could as well have `iss.plot(plotter=plotter)`, but then:
+
+* There's not "one obvious way to do it" anymore
+* One can't do `trajectory.plot(plotter=plotter)`, so it's better to be consistent and make the user always do `plotter.plot(iss)` and `plotter.plot_trajectory(iss.sample())`.
+
+Another alternative would be to accept `iss.plot(fig=fig)`. But this makes it impossible to track the attractor or the frame for multiple orbits in the same figure (see older versions of this wiki page).
 
 #### Layouts
 
@@ -122,23 +131,6 @@ The layout of the `Figure*` would be overwritten after calling `.plot(fig=fig)`.
 ![pandas plotting](https://i.imgur.com/sfrJBHg.png)
 
 poliastro would need to update the layout to name the axis, add shapes and other things. Therefore, the user is expected to modify the layout *after* the `plot`, unless they know what they are doing.
-
-#### Using `OrbitPlotter*` API directly
-
-On the other hand, if the plotter object is used directly, do we require a last `show()` call?
-
-```python
-from poliastro.examples import iss
-from poliastro.plotting import OrbitPlotter3D
-
-plotter = OrbitPlotter3D()  # A FigureWidget is created
-plotter.plot(iss)
-plotter.show()  # Really?
-# plotter.figure  # Alternative
-# Or, just make plotter.plot return the figure!
-```
-
-Also, what's the point?
 
 ### Plotting two orbits in the same figure
 
@@ -149,25 +141,25 @@ from poliastro.examples import iss, churi
 from poliastro.plotting import OrbitPlotter3D
 
 plotter = OrbitPlotter3D()  # A FigureWidget is created
-iss.plot(plotter=plotter)
-churi.plot(plotter=plotter)
+plotter.plot(iss)
+plotter.plot(churi)
 ```
 
 The `plotter` keeps track of the attractor of the orbits, the view, and some more things.
 
-## Plotting one orbit in 2D
+### Plotting one orbit in 2D
 
 ```python
 from poliastro.examples import iss
 
-iss.plot2d()
+iss.plot(kind="2d")
 ```
 
 The implicit decision here is to use the perifocal frame. This should still return a `FigureWidget`.
 
-Alternatives:
+#### Alternatives
 
-* Have something like `iss.plot(kind="2d")` (with a default of `kind="3d"`). However, as explained earlier, 2D and 3D plots are slightly different in nature, and if we ever add a "view" parameter to `plot()`, it would not make sense in `plot(kind="2d")`, forcing us to write preliminary checks.
+We could have something like `iss.plot(kind="2d")` (with a default of `kind="3d"`). However, as it is meant to be a simple function, with no ability to specify the plotter, it's better to offer only one.
 
 ### More ideas: Customizing the output
 
