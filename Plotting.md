@@ -35,38 +35,6 @@ The word "backend" seems to imply that there is a unified API, and we already kn
 * matplotlib is literally everywhere and there will always be users that prefer its simplicity and publication-quality output, despite its inability to do 3D right.
 * Focusing on Plotly for "the notebook experience" will allow us to leverage its awesome interactive features.
 
-### Plotting one orbit in a user-created figure
-
-
-```python
-from plotly.graph_objs import Figure, FigureWidget
-
-fig = FigureWidget()
-iss.plot(fig=fig)
-```
-
-Notice that *this should return the figure being plotted*, for consistency with the "no figure" case. This means that, if the user decides to create a `Figure` instead, the code would look like this:
-
-```python
-from poliastro.example import iss
-from plotly.offline import iplot
-from plotly.offline import init_notebook_mode
-init_notebook_mode()
-
-fig = Figure()
-iss.plot(fig=fig)
-iplot(fig)
-
-# Or, alternatively
-fig = Figure()
-iplot(iss.plot(fig=fig))
-
-# And, although pointless
-iplot(iss.plot(fig=Figure()))
-```
-
-
-
 # Proposal
 
 1. Keep the `OrbitPlotter` class as the only method for matplotlib-based, 2D static plot generation (at most, rename it to `StaticOrbitPlotter`, but it's a bit long)
