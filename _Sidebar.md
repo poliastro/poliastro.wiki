@@ -1,5 +1,7 @@
 # Project
 
+[[Vision]]
+
 [[Core principles]]
 
 [[Python support roadmap]]
