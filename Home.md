@@ -2,7 +2,7 @@ Welcome to the **poliastro** wiki!
 
 poliastro is an open source pure Python package dedicated to problems arising in Astrodynamics and Orbital Mechanics, such as orbit propagation, solution of the Lambert's problem, conversion between position and velocity vectors and classical orbital elements and orbit plotting, focusing on interplanetary applications. It is released under the MIT license.
 
-**These are our [[Core principles]] :rocket:**
+**This is our [[Vision]] and these are our [[Core principles]] :rocket:**
 
 [[Projects using or citing poliastro]] (Add yours!)
 
