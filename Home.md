@@ -11,7 +11,3 @@ poliastro is an open source pure Python package dedicated to problems arising in
 ### Next release
 
 poliastro 0.13 https://github.com/poliastro/poliastro/milestone/14
-
-## Summer of Code
-
-poliastro will apply to [[GSOC 2019]], details and ideas coming in February. If you are a student and you want to start preparing your application, let us know in our chat and mailing list! (See links at the bottom)
