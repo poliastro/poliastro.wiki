@@ -1,3 +1,5 @@
+_Note: All the functionality is already present in poliastro!_
+
 ## Problem
 
 **Target**: poliastro 0.11
