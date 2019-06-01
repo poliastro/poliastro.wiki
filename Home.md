@@ -6,7 +6,7 @@ poliastro is an open source pure Python package dedicated to problems arising in
 
 [[Projects using or citing poliastro]] (Add yours!)
 
-[Join our chat!](https://riot.im/app/#/room/#poliastro:matrix.org)
+[Join our chat!](https://chat.openastronomy.org/#/room/#poliastro:matrix.org/)
 
 ### Next release
 
