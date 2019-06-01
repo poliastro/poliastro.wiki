@@ -24,6 +24,8 @@
 
 # Development
 
+[[Release Calendar]]
+
 ## Guides
 
 [[HOWTO Release]]
