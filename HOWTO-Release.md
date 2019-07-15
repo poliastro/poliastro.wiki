@@ -2,7 +2,7 @@ Before release
 --------------
 * Rerun notebooks
 * Complete Changelog
-* Add future branch to CI scripts
+* Add future branch to AppVeyor CI script
 * New branch
 * Bump version in:
   - `README.rst`
