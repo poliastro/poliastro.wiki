@@ -10,6 +10,6 @@ poliastro is an open source pure Python package dedicated to problems arising in
 
 ### Next release
 
-poliastro 0.13 https://github.com/poliastro/poliastro/milestone/14
+poliastro 0.14 https://github.com/poliastro/poliastro/milestone/15
 
 [[Release Calendar]]
