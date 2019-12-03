@@ -10,11 +10,13 @@
 
 # Summer of Code
 
-[[SOCIS 2017]]
+[[Summer of Code 2020 ideas]]
+
+[[GSOC 2019]]
 
 [[GSOC 2018]]
 
-[[GSOC 2019]]
+[[SOCIS 2017]]
 
 # Talks
 
