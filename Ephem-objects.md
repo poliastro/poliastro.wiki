@@ -25,3 +25,62 @@ To summarize:
 > Perhaps it's a good opportunity to separate the orbit creation in two conceptual fields: orbits of spacecraft and orbits of natural bodies. For the former we want propagation, for the latter we need ephemerides
 
 ([Source](https://github.com/poliastro/poliastro/pull/825#issuecomment-568205764))
+
+# Proposal
+
+* Deprecate `Orbit.from_body_ephem`, `Orbit.from_horizons`, and `Orbit.from_sbdb`
+* Introduce an `Ephem` object instead
+
+(Why not removing the classmethods directly? Deprecations are a way to communicate with users. Give a warning, offer an alternative)
+
+```python
+>>> earth = Ephem.from_body(Earth, start, end)
+>>> earth
+Ephemerides of Earth (♁) from 2020-03-01 12:00:00.000 (TDB) to 2020-04-01 12:00:00.000 (TDB)
+>>> earth.sample(3)
+<CartesianRepresentation (x, y, z) in km
+    [(-1.41330961e+08,  43928861.76034955,  19049837.38537225),
+     ( 1.45134580e+08, -47724774.34827081, -20695625.83205263),
+     (-1.41330961e+08,  43928861.76034965,  19049837.38537229)]
+ (has differentials w.r.t.: 's')>
+>>> earth.get_osculating_orbit(start)
+1 x 1 AU x 23.4 deg (ICRS) orbit around Sun (☉) at epoch 2020-03-01 12:00:00.000 (TDB)
+```
+
+Questions:
+
+* Should `start` and `end` be optional? Pros: lazily retrieve positions as we go. Cons: We must hold an open connection to some service at all times.
+* Should we initialize the `Ephem` with the number of periods as well? If not, it's like the previous case: we need to retrieve the data on the fly.
+* Should `sample` accept more parameters, like a custom list of times, as orbits used to do? (Perhaps we should restore that in `Orbit` objects as well!)
+
+Idea:
+
+* `Ephem` objects are not _closed_, therefore `.sample(3)` only makes sense if the start and end are given
+* What's the point of `.sample([t0, t1, t2, ...])` and at the same time bounding the `Ephem` to `start` and `end`? Answer: That `.sample` only _interpolates the existing data in the `Ephem` object_
+* If we want that `.sample` only interpolates, we must give the user control of the resolution, hence the API should be `Ephem(Earth, time_range(start, end=end))` (`periods=50`)
+
+Second iteration:
+
+```python
+>>> earth = Ephem.from_body(Earth, time_range(start, periods=3, end=end))
+>>> earth
+Ephemerides of Earth (♁) at 3 epochs from 2020-03-01 12:00:00.000 (TDB) to 2020-04-01 12:00:00.000 (TDB)
+>>> earth.epochs
+<Time object: scale='tdb' format='iso' value=['2020-03-01 12:00:00.000' '2020-03-17 00:00:00.000'
+ '2020-04-01 12:00:00.000']>
+>>> earth.sample()  # Returns positions in original epochs
+<CartesianRepresentation (x, y, z) in km
+    [(-1.40892271e+08,  45067626.83900671,  19543510.68386641),
+     (-1.49309920e+08,   9100957.73023546,   3951166.3096962 ),
+     (-1.47186857e+08, -27512582.95765697, -11922013.62675255)]
+ (has differentials w.r.t.: 's')>
+>>> earth.sample(time_range(start, periods=4, end=end))  # Interpolates original data
+<CartesianRepresentation (x, y, z) in km
+    [(-1.40892271e+08,  45067626.83900671,  19543510.68386641),
+     (-1.47666146e+08,  21290316.47606639,   9235567.69558673),
+     (-1.49776050e+08,  -3160237.20478846,  -1364422.60960449),
+     (-1.47186857e+08, -27512582.95765697, -11922013.62675255)]
+ (has differentials w.r.t.: 's')>
+>>> earth.get_osculating_orbit(start)  # Notice the frame! Not ICRS
+1 x 1 AU x 23.4 deg (HCRS) orbit around Sun (☉) at epoch 2020-03-01 12:00:00.000 (TDB)
+```
