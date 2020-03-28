@@ -126,3 +126,7 @@ Therefore, the data is not inconsistent at all, but we still can't answer what s
 Therefore, if our sample rate is 10 years, theoretically the orbit can be reconstructed if the period of the real orbit is strictly larger than 20 years.
 
 Generally speaking, for any given data (positions, velocities and epochs), **there always exists a theoretical motion that fulfills it**, although **this motion might break the laws of physics**.
+
+## Classmethods
+
+Notice that `Orbit.from_sbdb` is good! SBDB contains *model orbits* of objects, while HORIZONS contains *ephemerides*.
