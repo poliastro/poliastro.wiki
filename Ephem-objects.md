@@ -26,7 +26,7 @@ To summarize:
 
 ([Source](https://github.com/poliastro/poliastro/pull/825#issuecomment-568205764))
 
-# Proposal
+# Proposal 1
 
 * Deprecate `Orbit.from_body_ephem`, `Orbit.from_horizons`, and `Orbit.from_sbdb`
 * Introduce an `Ephem` object instead
@@ -59,7 +59,7 @@ Idea:
 * What's the point of `.sample([t0, t1, t2, ...])` and at the same time bounding the `Ephem` to `start` and `end`? Answer: That `.sample` only _interpolates the existing data in the `Ephem` object_
 * If we want that `.sample` only interpolates, we must give the user control of the resolution, hence the API should be `Ephem(Earth, time_range(start, end=end))` (`periods=50`)
 
-Second iteration:
+# Proposal 2
 
 ```python
 >>> earth = Ephem.from_body(Earth, time_range(start, periods=3, end=end))
@@ -84,3 +84,39 @@ Ephemerides of Earth (♁) at 3 epochs from 2020-03-01 12:00:00.000 (TDB) to 202
 >>> earth.get_osculating_orbit(start)  # Notice the frame! Not ICRS
 1 x 1 AU x 23.4 deg (HCRS) orbit around Sun (☉) at epoch 2020-03-01 12:00:00.000 (TDB)
 ```
+
+## Osculating orbits
+
+The `Ephem.get_osculating_orbit` as described above is not feasible!
+
+* `Ephem` objects contain positions, velocities, and times, but the attractor is not present
+* In fact there could be more than one attractor, in which case speaking of "osculating orbit" makes no sense
+
+## Inconsistent data - or is it?
+
+~Positions, velocities and times overspecify the problem!~ (Do they? See below) For example:
+
+```python
+>>> epochs = Time(["2020-03-28 12:00:00", "2030-03-28 12:00:00"], scale="tdb")  # Ten years have passed
+>>> coords = CartesianRepresentation(
+...   [(1, 0, 0), (1, 0, 0)] * u.au,  # No motion
+...   xyz_axis=1,  # But large velocity! See line below
+...   differentials=CartesianDifferential(([100, 0, 0], [100, 0, 0]) * (u.au / u.day), xyz_axis=1)
+... )
+>>> ephem = Ephem(coords, epochs)
+>>> ephem
+<poliastro.ephem.Ephem object at 0x7f30f40395e0>
+>>> ephem.sample(Time(["2025-03-28 12:00:00"], scale="tdb"))  # ???
+```
+
+Therefore, we should not accept them all at the same time. The only valid combinations using the positions are:
+
+* Positions and epochs (velocities can be derived)
+* Positions, velocities, and initial epoch (how to derive the rest of the epochs?)
+
+*Exactly*: we can only derive the other quantities under certain assumptions! An ephemerides is only a *sampling*, but what happens in the middle of the sampling points? Going back to our "ten years" example, it is entirely possible that the object turned around _whatever_ and after ten years it came back to the same position and velocity!
+
+Therefore, the data is not inconsistent at all, but we still can't answer what should be the result of `ephem.sample(Time(["2025-03-28 12:00:00"], scale="tdb"))`. And why does this happen? Enter the [Nyquist-Shannon sampling theorem](https://www.wikiwand.com/en/Nyquist%E2%80%93Shannon_sampling_theorem):
+
+> If a function x(t) contains no frequencies higher than B hertz, it is completely determined by giving its ordinates at a series of points spaced 1/(2B) seconds apart.
+> A sufficient sample-rate is therefore anything larger than 2B samples per second.
