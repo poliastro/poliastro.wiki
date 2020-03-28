@@ -120,6 +120,8 @@ Therefore, the data is not inconsistent at all, but we still can't answer what s
 
 > If a function x(t) contains no frequencies higher than B hertz, it is completely determined by giving its ordinates at a series of points spaced 1/(2B) seconds apart.
 > A sufficient sample-rate is therefore anything larger than 2B samples per second.
+>
+> [...] the frequency components above the Nyquist frequency "fold" [...] resulting in distortion
 
 Therefore, if our sample rate is 10 years, theoretically the orbit can be reconstructed if the period of the real orbit is strictly larger than 20 years.
 
