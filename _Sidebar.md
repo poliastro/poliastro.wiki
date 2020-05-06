@@ -28,6 +28,8 @@
 
 [[Release Calendar]]
 
+[[Release Notes]]
+
 ## Guides
 
 [[HOWTO Release]]
