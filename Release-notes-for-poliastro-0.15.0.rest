@@ -1,0 +1,25 @@
+poliastro 0.15.0 - TBD
+----------------------
+
+Highlights
+..........
+
+New features
+............
+
+Bugs fixed
+..........
+
+Backwards incompatible changes
+..............................
+
+Other news
+..........
+
+Contributors
+............
+
+This is a complete, alphabetic list of people that contributed to this release,
+with a + sign indicating first contribution.
+
+* Juan Luis Cano Rodríguez
