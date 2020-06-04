@@ -6,7 +6,7 @@
 - **Frame** = TEME
   - [TEME was recently implemented in Astropy](https://docs.astropy.org/en/latest/api/astropy.coordinates.builtin_frames.TEME.html)
 - **Epoch**
-- **Mean elements** (n, e, i, Ω, ω, M) (Brouwer)
+- **Brouwer mean elements** (n, e, i, Ω, ω, M)
 - **Parameters for perturbation forces**: (n' aka BC, n'', B*)
 - **Metadata** (catalog number, international designators, element set number, revolution number at epoch)
 
