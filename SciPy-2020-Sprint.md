@@ -1,3 +1,5 @@
+**July 11th and 12th**
+
 ## Ideas
 
 - Recreate complete history of Vallado software https://github.com/poliastro/vallado-software/issues/1
