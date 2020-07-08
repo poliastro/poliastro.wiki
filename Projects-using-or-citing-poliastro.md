@@ -11,3 +11,4 @@
 * https://github.com/shella18c/ComP-Phys-Europa-Clipper
 * https://github.com/TheHappyKoala/Harmony-of-the-Spheres/
 * https://github.com/FedericoStra/tletools
+* https://github.com/AnalyticalGraphicsInc/STKCodeExamples/tree/master/StkAutomation/Python/Lifetime%20Analysis :exclamation: 
