@@ -1,0 +1,5 @@
+- GSOC https://summerofcode.withgoogle.com/
+- SOCIS https://socis.esa.int/ (defunct?)
+- GSSoc https://www.gssoc.tech/
+- MLH Fellowship https://fellowship.mlh.io/
+- Outreachy https://www.outreachy.org/
