@@ -4,6 +4,7 @@
 
 - Document https://docs.google.com/spreadsheets/d/1IpXW5JDRf61faPCua9HbcEBXTqXUXeIxMJJxKoiuLHs/edit?usp=sharing
 - [Join the SciPy US 2020 Slack](https://join.slack.com/t/scipy2020/shared_invite/zt-ezk89wcm-cddZCqQw1BoxEBCDMFVojw) or [the bridged Matrix channel](https://riot.im/app/#/room/#astropy_sprint-astropy-et-al:openastronomy.org)
+- Contributing guidelines https://github.com/poliastro/poliastro/blob/master/CONTRIBUTING.rst
 
 ## Good first issues
 
