@@ -1,5 +1,14 @@
 **July 11th and 12th**
 
+## Post-sprint summary
+
+- https://github.com/poliastro/poliastro/pull/993
+- https://github.com/poliastro/poliastro/pull/994
+- https://github.com/poliastro/poliastro/pull/995 (about to merge)
+- https://github.com/poliastro/benchmarks/pull/18 (about to finish)
+
+And intermediate progress in other projects (see links below).
+
 ## Logistics
 
 - Document https://docs.google.com/spreadsheets/d/1IpXW5JDRf61faPCua9HbcEBXTqXUXeIxMJJxKoiuLHs/edit?usp=sharing
