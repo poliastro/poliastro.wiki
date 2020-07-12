@@ -14,7 +14,7 @@ https://github.com/poliastro/poliastro/issues?q=is%3Aissue+is%3Aopen+label%3A%22
 
 - Recreate complete history of Vallado software https://github.com/poliastro/vallado-software/issues/1
 - Create a tool to read OMM and convert to/from TLE https://celestrak.com/NORAD/documentation/gp-data-formats.php
-- Resurrect benchmarks https://github.com/poliastro/benchmarks/
+- Resurrect benchmarks https://github.com/poliastro/benchmarks/ (see [#18](https://github.com/poliastro/benchmarks/pull/18))
 - Complete CFFI wrapper for ERFA https://github.com/astrojuanlu/erfa-cffi (see [#2](https://github.com/astrojuanlu/erfa-cffi/issues/2))
 - Convert all reStructuredText to Markdown/MyST https://myst-parser.readthedocs.io/
 - **[Add yours!]**
