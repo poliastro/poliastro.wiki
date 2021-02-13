@@ -1,8 +1,3 @@
-# Other
-
-1. Expand event detection
-2. Animations with Plotly
-
 ## poliastro: Make czml3 support JupyterLab
 
 **Aim**: czml3 is a Python library to export CZML, a subset of JSON that Cesium.js uses to visualize orbital information. Apart from the actual CZML export, czml3 also includes a `CesiumWidget` that can be used to quickly visualize a CZML document. However, it does not support JupyterLab (https://github.com/poliastro/czml3/issues/61).
@@ -65,7 +60,7 @@ library within this field.
 
 **Related repositories** https://github.com/poliastro/poliastro
 
-## poliastro: Improve plotting capabilities
+## poliastro: Animations
 
 **Aim**  
 
