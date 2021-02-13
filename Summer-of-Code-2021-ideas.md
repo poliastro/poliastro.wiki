@@ -1,9 +1,7 @@
-# Draft
+# Other
 
 1. Expand event detection
-2. Make czml3 support JupyterLab https://github.com/poliastro/czml3/issues/61
-3. Generate czml3 code using JSON Schema https://github.com/poliastro/czml3/issues/81
-4. Animations with Plotly
+2. Animations with Plotly
 
 ## poliastro: Make czml3 support JupyterLab
 
@@ -20,6 +18,24 @@
 **Expected results**: A Jupyter widget compatible with JupyterLab >= 3 that displays a Cesium globe with some CZML document specified by the user.
 
 Additional functionality might include: customization of terrain providers, customization of point of view, customization of planet.
+
+**Potential mentor(s)**: @astrojuanlu
+
+**Related repositories**: https://github.com/poliastro/czml3/
+
+## poliastro: Generate czml3 code using JSON Schema
+
+**Aim**: czml3 is a Python library to export CZML, a subset of JSON that Cesium.js uses to visualize orbital information. At the moment, the code for each CZML property is added manually to the library, which is tedious and error prone. A much better method would be to automatically generate the code from the [CZML JSON Schema](https://github.com/AnalyticalGraphicsInc/czml-writer/tree/master/Schema).
+
+A proof of concept was drafted [in this issue](https://github.com/poliastro/czml3/issues/81#issuecomment-751381533), but it needs some work.
+
+**Skills/Knowledge required**:
+
+ - Python
+
+**Expected results**: A script that generates czml3 Python classes from the JSON schema at build time (not at runtime).
+
+Additional functionality might include: validation, MyPy types, convenience functions.
 
 **Potential mentor(s)**: @astrojuanlu
 
