@@ -40,3 +40,27 @@ Additional functionality might include: validation, MyPy types, convenience func
 **Potential mentor(s)**: @astrojuanlu, @jorgepiloto
 
 **Related repositories**: https://github.com/poliastro/czml3/
+
+## poliastro: Expand events detection
+
+**Aim**  
+
+When it comes to orbit design and maintenance, event detection plays a big role.
+Being able to predict when your satellite will be under eclipse conditions or
+visible over the horizon at particular location on Earth are examples of those
+events. At the moment, poliastro only supports the `LithobrakeEvent`, that is knowing
+when a satellite will crash onto its attractor's surface.
+
+**Skills/Knowledge required**
+
+ * Python
+
+**Expected results** 
+
+The goal of this activity is to implement more event detectors under the
+`poliastro/twobody/events.py` module in order to increase the performance of the
+library within this field.
+
+**Potential mentor(s)** @astrojuanlu, @jorgepiloto
+
+**Related repositories** https://github.com/poliastro/poliastro
