@@ -64,3 +64,31 @@ library within this field.
 **Potential mentor(s)** @astrojuanlu, @jorgepiloto
 
 **Related repositories** https://github.com/poliastro/poliastro
+
+## poliastro: Improve plotting capabilities
+
+**Aim**  
+
+Although poliastro includes a set of amazing plotting utilities, it lacks from
+animation ones. Being able to visualize the movement of the different celestial
+bodies together with desired spacecraft for a particular mission would be an
+amazing new plotting feature.
+
+**Skills/Knowledge required**
+
+ * Python
+ * Plotly and matplotlib skills
+
+**Expected results** 
+
+The goal of this activity is to implement some kind of `OrbitAnimation` method
+or class for animating a particular set of orbits. It must be based on the
+`plotly` or `matplotlib` package, as other plotting tools available in
+poliastro.
+
+**Potential mentor(s)** 
+
+@astrojuanlu
+@jorgepiloto
+
+**Related repositories** https://github.com/poliastro/poliastro
