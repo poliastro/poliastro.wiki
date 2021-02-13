@@ -86,9 +86,6 @@ or class for animating a particular set of orbits. It must be based on the
 `plotly` or `matplotlib` package, as other plotting tools available in
 poliastro.
 
-**Potential mentor(s)** 
-
-@astrojuanlu
-@jorgepiloto
+**Potential mentor(s)** @astrojuanlu, @jorgepiloto
 
 **Related repositories** https://github.com/poliastro/poliastro
