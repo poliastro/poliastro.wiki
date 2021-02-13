@@ -19,7 +19,7 @@
 
 Additional functionality might include: customization of terrain providers, customization of point of view, customization of planet.
 
-**Potential mentor(s)**: @astrojuanlu
+**Potential mentor(s)**: @astrojuanlu, @jorgepiloto
 
 **Related repositories**: https://github.com/poliastro/czml3/
 
@@ -37,6 +37,6 @@ A proof of concept was drafted [in this issue](https://github.com/poliastro/czml
 
 Additional functionality might include: validation, MyPy types, convenience functions.
 
-**Potential mentor(s)**: @astrojuanlu
+**Potential mentor(s)**: @astrojuanlu, @jorgepiloto
 
 **Related repositories**: https://github.com/poliastro/czml3/
