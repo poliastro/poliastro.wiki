@@ -1,4 +1,4 @@
-poliastro vision is to **be the best free Python library to do interactive interplanetary orbital mechanics analysis**. That means:
+poliastro mission is to **be the best free Python library to do interactive interplanetary orbital mechanics analysis**. That means:
 
 * Being a **library**, instead of a point-and-click GUI (like GMAT or STK), which can be easily installed in any environment (even a headless Linux server), combined with other libraries, automated, scaled, customized. And of course, GUIs can be built on top of it.
 * It has to be **super easy to use** for non Aerospace engineers, therefore it has to provide a super simple API (unlike Orekit) that prevents typical mistakes (physical units, reference frames).
