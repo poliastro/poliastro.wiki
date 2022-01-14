@@ -1,3 +1,5 @@
+_This was implemented in the `poliastro.earth` module_
+
 # New ideas for the object hierarchy
 
 ## Current ideas
