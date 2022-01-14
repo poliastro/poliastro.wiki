@@ -1,3 +1,5 @@
+_This didn't age well! We ended up going back to `p` and adding a `.parabolic` classmethod to `Orbit`_
+
 Three criteria:
 
 * Convenient in the majority of use cases
