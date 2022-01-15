@@ -1,6 +1,6 @@
 # Project
 
-[[Vision]]
+[[Mission]]
 
 [[Core principles]]
 
@@ -9,6 +9,10 @@
 [[Projects using or citing poliastro]]
 
 # Summer of Code
+
+## Old
+
+[GSOC 2021](https://summerofcode.withgoogle.com/archive/2021/projects/6475891361710080)
 
 [[Summer of Code 2020 ideas]]
 
@@ -24,40 +28,8 @@
 
 [[OSCW18 Proposal]]
 
-# Development
-
-[[Release Calendar]]
-
-[[Release Notes]]
-
 ## Guides
 
 [[HOWTO Release]]
 
 [[HOWTO Backport]]
-
-## API discussion
-
-[[Plotting]]
-
-[See "Pages" for the rest]
-
-### Old
-
-[[API Refactor: Hohmann]]
-
-[[API Refactor: Maneuver example]]
-
-[[API Refactor: Maneuver objects]]
-
-[[API Refactor: Multi revolution Lambert problem]]
-
-[[API Refactor: State objects]]
-
-[[API Refactor: Summary and recap]]
-
-[[Plotting (old)]]
-
-[[Plotting multiple orbits: use cases]]
-
-[[Orbits and reference frames]]
