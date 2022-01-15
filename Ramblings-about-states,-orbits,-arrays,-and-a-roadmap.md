@@ -42,3 +42,15 @@
 - Introducing too many objects is tempting, but makes the code more complex and introduces indirection as well!
   - Therefore, try _not_ to introduce element sets and frameless orbits unless you see the need for it
 - Changes should be driven by user requirements!
+
+## Ideas for future PRs
+
+- No more `plane` in `BaseState` objects
+- `Orbit.sample` returning an `Ephem`
+- `Ephem.from_orbit` to generate trajectories from orbits (luckily, there is no `Orbit.to_ephem`!)
+- `GenericPlane` that is not connected to anything, and possibly refactoring the `Plane` objects from Enum + mapping to classes for convenience
+- Refactor propagators to avoid extra element conversions
+- Sample properties easily (maybe returning `astropy.table`?)
+  - But, aren't ephemerides essentially `astropy.table` too? Boom! Didn't think about it because I'm storing (r, v) in a CartesianRepresentation for convenience, maybe it makes sense this way
+
+...And I think with this + the dammed `OrbitArray` + OMMs + "EarthSatellite" (that might have to go away), I have "solved" the major API problems in poliastro! 1.0 is approaching?
