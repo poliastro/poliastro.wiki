@@ -29,3 +29,16 @@
 - After re-reading https://github.com/poliastro/poliastro/wiki/Different-element-sets, what if the original problem of having to pick between `p` and `a` was solved by having a `ClassicalState` that can be created using one or another? Or by having a `SMAClassicalState` and `SemiLatusClassicalState`?
     - Having several classes is not scalable: notice that we also can pick from the anomaly (true, eccentric/parabolic/hyperbolic, "mean")
     - In summary, states (specifically classical states) could be a bit smarter. But how does that play with the "element sets"?
+- Going back to frameless orbits, what we need is to make the "planes" system unobstrusive, approachable and easy, and let the users introduce their own "planes", or just ignore them
+  - And possibly make `.sample` return an `Ephem`, that carries that `plane` information!
+  - What about a `GenericPlane` or `GenericFrame` that people can use in their own bodies? Can't be converted to anything
+    - Or maybe it could be the default, unless folks have opinions
+  - Maybe "plane" is a bad name and we should call it "frames" - good opportunity to break backwards compatibility but not repurpose and existing name
+  - Essentially my idea to "wrap" `astropy.coordinates` frames in a more user-friendly manner, lost in a notebook somewhere...
+  - A first step will probably be repurposing the current Enum + mapping into something more convenient
+
+## Meta ideas
+
+- Introducing too many objects is tempting, but makes the code more complex and introduces indirection as well!
+  - Therefore, try _not_ to introduce element sets and frameless orbits unless you see the need for it
+- Changes should be driven by user requirements!
