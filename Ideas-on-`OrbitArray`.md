@@ -224,6 +224,8 @@ Things left out:
 
 Let's **not** confuse `.propagate` for returning a new `Orbit` with `.propagate` for returning the coordinates! poliastro own terminology makes this extremely confusing, as https://github.com/poliastro/poliastro/issues/1364 describes.
 
+Also, see https://github.com/astropy/astropy/issues/12600#issuecomment-1003044555 for a current status of `astropy.units` with non-NumPy data containers.
+
 I think I see the light at the end of the tunnel:
 
 1. `orbarray.propagate(single_instant)` returns another OrbArray with modified orbits, for consistency with`Orbit.propagate(single_instant)`. perturbations allowed as showcased in[the quickstart guide](https://docs.poliastro.space/en/latest/quickstart.html?highlight=perturbation#studying-non-keplerian-orbits-perturbations).
