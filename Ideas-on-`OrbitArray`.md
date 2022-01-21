@@ -219,3 +219,19 @@ Things left out:
   (we surely can agree on what `np.repeat(orbarr, 3)` does,
   but there are plenty of NumPy functions to discuss).
   Still, I 100 % agree with you with not closing the door for it.
+
+# More ideas
+
+Let's **not** confuse `.propagate` for returning a new `Orbit` with `.propagate` for returning the coordinates! poliastro own terminology makes this extremely confusing, as https://github.com/poliastro/poliastro/issues/1364 describes.
+
+I think I see the light at the end of the tunnel:
+
+1. `orbarray.propagate(single_instant)` returns another OrbArray with modified orbits, for consistency with`Orbit.propagate(single_instant)`. perturbations allowed as showcased in[the quickstart guide](https://docs.poliastro.space/en/latest/quickstart.html?highlight=perturbation#studying-non-keplerian-orbits-perturbations).
+2. `orbarray.WHATEVER(timestamps_array)` or`WHATEVER(orbarray, timestamps_array)` (see[gh-1364](https://github.com/poliastro/poliastro/issues/1364) for discussion) returns a`CartesianRepresentation` matrix of coordinates N x M x 3 with physical units (in principle, adding the units should happen at the last step and we shouldn't carry them around, mitigating the performance impact).
+
+comments:
+- `OrbArray.propagate(single_instant, inplace=True)` to be discussed at a later stage, even though I'm initially against it. in any case, it should not affect the overall design because we have to support`inplace=False` as well.
+- `OrbArray.propagate(timestamps_array)` (which would return "an Orbit Matrix") left out for now, since in principle the use case would be covered by (2)
+- `OrbArray.WHATEVER(timestamps_array, out=arr)` to be discussed at a later stage, when we figure out a better way to interoperate with other containers. maybe https://uarray.org/ is the answer, but probably it's just hard to do and we won't have time for it.
+
+there's lots of possibilities here but I think if we manage to do 1 thing that works and solves a real problem, people will start actually using it and help us prioritize further development, possibly with further rounds of funding, or a GSOC student.
